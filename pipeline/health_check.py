@@ -103,12 +103,21 @@ def run_health_check(pre_render: bool = False) -> bool:
     tt_state = tsm.load_state()
     tt_pub = set(tt_state.get("published_topics", []))
     tt_dyn = tr.load_generated_tiktok_queue()
+    curated_tt_path = os.path.join(PIPELINE_DIR, "curated_tiktok_topics.json")
+    curated_tt = {}
+    if os.path.exists(curated_tt_path):
+        try:
+            with open(curated_tt_path, "r", encoding="utf-8") as cf:
+                curated_tt = json.load(cf)
+        except Exception:
+            pass
     need_tt_refill = False
-    for sl in ("16h", "20h"):
-        rem = [c for c in tsm.TIKTOK_EXCLUSIVE_SLOTS.get(sl, []) + tt_dyn.get(sl, []) if c["id"] not in tt_pub]
+    for sl in ("09h", "16h", "20h"):
+        pool = tsm.TIKTOK_EXCLUSIVE_SLOTS.get(sl, []) + curated_tt.get(sl, []) + tt_dyn.get(sl, [])
+        rem = [c for c in pool if c["id"] not in tt_pub]
         if len(rem) < 3:
             need_tt_refill = True
-        print(f"  [Fila TikTok {sl}] ✅ {len(rem)} tema(s) inédito(s) disponível(is)", flush=True)
+        print(f"  [Fila TikTok+Shorts {sl}] ✅ {len(rem)} tema(s) inédito(s) disponível(is)", flush=True)
     if need_tt_refill:
         tr.replenish_tiktok_slots_queue(tt_pub, tsm.TIKTOK_EXCLUSIVE_SLOTS, days=7)
 
@@ -135,6 +144,7 @@ def run_health_check(pre_render: bool = False) -> bool:
     if pre_render:
         env = {**os.environ, "PYTHONIOENCODING": "utf-8", "AUTOPILOT_UNATTENDED": "1"}
         print("\n⚡ Executando pré-renderização preventiva para os horários de pico...", flush=True)
+        subprocess.run("python pipeline/publishing/tiktok_slots_manager.py --slot 09h --prepare-only", shell=True, cwd=PROJECT_DIR, env=env)
         subprocess.run("python pipeline/daily_autopilot.py --prepare-only", shell=True, cwd=PROJECT_DIR, env=env)
         subprocess.run("python pipeline/publishing/tiktok_slots_manager.py --slot 16h --prepare-only", shell=True, cwd=PROJECT_DIR, env=env)
         subprocess.run("python pipeline/publishing/tiktok_slots_manager.py --slot 20h --prepare-only", shell=True, cwd=PROJECT_DIR, env=env)

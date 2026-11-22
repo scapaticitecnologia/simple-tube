@@ -226,5 +226,119 @@
         {"headline": "6. A SONDA QUE VAI ACOMPANHÁ-LO", "stats": {"label": "VISÍVEL A OLHO NU", "value": "SIM"}, "image_query": "spacecraft approaching asteroid with sun behind"}
       ]
     }
+  ],
+  "09h": [
+    {
+      "id": "tiktok-027-dysonsphere-megastructures",
+      "title": "Esfera de Dyson: como uma civilização capturaria toda a energia de uma estrela",
+      "headline": "A MEGAESTRUTURA ESTELAR",
+      "description": "Em 1960, Freeman Dyson propôs cercar uma estrela com coletores solares gigantes. Entenda a física da Escala de Kardashev Tipo II.",
+      "narration": "Se a humanidade continuar multiplicando seu consumo de energia pelos próximos milênios, chegará um dia em que todos os combustíveis, painéis solares e reatores da Terra não serão suficientes. Em mil novecentos e sessenta, o físico Freeman Dyson propôs uma ideia vertiginosa: e se uma civilização avançada envolvesse sua própria estrela com um enxame gigantesco de satélites coletores para capturar toda a luz emitida por ela? Ao contrário do que aparece em filmes, uma esfera sólida inteiriça se partiria sob a própria gravidade e pressão de rotação. Por isso, o projeto real imaginado por Dyson é um enxame de milhões de espelhos, habitats e estações orbitando em diferentes inclinações ao redor do astro. Uma civilização capaz de construir isso alcançaria o Tipo Dois na escala de Kardashev, consumindo bilhões de vezes mais energia do que toda a humanidade hoje. Mesmo que nenhum humano visse as estrelas bloqueadas lá dentro, a termodinâmica não perdoa: toda essa energia usada teria que ser irradiada para fora na forma de calor infravermelho. É exatamente essa assinatura térmica incomum que astrônomos procuram hoje ao vasculhar milhões de estrelas com telescópios infravermelhos. Até agora, alguns candidatos intrigantes apareceram nos catálogos e seguem sob investigação, embora poeira ao redor de estrelas jovens ainda seja a explicação mais provável. Se algum dia encontrarmos uma estrela brilhando quase só no infravermelho sem nuvem natural ao redor, teremos encontrado os primeiros vizinhos cósmicos da galáxia. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": ["scapaticitecnologia", "esferadedyson", "kardashev", "astronomia", "futuro", "ciencia", "universo"],
+      "chapters": [
+        {"headline": "1. CAPTURANDO UMA ESTRELA INTEIRA", "stats": {"label": "PROPOSTA ORIGINAL", "value": "FREEMAN DYSON (1960)"}, "image_query": "megastructure swarm orbiting bright star in space"},
+        {"headline": "2. POR QUE NÃO PODE SER SÓLIDA", "stats": {"label": "SOLUÇÃO REAL", "value": "ENXAME DE SATÉLITES"}, "image_query": "orbital rings solar collector panels around sun"},
+        {"headline": "3. CIVILIZAÇÃO TIPO II", "stats": {"label": "ENERGIA SOLAR TOTAL", "value": "4 x 10^26 WATTS"}, "image_query": "futuristic space habitat solar array deep space"},
+        {"headline": "4. A PISTA DO CALOR INFRAMERMELHO", "stats": {"label": "ASSINATURA BUSCADA", "value": "EXCESSO DE INFRAVERMELHO"}, "image_query": "infrared space telescope glowing heat map star"},
+        {"headline": "5. CAÇANDO CANDIDATAS NA GALÁXIA", "stats": {"label": "ESTRELAS ANALISADAS", "value": "MILHÕES DE CATÁLOGOS"}, "image_query": "wide field infrared survey explorer milky way"},
+        {"headline": "6. SINAL DE VIDA AVANÇADA?", "stats": {"label": "STATUS ATUAL", "value": "INVESTIGAÇÃO ATIVA"}, "image_query": "deep space distant galaxy clusters stars"}
+      ]
+    },
+    {
+      "id": "tiktok-028-quantum-tunneling-fusion",
+      "title": "Sem o tunelamento quântico, o Sol simplesmente não conseguiria brilhar",
+      "headline": "O TRUQUE QUÂNTICO DO SOL",
+      "description": "O núcleo do Sol não é quente o bastante para vencer a repulsão elétrica entre prótons pela física clássica. Veja como o tunelamento quântico resolve isso.",
+      "narration": "Aqui vai um fato que parece impossível: pela física clássica de Newton e do eletromagnetismo, o Sol não deveria estar brilhando. No coração solar, a temperatura chega a quinze milhões de graus Celsius. Parece absurdo, mas ainda é frio demais para que dois prótons tenham energia suficiente para vencer a enorme força elétrica que os empurra para longe um do outro antes de se fundirem. Se o universo obedecesse apenas às regras do mundo visível, o Sol seria apenas uma bola gigante de gás quente e escuro. Quem salva a existência da luz solar e da vida na Terra é um fenômeno bizarro da mecânica quântica chamado tunelamento quântico. No mundo microscópico, um próton não é uma bolinha dura com posição exata: ele se comporta como uma onda de probabilidade espalhada pelo espaço. Quando dois prótons se aproximam e esbarram na barreira elétrica que deveria separá-los, uma pequena fração dessa onda consegue literalmente atravessar o muro proibido sem ter energia para pular por cima dele. A chance de isso acontecer em cada encontro é minúscula, mas existem tantos prótons colidindo dentro do Sol que trilhões de fusões ocorrem a cada segundo, transformando hidrogênio em hélio na medida exata. E há um bônus vital: se o tunelamento fosse fácil demais, o Sol queimaria todo o combustível em uma explosão rápida e a vida nunca teria tempo de evoluir na Terra. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": ["scapaticitecnologia", "tunelamentoquantico", "sol", "fisicaquantica", "fusao", "ciencia", "astronomia"],
+      "chapters": [
+        {"headline": "1. O SOL NÃO DEVERIA BRILHAR", "stats": {"label": "NÚCLEO SOLAR", "value": "15 MILHÕES °C"}, "image_query": "sun corona ultraviolet plasma loops sdo"},
+        {"headline": "2. A BARREIRA ELÉTRICA", "stats": {"label": "CARGAS IGUAIS", "value": "PRÓTONS SE REPELEM"}, "image_query": "atomic nuclei glowing energy barrier physics"},
+        {"headline": "3. ATRAVESSANDO A PAREDE INVISÍVEL", "stats": {"label": "FENÔMENO", "value": "TUNELAMENTO QUÂNTICO"}, "image_query": "quantum wave passing through barrier visualization"},
+        {"headline": "4. ONDAS DE PROBABILIDADE", "stats": {"label": "ESCALA", "value": "SUBATÔMICA"}, "image_query": "quantum interference wave pattern blue glowing"},
+        {"headline": "5. O FREIO PERFEITO DA NATUREZA", "stats": {"label": "VIDA ÚTIL DO SOL", "value": "~10 BILHÕES DE ANOS"}, "image_query": "sun full disk glowing golden space"},
+        {"headline": "6. QUÂNTICA NO DIA A DIA", "stats": {"label": "TAMBÉM USADO EM", "value": "MEMÓRIA FLASH E CHIPS"}, "image_query": "silicon microchip circuit microscopic glow"}
+      ]
+    },
+    {
+      "id": "tiktok-029-casimir-vacuum-energy",
+      "title": "O vácuo perfeito não é vazio: o estranho Efeito Casimir medido em laboratório",
+      "headline": "A ENERGIA DO NADA",
+      "description": "Mesmo retirando todo o ar e toda a luz, duas placas metálicas microscópicas se atraem no vácuo por causa das flutuações do campo quântico.",
+      "narration": "Se você pegar uma caixa fechada, bombear até a última molécula de ar para fora, esfriar tudo quase ao zero absoluto e bloquear toda a luz, o que sobra lá dentro? Pela física clássica, sobraria o nada perfeito. Mas a mecânica quântica revela que o vácuo absoluto nunca fica em silêncio: campos quânticos fundamentais fervilham continuamente com flutuações de energia que surgem e desaparecem em frações minúsculas de segundo. Em mil novecentos e quarenta e oito, o físico holandês Hendrik Casimir previu um teste genial para provar que essa agitação do vazio é real. Ele imaginou duas placas metálicas perfeitamente lisas colocadas no vácuo a menos de um milésimo de milímetro uma da outra. Entre as placas, só cabem ondas quânticas com certos comprimentos específicos; já do lado de fora, todos os comprimentos de onda continuam existindo livremente. Como existem mais modos de vibração empurrando pelo lado de fora do que pelo lado de dentro, nasce uma pressão real que empurra as duas placas uma contra a outra! Décadas depois, experimentos de altíssima precisão com feixes de laser e microesferas metálicas mediram exatamente a força prevista por Casimir. Essa força quântica do vazio é tão real que precisa ser levada em conta no projeto de máquinas microscópicas e nanossensores atuais, para evitar que suas minúsculas engrenagens grudem umas nas outras no vácuo. O vazio, afinal, é um dos lugares mais ativos do universo. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": ["scapaticitecnologia", "efeitocasimir", "vacuoquantico", "fisicaquantica", "ciencia", "curiosidades"],
+      "chapters": [
+        {"headline": "1. O QUE EXISTE NO VÁCUO?", "stats": {"label": "PREVISÃO", "value": "HENDRIK CASIMIR (1948)"}, "image_query": "dark empty quantum vacuum glowing fluctuations"},
+        {"headline": "2. O ESPELHO A NANÔMETROS", "stats": {"label": "DISTÂNCIA ENTRE PLACAS", "value": "< 1 MICRÔMETRO"}, "image_query": "two parallel metallic mirrors vacuum chamber laser"},
+        {"headline": "3. ONDAS FORA E DENTRO", "stats": {"label": "PRESSÃO LÍQUIDA", "value": "EMPURRA PARA DENTRO"}, "image_query": "standing waves between two plates physics diagram"},
+        {"headline": "4. MEDIDO EM LABORATÓRIO", "stats": {"label": "PRECISÃO", "value": "FORÇA EM PICONEWTONS"}, "image_query": "precision optical physics laboratory mirrors laser"},
+        {"headline": "5. DESAFIO NA NANOTECNOLOGIA", "stats": {"label": "ONDE AFETA", "value": "MEMS E NANOSENSORES"}, "image_query": "microscopic mems silicon gear nanotechnology"},
+        {"headline": "6. O VAZIO É CHEIO DE FÍSICA", "stats": {"label": "CONEXÃO CÓSMICA", "value": "ENERGIA DO PONTO ZERO"}, "image_query": "deep space dark fabric quantum grid"}
+      ]
+    },
+    {
+      "id": "tiktok-030-europa-clipper-ocean-mission",
+      "title": "Europa Clipper: a sonda da NASA a caminho do oceano escondido de Júpiter",
+      "headline": "CAÇANDO MARES ALIENÍGENAS",
+      "description": "Sob uma crosta espessa de gelo, a lua Europa guarda o dobro da água de todos os oceanos da Terra. Conheça a missão da NASA rumo a Júpiter.",
+      "narration": "A cerca de seiscentos milhões de quilômetros do Sol existe uma lua coberta de gelo brilhante que pode guardar o maior oceano do Sistema Solar. Seu nome é Europa, uma das grandes luas de Júpiter. Apesar de ser um pouco menor que a nossa Lua, Europa esconde por baixo de uma casca gelada com dezenas de quilômetros de espessura um oceano líquido global salgado — com aproximadamente o dobro de toda a água líquida existente na Terra! O calor para impedir esse mar de congelar não vem do Sol distante, mas da própria gravidade colossal de Júpiter, que estica e comprime o interior da lua como uma massa de modelar a cada órbita. Para investigar se esse oceano tem os ingredientes necessários para abrigar vida, a NASA lançou a missão Europa Clipper, a maior espaçonave já construída para explorar um mundo planetário. Como Júpiter é cercado por cinturões de radiação intensos o bastante para fritar eletrônicos comuns em poucos dias, a Clipper não vai orbitar Europa diretamente: ela fará dezenas de sobrevoos rasantes em órbita ampla ao redor de Júpiter, mergulhando na zona de perigo e saindo rapidamente para transmitir dados. Equipada com radar penetrador de gelo, espectrômetros térmicos e sensores de poeira capazes de analisar moléculas expelidas em possíveis plumas de vapor, a sonda chegará ao sistema joviano em dois mil e trinta. Se houver química da vida escondida naqueles mares escuros, esta é nossa melhor chance de descobrir. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": ["scapaticitecnologia", "europaclipper", "jupiter", "nasa", "oceanos", "astrobiologia", "espaco"],
+      "chapters": [
+        {"headline": "1. O DOBRO DA ÁGUA DA TERRA", "stats": {"label": "LOCAL", "value": "LUA EUROPA (JÚPITER)"}, "image_query": "europa moon icy fractured surface jupiter galileo"},
+        {"headline": "2. POR QUE NÃO CONGELA?", "stats": {"label": "MOTOR TÉRMICO", "value": "AQUECIMENTO DE MARÉ"}, "image_query": "europa interior ocean cutaway icy crust rocky core"},
+        {"headline": "3. A MAIOR SONDA PLANETÁRIA", "stats": {"label": "MISSÃO NASA", "value": "EUROPA CLIPPER"}, "image_query": "europa clipper spacecraft huge solar arrays space nasa"},
+        {"headline": "4. DRIBLANDO A RADIAÇÃO MORTAL", "stats": {"label": "ESTRATÉGIA", "value": "49+ SOBREVOO RASANTES"}, "image_query": "jupiter intense radiation belt magnetosphere space"},
+        {"headline": "5. RADAR QUE ATRAVESSA O GELO", "stats": {"label": "CHEGADA PREVISTA", "value": "2030"}, "image_query": "water vapor plumes erupting from icy moon space"},
+        {"headline": "6. HÁ QUÍMICA DA VIDA LÁ?", "stats": {"label": "ALVO PRINCIPAL", "value": "HABITABILIDADE"}, "image_query": "deep ocean hydrothermal vent earth seafloor"}
+      ]
+    },
+    {
+      "id": "tiktok-031-chandra-x-ray-invisible-cosmos",
+      "title": "O universo em raios X: o que vemos quando desligamos a luz visível",
+      "headline": "O CÉU INVISÍVEL AOS OLHOS",
+      "description": "Nossos olhos enxergam menos de 1% do espectro eletromagnético. Veja o que o telescópio de raios X Chandra revela em buracos negros e supernovas.",
+      "narration": "Quando você olha para uma foto tradicional do céu noturno, está vendo um universo surpreendentemente calmo. Mas isso é uma ilusão causada pelos nossos olhos, que só conseguem enxergar uma fatia minúscula da luz chamada espectro visível. Se trocássemos nossos olhos por detectores de raios X espaciais, o céu calmo desapareceria na hora, revelando um cosmos violento, fervente e cheio de explosões a milhões de graus! Como a atmosfera da Terra bloqueia quase todos os raios X vindos do espaço — o que protege a vida aqui embaixo — os astrônomos precisaram colocar observatórios inteiros acima da atmosfera, como o Telescópio Espacial Chandra da NASA, em órbita há mais de vinte e cinco anos. Os espelhos do Chandra são os mais lisos já fabricados e funcionam por reflexão rasante, porque raios X energéticos atravessariam um espelho comum como balas atravessando papel. Apontando esse olhar para o cosmos, o Chandra revelou nuvens gigantescas de gás superaquecido preenchendo aglomerados de galáxias, jatos de partículas disparados por buracos negros supermassivos e os esqueletos incandescentes de estrelas que explodiram há séculos. Combinar imagens de raios X com o infravermelho do James Webb e a luz visível do Hubble permite enxergar o universo em todas as suas camadas ao mesmo tempo. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": ["scapaticitecnologia", "raiosx", "chandra", "nasa", "astronomia", "telescopios", "ciencia"],
+      "chapters": [
+        {"headline": "1. A ILUSÃO DA LUZ VISÍVEL", "stats": {"label": "FATIA VISÍVEL", "value": "< 1% DO ESPECTRO"}, "image_query": "electromagnetic spectrum astronomy multiwavelength galaxy"},
+        {"headline": "2. UM UNIVERSO A MILHÕES DE GRAUS", "stats": {"label": "GÁS EM RAIOS X", "value": "MILHÕES DE KELVINS"}, "image_query": "cassiopeia a supernova remnant chandra x-ray"},
+        {"headline": "3. ESPELHOS QUE NÃO PODEM SER FRONTAIS", "stats": {"label": "OBSERVATÓRIO", "value": "CHANDRA (DESDE 1999)"}, "image_query": "chandra x-ray observatory spacecraft space nasa"},
+        {"headline": "4. OS JATOS DE BURACOS NEGROS", "stats": {"label": "ACIMA DA ATMOSFERA", "value": "ÓRBITA ELÍPTICA ALTA"}, "image_query": "centaurus a galaxy x-ray jet chandra"},
+        {"headline": "5. A DANÇA DOS AGLOMERADOS", "stats": {"label": "COLISÃO CÓSMICA", "value": "MATÉRIA ESCURA + GÁS"}, "image_query": "bullet cluster colliding galaxies chandra hubble"},
+        {"headline": "6. ASTRONOMIA MULTIESPECTRAL", "stats": {"label": "UNIÃO DE DADOS", "value": "CHANDRA + WEBB + HUBBLE"}, "image_query": "pillars of creation multiwavelength webb chandra"}
+      ]
+    },
+    {
+      "id": "tiktok-032-orbital-debris-kessler-syndrome",
+      "title": "Síndrome de Kessler: o risco real de ficarmos presos na Terra pelo lixo espacial",
+      "headline": "A ARMADILHA EM ÓRBITA",
+      "description": "Milhares de fragmentos viajam a 28 mil km/h acima de nossas cabeças. Entenda o efeito dominó da Síndrome de Kessler e como limpar a órbita.",
+      "narration": "Acima das nossas cabeças, orbitando a Terra a cerca de vinte e oito mil quilômetros por hora, existem dezenas de milhares de pedaços de foguetes antigos, satélites mortos e fragmentos de colisões sendo rastreados por radares — além de milhões de estilhaços menores que uma moeda, rápidos o bastante para perfurar a blindagem de uma estação espacial. Em mil novecentos e setenta e oito, o cientista da NASA Donald Kessler alertou para um cenário assustador que ficou conhecido como Síndrome de Kessler. Se a densidade de objetos em órbita baixa crescer demais, uma colisão gera milhares de novos destroços, que provocam novas colisões em reação em cadeia. Com o tempo, uma nuvem contínua de estilhaços tornaria certas altitudes perigosas demais para lançar foguetes ou operar satélites de GPS, previsão do tempo e comunicações. Já vimos alertas concretos: em dois mil e nove, dois satélites inteiros colidiram em órbita criando milhares de fragmentos rastreáveis, e a Estação Espacial Internacional precisa acionar seus propulsores várias vezes por ano para desviar de pedaços conhecidos. A boa notícia é que regras rígidas hoje exigem que novos satélites saiam de órbita em poucos anos após o fim da missão, enquanto projetos experimentais testam redes, arpões e braços robóticos para capturar os maiores restos antigos antes que o efeito dominó comece. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": ["scapaticitecnologia", "lixoespacial", "kessler", "satelites", "orbita", "engenharia", "espaco"],
+      "chapters": [
+        {"headline": "1. BALAS A 28 MIL KM/H", "stats": {"label": "VELOCIDADE ORBITAL", "value": "~28.000 KM/H"}, "image_query": "space debris cloud orbiting earth visualization nasa"},
+        {"headline": "2. O ALERTA DE 1978", "stats": {"label": "TEORIA", "value": "SÍNDROME DE KESSLER"}, "image_query": "satellite collision fragments cascading in orbit"},
+        {"headline": "3. FRAGMENTOS INVISÍVEIS", "stats": {"label": "ESTILHAÇOS > 1 MM", "value": "+100 MILHÕES"}, "image_query": "micrometeoroid impact crater on spacecraft panel"},
+        {"headline": "4. DESVIANDO A ESTAÇÃO ESPACIAL", "stats": {"label": "MANOBRAS DE EVASÃO", "value": "FREQUENTES"}, "image_query": "international space station orbiting earth blue horizon"},
+        {"headline": "5. FAXINA EM ÓRBITA", "stats": {"label": "TECNOLOGIAS", "value": "REDES, ÍMÃS E ROBÔS"}, "image_query": "spacecraft robotic arm capturing derelict satellite"},
+        {"headline": "6. MANTENDO O CÉU ABERTO", "stats": {"label": "REGRA ATUAL", "value": "REENTRADA EM ATÉ 5 ANOS"}, "image_query": "rocket launch night sky ascending to orbit"}
+      ]
+    },
+    {
+      "id": "tiktok-033-atomic-clocks-gps-relativity",
+      "title": "Sem a Relatividade de Einstein, o GPS do seu celular erraria 10 km por dia",
+      "headline": "EINSTEIN NO SEU BOLSO",
+      "description": "Relógios atômicos nos satélites correm mais rápido que os da Terra por causa da gravidade e da velocidade. Veja como Einstein garante a precisão do GPS.",
+      "narration": "Toda vez que você abre o mapa no celular para pedir um carro ou seguir uma rota, está usando diretamente as equações de Albert Einstein no seu bolso. O sistema GPS funciona com mais de vinte e quatro satélites em órbita enviando sinais de rádio com o horário exato marcado por relógios atômicos de altíssima precisão. Como os sinais viajam na velocidade da luz, um erro de apenas um bilionésimo de segundo equivale a trinta centímetros de erro na sua localização. E é aqui que entra a Relatividade! Primeiro, pela Relatividade Especial, os satélites viajam a cerca de catorze mil quilômetros por hora, o que faz seus relógios correrem cerca de sete microssegundos mais devagar por dia do que os nossos aqui no chão. Segundo, pela Relatividade Geral, eles estão a mais de vinte mil quilômetros de altitude, onde a gravidade da Terra é bem mais fraca — o que faz o tempo passar aproximadamente quarenta e cinco microssegundos mais rápido lá em cima! Somando os dois efeitos opostos, cada relógio de satélite ganha cerca de trinta e oito microssegundos por dia em relação à superfície. Se os engenheiros tivessem ignorado Einstein ao projetar o GPS, esse pequeno descompasso acumularia mais de dez quilômetros de erro de localização por dia, tornando o sistema completamente inútil em menos de vinte e quatro horas. Para evitar isso, os relógios dos satélites já são ajustados de fábrica antes mesmo do lançamento. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": ["scapaticitecnologia", "gps", "einstein", "relatividade", "relogioatomico", "fisica", "tecnologia"],
+      "chapters": [
+        {"headline": "1. FÍSICA EXTREMA NO SEU CELULAR", "stats": {"label": "PRECISÃO DO TEMPO", "value": "BILIONÉSIMO DE SEGUNDO"}, "image_query": "gps satellite constellation orbiting earth space"},
+        {"headline": "2. VELOCIDADE ATRASA O RELÓGIO", "stats": {"label": "RELATIVIDADE ESPECIAL", "value": "-7 MICROSSEGUNDOS/DIA"}, "image_query": "gps satellite solar panels earth orbit"},
+        {"headline": "3. MENOS GRAVIDADE ACELERA O TEMPO", "stats": {"label": "RELATIVIDADE GERAL", "value": "+45 MICROSSEGUNDOS/DIA"}, "image_query": "spacetime curvature gravity well around earth"},
+        {"headline": "4. A CONTA FINAL DE +38 MICROSSEGUNDOS", "stats": {"label": "ERRO SEM EINSTEIN", "value": "+10 KM POR DIA"}, "image_query": "cesium atomic clock physics laboratory"},
+        {"headline": "5. CALIBRADOS ANTES DE DECOLAR", "stats": {"label": "ALTITUDE DOS SATÉLITES", "value": "~20.200 KM"}, "image_query": "gps block satellite cleanroom assembly"},
+        {"headline": "6. TEORIA VIROU INFRAESTRUTURA", "stats": {"label": "SINAIS DIÁRIOS", "value": "BILHÕES DE USUÁRIOS"}, "image_query": "earth night city lights global network"}
+      ]
+    }
   ]
 }

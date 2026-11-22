@@ -659,11 +659,6 @@ def produce_and_publish_slot(slot_name: str, prepare_only: bool = False):
         print(f"[TIKTOK SLOTS] ℹ️ O slot {slot_name} de hoje ({today_str}) já foi publicado anteriormente. Finalizando.", flush=True)
         return True
 
-    # Para o slot das 09h, o daily_autopilot já faz a publicação unificada!
-    if slot_name == "09h":
-        print("[TIKTOK SLOTS] ℹ️ O slot das 09h é orquestrado pelo Daily Autopilot unificado (YouTube Longo, Shorts, Reels e TikTok).", flush=True)
-        return True
-
     static_candidates = TIKTOK_EXCLUSIVE_SLOTS.get(slot_name, [])
     sys.path.append(os.path.join(PROJECT_DIR, "pipeline"))
     from trend_replenisher import (
@@ -819,15 +814,36 @@ def produce_and_publish_slot(slot_name: str, prepare_only: bool = False):
         print(f"[TIKTOK SLOTS] ✅ Pre-render concluído para slot {slot_name} ({proj_id}). Pronto para o horário exato!", flush=True)
         return True
 
-    # 5. Publicar no TikTok Creator Center
-    print("[TIKTOK SLOTS] 🚀 Enviando para o TikTok...", flush=True)
-    try:
-        from tiktok_uploader import upload_video
-        success = upload_video(proj_id)
-    except Exception as e:
-        print(f"[TIKTOK SLOTS] ⚠️ Erro no upload direto: {e}", flush=True)
-        res = subprocess.run(f"python pipeline/publishing/tiktok_uploader.py --project {proj_id}", shell=True, cwd=PROJECT_DIR, env=env)
-        success = (res.returncode == 0)
+    # 5. Publicar no TikTok Creator Center e no YouTube Shorts (formato exclusivo unificado)
+    tiktok_info = os.path.join(proj_dir, "tiktok_info.json")
+    if os.path.exists(tiktok_info):
+        print("[TIKTOK SLOTS] ℹ️ TikTok já publicado neste projeto. Pulando.", flush=True)
+        tt_success = True
+    else:
+        print("[TIKTOK SLOTS] 🚀 Enviando para o TikTok...", flush=True)
+        try:
+            from tiktok_uploader import upload_video
+            tt_success = upload_video(proj_id)
+        except Exception as e:
+            print(f"[TIKTOK SLOTS] ⚠️ Erro no upload direto TikTok: {e}", flush=True)
+            res = subprocess.run(f"python pipeline/publishing/tiktok_uploader.py --project {proj_id}", shell=True, cwd=PROJECT_DIR, env=env)
+            tt_success = (res.returncode == 0)
+
+    yt_shorts_info = os.path.join(proj_dir, "youtube_shorts_info.json")
+    if os.path.exists(yt_shorts_info):
+        print("[TIKTOK SLOTS] ℹ️ YouTube Shorts já publicado neste projeto. Pulando.", flush=True)
+        yt_success = True
+    else:
+        print("[TIKTOK SLOTS] 📺 Enviando o mesmo mini-documentário para o YouTube Shorts...", flush=True)
+        res_yt = subprocess.run(
+            f"node pipeline/orchestrator.js publish-shorts {proj_id} public",
+            shell=True,
+            cwd=PROJECT_DIR,
+            env={**env, "AUTOPILOT_UNATTENDED": "1"},
+        )
+        yt_success = (res_yt.returncode == 0)
+
+    success = tt_success and yt_success
 
     # 6. Atualizar estado
     if success:
@@ -835,10 +851,10 @@ def produce_and_publish_slot(slot_name: str, prepare_only: bool = False):
         state.setdefault("published_topics", []).append(target["id"])
         save_state(state)
         print("=" * 60, flush=True)
-        print(f"🎉 TIKTOK SLOT {slot_name.upper()} CONCLUÍDO COM SUCESSO! ({today_str})", flush=True)
+        print(f"🎉 SLOT {slot_name.upper()} (TIKTOK + YOUTUBE SHORTS) CONCLUÍDO COM SUCESSO! ({today_str})", flush=True)
         print("=" * 60, flush=True)
     else:
-        print(f"[TIKTOK SLOTS] ❌ O upload do slot {slot_name} não pôde ser confirmado.", flush=True)
+        print(f"[TIKTOK SLOTS] ❌ Falha parcial no slot {slot_name} (TikTok={tt_success}, YouTubeShorts={yt_success}).", flush=True)
 
     return success
 

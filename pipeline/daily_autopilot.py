@@ -1835,10 +1835,10 @@ def prepare_project_assets_and_render(target_project: dict, state: dict):
         log("📱 Vídeo vertical (9:16) já renderizado. Pulando etapa Shorts.")
 
 
-def run_daily_production(prepare_only: bool = False):
+def run_daily_production(prepare_only: bool = False, force: bool = False):
     _rotate_log_if_large()
     log("=" * 60)
-    log("🚀 SIMPLE-TUBE AUTOPILOT: INICIANDO ROTINA DIÁRIA (ARQUITETURA RESILIENTE)")
+    log("🚀 SIMPLE-TUBE AUTOPILOT (16H): VÍDEO LONGO YOUTUBE + INSTAGRAM REELS")
     log("=" * 60)
 
     today_str = datetime.date.today().isoformat()
@@ -1856,7 +1856,7 @@ def run_daily_production(prepare_only: bool = False):
         log(f"✅ Pre-render concluído para '{nxt['id']}'!")
         return
 
-    if state.get("last_run_date") == today_str:
+    if not force and state.get("last_run_date") == today_str:
         log(f"✅ O conteúdo de hoje ({today_str}) já foi publicado anteriormente.")
         # Aproveita para pré-renderizar o episódio de amanhã caso ainda não esteja pronto
         if pending:
@@ -1872,10 +1872,10 @@ def run_daily_production(prepare_only: bool = False):
     project_dir = os.path.join(PROJECTS_BASE, project_id)
     log(f"🎯 Projeto Selecionado para Hoje ({today_str}): {project_id} - '{target_project['title']}'")
 
-    # Prepara mídias, áudio e renders (16:9 + Shorts denso)
+    # Prepara mídias, áudio e renders (16:9 YouTube Longo + 9:16 Instagram Reels)
     prepare_project_assets_and_render(target_project, state)
 
-    # 6. Publicação isolada por plataforma (nenhuma plataforma bloqueia as demais)
+    # 6. Publicação isolada por plataforma (YouTube Shorts e TikTok ficam a cargo dos slots exclusivos 09h/16h/20h)
     platform_results = {}
 
     # 6.1 YouTube 16:9
@@ -1892,21 +1892,7 @@ def run_daily_production(prepare_only: bool = False):
             log(f"❌ Falha isolada no YouTube 16:9: {e}")
             platform_results["youtube_16x9"] = False
 
-    # 6.2 YouTube Shorts
-    yt_shorts_info = os.path.join(project_dir, "youtube_shorts_info.json")
-    if os.path.exists(yt_shorts_info):
-        log("📤 YouTube Shorts já publicado anteriormente. Pulando.")
-        platform_results["youtube_shorts"] = True
-    else:
-        try:
-            log("📤 Publicando YouTube Shorts (formato vertical denso)...")
-            _run_cmd_unattended(f"node pipeline/orchestrator.js publish-shorts {project_id} public", retries=2, retry_delay=15)
-            platform_results["youtube_shorts"] = True
-        except Exception as e:
-            log(f"❌ Falha isolada no YouTube Shorts: {e}")
-            platform_results["youtube_shorts"] = False
-
-    # 6.3 Instagram Reels
+    # 6.2 Instagram Reels
     insta_info = os.path.join(project_dir, "instagram_info.json")
     if os.path.exists(insta_info):
         log("📸 Instagram Reels já publicado anteriormente. Pulando.")
@@ -1920,24 +1906,8 @@ def run_daily_production(prepare_only: bool = False):
             log(f"❌ Falha isolada no Instagram Reels: {e}")
             platform_results["instagram"] = False
 
-    # 6.4 TikTok (Slot 09h)
-    tiktok_session = os.path.join(PROJECT_DIR, "pipeline", "publishing", "tiktok_session.json")
-    tiktok_info = os.path.join(project_dir, "tiktok_info.json")
-    if os.path.exists(tiktok_session):
-        if os.path.exists(tiktok_info):
-            log("🎵 TikTok (Slot 09h) já publicado anteriormente. Pulando.")
-            platform_results["tiktok"] = True
-        else:
-            try:
-                log("🎵 Publicando no TikTok (Slot 09h)...")
-                _run_cmd_unattended(f"node pipeline/orchestrator.js tiktok {project_id}", retries=2, retry_delay=10)
-                platform_results["tiktok"] = True
-            except Exception as te:
-                log(f"⚠️ Falha isolada no TikTok: {te}")
-                platform_results["tiktok"] = False
-
     # Salva status detalhado por plataforma
-    core_ok = platform_results.get("youtube_16x9", False) and platform_results.get("youtube_shorts", False) and platform_results.get("instagram", False)
+    core_ok = platform_results.get("youtube_16x9", False) and platform_results.get("instagram", False)
     if core_ok:
         state["last_run_date"] = today_str
         if project_id not in state["completed_projects"]:
@@ -1982,9 +1952,10 @@ if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description="Simple-Tube Daily Autopilot")
     parser.add_argument("--prepare-only", action="store_true", help="Apenas prepara mídias e renderiza o próximo episódio sem publicar")
+    parser.add_argument("--force", action="store_true", help="Publica o próximo episódio pendente mesmo que já tenha rodado hoje (útil para atrasados)")
     args = parser.parse_args()
     try:
-        run_daily_production(prepare_only=args.prepare_only)
+        run_daily_production(prepare_only=args.prepare_only, force=args.force)
     except Exception as e:
         log(f"❌ [ERRO CRÍTICO NO AUTOPILOT]: {e}")
         sys.exit(1)

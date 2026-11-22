@@ -725,6 +725,17 @@ DEEP_TREND_BANK = [
     }
 ]
 
+# Carrega episódios curados adicionais para o YouTube Longo (16h) sem duplicar código
+_CURATED_YT_FILE = os.path.join(PIPELINE_DIR, "curated_youtube_topics.json")
+if os.path.exists(_CURATED_YT_FILE):
+    try:
+        with open(_CURATED_YT_FILE, "r", encoding="utf-8") as _cf:
+            _extra_yt = json.load(_cf)
+            if isinstance(_extra_yt, list):
+                DEEP_TREND_BANK.extend(_extra_yt)
+    except Exception as _ce:
+        print(f"[TRENDS] ⚠️ Erro ao carregar curated_youtube_topics.json: {_ce}", flush=True)
+
 
 def _score_blueprint_against_trends(bp: dict, trends: list) -> tuple[int, dict | None]:
     best_score = 0
@@ -887,7 +898,7 @@ def get_global_used_slugs(include_queues: bool = True) -> set:
             if slug:
                 used.add(slug)
         tt_q = load_generated_tiktok_queue()
-        for slot_name in ("16h", "20h"):
+        for slot_name in ("09h", "16h", "20h"):
             for item in tt_q.get(slot_name, []):
                 slug = extract_canonical_slug(item.get("id", ""))
                 if slug:
