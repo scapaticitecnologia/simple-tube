@@ -722,8 +722,17 @@ def produce_and_publish_slot(slot_name: str, prepare_only: bool = False):
                 break
 
     if not target:
-        print(f"[TIKTOK SLOTS] ❌ Não foi possível obter um tema inédito para o slot {slot_name} hoje.", flush=True)
-        return False
+        # Garantia anti-esgotamento: rotaciona o episódio curado mais antigo deste mesmo slot para nunca deixar o horário vazio
+        valid_pool = [c for c in static_candidates if is_professional_ptbr_content(c)[0]]
+        if valid_pool:
+            pub_list = state.get("published_topics", [])
+            oldest_cand = min(valid_pool, key=lambda c: pub_list.index(c["id"]) if c["id"] in pub_list else -1)
+            target = oldest_cand
+            state["published_topics"] = [pid for pid in pub_list if pid != target["id"]]
+            print(f"[TIKTOK SLOTS] 🔄 Rotação segura de longo prazo no slot {slot_name}: reutilizando '{target['id']}'.", flush=True)
+        else:
+            print(f"[TIKTOK SLOTS] ❌ Não foi possível obter um tema válido para o slot {slot_name} hoje.", flush=True)
+            return False
 
     proj_id = f"tiktok-{slot_name}-{datetime.now().strftime('%Y%m%d')}"
     proj_dir = os.path.join(PROJECT_DIR, "projects", proj_id)

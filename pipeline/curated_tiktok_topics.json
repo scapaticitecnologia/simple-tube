@@ -6,14 +6,65 @@
       "headline": "A SUPERGIGANTE PRESTES A MORRER",
       "description": "A supergigante vermelha de Órion está nos estágios finais da vida. Entenda o que acontece quando ela virar supernova e por que a Terra está segura.",
       "narration": "Imagine olhar para o céu e ver uma estrela brilhando quase tanto quanto a Lua cheia, visível até mesmo durante o dia. Esse cenário não é ficção: ele vai acontecer quando Betelgeuse explodir. Betelgeuse é o ombro avermelhado da constelação de Órion, uma supergigante tão colossal que, se estivesse no lugar do Sol, sua superfície ultrapassaria a órbita de Marte. Ela já queimou quase todo o hidrogênio do seu núcleo e agora sobrevive fundindo elementos cada vez mais pesados, como hélio, carbono e oxigênio, em camadas que lembram uma cebola cósmica. Quando o núcleo se transformar em ferro, a fusão deixará de liberar energia. Em uma fração de segundo, o núcleo desaba sobre si mesmo, e a estrela explode como supernova. Entre o fim de dois mil e dezenove e o início de dois mil e vinte, Betelgeuse escureceu de forma inédita, perdendo quase dois terços do seu brilho. O mundo inteiro se perguntou se a explosão estava próxima. Os telescópios revelaram que a estrela havia expelido uma enorme nuvem de poeira, que bloqueou parte da sua luz. A boa notícia é que estamos seguros: Betelgeuse está a mais de quinhentos anos-luz, distante demais para causar qualquer dano à Terra. A má notícia, para os curiosos, é que a explosão pode acontecer amanhã ou daqui a cem mil anos. Quando acontecer, partículas chamadas neutrinos chegarão antes da luz, e os detectores subterrâneos darão o primeiro alerta da humanidade. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "betelgeuse", "supernova", "astronomia", "orion", "estrelas", "ciencia", "universo"],
+      "tags": [
+        "scapaticitecnologia",
+        "betelgeuse",
+        "supernova",
+        "astronomia",
+        "orion",
+        "estrelas",
+        "ciencia",
+        "universo"
+      ],
       "chapters": [
-        {"headline": "1. A ESTRELA QUE BRILHARÁ DE DIA", "stats": {"label": "BRILHO NA EXPLOSÃO", "value": "COMPARÁVEL À LUA CHEIA"}, "image_query": "red supergiant star betelgeuse glowing in orion constellation night sky"},
-        {"headline": "2. UM GIGANTE MAIOR QUE A ÓRBITA DE MARTE", "stats": {"label": "DIÂMETRO ESTIMADO", "value": "~760 VEZES O SOL"}, "image_query": "giant red star size comparison with our sun and solar system orbits"},
-        {"headline": "3. A CEBOLA CÓSMICA DE ELEMENTOS", "stats": {"label": "ÚLTIMA ETAPA DE FUSÃO", "value": "NÚCLEO DE FERRO"}, "image_query": "cutaway of massive star interior layers fusion shells glowing core"},
-        {"headline": "4. O GRANDE ESCURECIMENTO", "stats": {"label": "PERDA DE BRILHO (2019-2020)", "value": "~2/3 DA LUZ"}, "image_query": "red supergiant star partially obscured by dark dust cloud ejection"},
-        {"headline": "5. O COLAPSO EM FRAÇÃO DE SEGUNDO", "stats": {"label": "DISTÂNCIA DA TERRA", "value": "+500 ANOS-LUZ"}, "image_query": "supernova explosion massive star shockwave bright blast in space"},
-        {"headline": "6. O ALERTA DOS NEUTRINOS", "stats": {"label": "PRIMEIRO AVISO", "value": "HORAS ANTES DA LUZ"}, "image_query": "underground neutrino detector tank with thousands of golden sensors"}
+        {
+          "headline": "1. A ESTRELA QUE BRILHARÁ DE DIA",
+          "stats": {
+            "label": "BRILHO NA EXPLOSÃO",
+            "value": "COMPARÁVEL À LUA CHEIA"
+          },
+          "image_query": "red supergiant star betelgeuse glowing in orion constellation night sky"
+        },
+        {
+          "headline": "2. UM GIGANTE MAIOR QUE A ÓRBITA DE MARTE",
+          "stats": {
+            "label": "DIÂMETRO ESTIMADO",
+            "value": "~760 VEZES O SOL"
+          },
+          "image_query": "giant red star size comparison with our sun and solar system orbits"
+        },
+        {
+          "headline": "3. A CEBOLA CÓSMICA DE ELEMENTOS",
+          "stats": {
+            "label": "ÚLTIMA ETAPA DE FUSÃO",
+            "value": "NÚCLEO DE FERRO"
+          },
+          "image_query": "cutaway of massive star interior layers fusion shells glowing core"
+        },
+        {
+          "headline": "4. O GRANDE ESCURECIMENTO",
+          "stats": {
+            "label": "PERDA DE BRILHO (2019-2020)",
+            "value": "~2/3 DA LUZ"
+          },
+          "image_query": "red supergiant star partially obscured by dark dust cloud ejection"
+        },
+        {
+          "headline": "5. O COLAPSO EM FRAÇÃO DE SEGUNDO",
+          "stats": {
+            "label": "DISTÂNCIA DA TERRA",
+            "value": "+500 ANOS-LUZ"
+          },
+          "image_query": "supernova explosion massive star shockwave bright blast in space"
+        },
+        {
+          "headline": "6. O ALERTA DOS NEUTRINOS",
+          "stats": {
+            "label": "PRIMEIRO AVISO",
+            "value": "HORAS ANTES DA LUZ"
+          },
+          "image_query": "underground neutrino detector tank with thousands of golden sensors"
+        }
       ]
     },
     {
@@ -22,14 +73,65 @@
       "headline": "O SER VIVO MAIS RESISTENTE DA TERRA",
       "description": "Com menos de um milímetro, o urso-d'água resistiu ao vácuo e à radiação espacial. A biologia por trás da criptobiose e o que ela ensina para missões a Marte.",
       "narration": "Existe um animal com menos de um milímetro que já sobreviveu exposto ao vácuo do espaço. Ele se chama tardígrado, também conhecido como urso-d'água, e vive em musgos, no fundo dos oceanos e até no gelo da Antártida. Em dois mil e sete, uma missão europeia levou tardígrados desidratados para a órbita da Terra e os deixou expostos ao vácuo e à radiação cósmica por dez dias. Ao voltarem, muitos foram reidratados e continuaram vivos, alguns até se reproduzindo normalmente. O segredo está em um estado chamado criptobiose. Quando o ambiente fica hostil, o tardígrado expulsa quase toda a água do corpo, recolhe as patas e se transforma em uma pequena cápsula seca. Seu metabolismo cai para menos de um centésimo de um por cento do normal. Nesse estado, ele aguenta temperaturas próximas do zero absoluto, calor acima de cem graus Celsius por curtos períodos e pressões seis vezes maiores que as do ponto mais profundo do oceano. Pesquisadores japoneses descobriram ainda uma proteína exclusiva desses animais, que envolve o DNA como um escudo e reduz os danos causados pela radiação. Quando essa proteína foi inserida em células humanas em laboratório, elas passaram a resistir melhor aos raios X. Isso abre caminho para proteger astronautas em viagens longas até Marte. Em dois mil e dezenove, uma sonda israelense caiu na Lua carregando tardígrados desidratados. Até hoje, ninguém sabe se eles continuam lá, adormecidos, esperando por uma gota de água. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "tardigrado", "biologia", "astrobiologia", "espaco", "ciencia", "curiosidades", "vida"],
+      "tags": [
+        "scapaticitecnologia",
+        "tardigrado",
+        "biologia",
+        "astrobiologia",
+        "espaco",
+        "ciencia",
+        "curiosidades",
+        "vida"
+      ],
       "chapters": [
-        {"headline": "1. O MICRO-ANIMAL INDESTRUTÍVEL", "stats": {"label": "TAMANHO MÉDIO", "value": "0,5 MILÍMETRO"}, "image_query": "tardigrade water bear microscopic animal scanning electron microscope close up"},
-        {"headline": "2. DEZ DIAS NO VÁCUO DO ESPAÇO", "stats": {"label": "EXPOSIÇÃO EM ÓRBITA", "value": "10 DIAS (2007)"}, "image_query": "small capsule satellite orbiting earth in space sunlight"},
-        {"headline": "3. A CRIPTOBIOSE", "stats": {"label": "METABOLISMO", "value": "< 0,01% DO NORMAL"}, "image_query": "dehydrated tardigrade curled into dry capsule microscope image"},
-        {"headline": "4. LIMITES EXTREMOS", "stats": {"label": "PRESSÃO SUPORTADA", "value": "6x A FOSSA DAS MARIANAS"}, "image_query": "frozen antarctic ice and moss microscopic life extreme environment"},
-        {"headline": "5. O ESCUDO DO DNA", "stats": {"label": "PROTEÇÃO", "value": "MENOS DANOS POR RAIOS X"}, "image_query": "glowing dna double helix protected by shield laboratory visualization"},
-        {"headline": "6. TARDÍGRADOS NA LUA", "stats": {"label": "QUEDA DA SONDA", "value": "ABRIL DE 2019"}, "image_query": "lunar surface crater with crashed small spacecraft earth in sky"}
+        {
+          "headline": "1. O MICRO-ANIMAL INDESTRUTÍVEL",
+          "stats": {
+            "label": "TAMANHO MÉDIO",
+            "value": "0,5 MILÍMETRO"
+          },
+          "image_query": "tardigrade water bear microscopic animal scanning electron microscope close up"
+        },
+        {
+          "headline": "2. DEZ DIAS NO VÁCUO DO ESPAÇO",
+          "stats": {
+            "label": "EXPOSIÇÃO EM ÓRBITA",
+            "value": "10 DIAS (2007)"
+          },
+          "image_query": "small capsule satellite orbiting earth in space sunlight"
+        },
+        {
+          "headline": "3. A CRIPTOBIOSE",
+          "stats": {
+            "label": "METABOLISMO",
+            "value": "< 0,01% DO NORMAL"
+          },
+          "image_query": "dehydrated tardigrade curled into dry capsule microscope image"
+        },
+        {
+          "headline": "4. LIMITES EXTREMOS",
+          "stats": {
+            "label": "PRESSÃO SUPORTADA",
+            "value": "6x A FOSSA DAS MARIANAS"
+          },
+          "image_query": "frozen antarctic ice and moss microscopic life extreme environment"
+        },
+        {
+          "headline": "5. O ESCUDO DO DNA",
+          "stats": {
+            "label": "PROTEÇÃO",
+            "value": "MENOS DANOS POR RAIOS X"
+          },
+          "image_query": "glowing dna double helix protected by shield laboratory visualization"
+        },
+        {
+          "headline": "6. TARDÍGRADOS NA LUA",
+          "stats": {
+            "label": "QUEDA DA SONDA",
+            "value": "ABRIL DE 2019"
+          },
+          "image_query": "lunar surface crater with crashed small spacecraft earth in sky"
+        }
       ]
     },
     {
@@ -38,14 +140,65 @@
       "headline": "O ERRO QUE CRIOU TUDO",
       "description": "O Big Bang deveria ter criado matéria e antimatéria em partes iguais, e tudo teria se aniquilado. Por que sobrou algo? A física do maior mistério da existência.",
       "narration": "De acordo com as leis da física, você não deveria existir. Nem você, nem a Terra, nem as estrelas. No instante do Big Bang, a energia deveria ter criado matéria e antimatéria em quantidades exatamente iguais. A antimatéria é como um gêmeo espelhado da matéria: o elétron, por exemplo, tem o pósitron, com a mesma massa e a carga elétrica oposta. E quando matéria e antimatéria se encontram, elas se aniquilam por completo, transformando-se em um clarão de energia pura. Se as quantidades fossem perfeitamente iguais, todo o universo teria se apagado em luz logo no início. Mas algo aconteceu. Para cada bilhão de pares de partículas aniquiladas, sobrou uma única partícula de matéria. Tudo o que vemos hoje, todas as galáxias, planetas e seres vivos, é feito desse minúsculo excedente. Os físicos chamam essa diferença de quebra de simetria entre matéria e antimatéria. No Grande Colisor de Hádrons, na Suíça, experimentos já mediram pequenas diferenças no comportamento de partículas e antipartículas, mas elas são fracas demais para explicar tudo. Enquanto isso, no laboratório europeu CERN, cientistas conseguem aprisionar átomos de anti-hidrogênio em armadilhas magnéticas. Em dois mil e vinte e três, eles comprovaram que a antimatéria cai para baixo, assim como a matéria comum, descartando a ideia de uma antigravidade. A antimatéria também é a substância mais cara da Terra: produzir um único grama custaria trilhões de dólares. Descobrir por que a matéria venceu essa batalha é responder à pergunta mais antiga de todas: por que existe algo, em vez de nada? Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "antimateria", "bigbang", "fisica", "cern", "particulas", "ciencia", "universo"],
+      "tags": [
+        "scapaticitecnologia",
+        "antimateria",
+        "bigbang",
+        "fisica",
+        "cern",
+        "particulas",
+        "ciencia",
+        "universo"
+      ],
       "chapters": [
-        {"headline": "1. VOCÊ NÃO DEVERIA EXISTIR", "stats": {"label": "PROPORÇÃO PREVISTA", "value": "50% MATÉRIA / 50% ANTIMATÉRIA"}, "image_query": "big bang primordial explosion of energy and particles cosmic origin"},
-        {"headline": "2. O GÊMEO ESPELHADO", "stats": {"label": "PAR DO ELÉTRON", "value": "PÓSITRON (CARGA +)"}, "image_query": "two mirrored glowing particles matter and antimatter symmetry visualization"},
-        {"headline": "3. A ANIQUILAÇÃO TOTAL", "stats": {"label": "RESULTADO DO ENCONTRO", "value": "100% ENERGIA"}, "image_query": "particle annihilation bright flash of gamma rays collision"},
-        {"headline": "4. O EXCEDENTE QUE NOS CRIOU", "stats": {"label": "SOBREVIVENTES", "value": "1 EM 1 BILHÃO"}, "image_query": "galaxies forming in the early universe cosmic web of matter"},
-        {"headline": "5. ANTIMATÉRIA APRISIONADA", "stats": {"label": "TESTE DE QUEDA (2023)", "value": "ELA CAI PARA BAIXO"}, "image_query": "cern antimatter trap laboratory magnetic cylinder blue lights"},
-        {"headline": "6. POR QUE EXISTE ALGO?", "stats": {"label": "CUSTO DE 1 GRAMA", "value": "TRILHÕES DE DÓLARES"}, "image_query": "large hadron collider tunnel superconducting magnets perspective"}
+        {
+          "headline": "1. VOCÊ NÃO DEVERIA EXISTIR",
+          "stats": {
+            "label": "PROPORÇÃO PREVISTA",
+            "value": "50% MATÉRIA / 50% ANTIMATÉRIA"
+          },
+          "image_query": "big bang primordial explosion of energy and particles cosmic origin"
+        },
+        {
+          "headline": "2. O GÊMEO ESPELHADO",
+          "stats": {
+            "label": "PAR DO ELÉTRON",
+            "value": "PÓSITRON (CARGA +)"
+          },
+          "image_query": "two mirrored glowing particles matter and antimatter symmetry visualization"
+        },
+        {
+          "headline": "3. A ANIQUILAÇÃO TOTAL",
+          "stats": {
+            "label": "RESULTADO DO ENCONTRO",
+            "value": "100% ENERGIA"
+          },
+          "image_query": "particle annihilation bright flash of gamma rays collision"
+        },
+        {
+          "headline": "4. O EXCEDENTE QUE NOS CRIOU",
+          "stats": {
+            "label": "SOBREVIVENTES",
+            "value": "1 EM 1 BILHÃO"
+          },
+          "image_query": "galaxies forming in the early universe cosmic web of matter"
+        },
+        {
+          "headline": "5. ANTIMATÉRIA APRISIONADA",
+          "stats": {
+            "label": "TESTE DE QUEDA (2023)",
+            "value": "ELA CAI PARA BAIXO"
+          },
+          "image_query": "cern antimatter trap laboratory magnetic cylinder blue lights"
+        },
+        {
+          "headline": "6. POR QUE EXISTE ALGO?",
+          "stats": {
+            "label": "CUSTO DE 1 GRAMA",
+            "value": "TRILHÕES DE DÓLARES"
+          },
+          "image_query": "large hadron collider tunnel superconducting magnets perspective"
+        }
       ]
     },
     {
@@ -54,14 +207,65 @@
       "headline": "AS PARTÍCULAS QUE ATRAVESSAM TUDO",
       "description": "Neutrinos atravessam a Terra inteira sem tocar em nada. Como os cientistas conseguem detectá-los e por que eles renderam um Prêmio Nobel.",
       "narration": "Neste exato segundo, cerca de cem trilhões de partículas estão atravessando o seu corpo, e você não sente absolutamente nada. Elas se chamam neutrinos e são conhecidas como partículas fantasmas. A maior parte vem do núcleo do Sol, onde a fusão do hidrogênio em hélio libera essas partículas quase sem massa e sem carga elétrica. Como elas quase não interagem com a matéria, atravessam o planeta inteiro como se ele fosse transparente. À noite, os neutrinos solares continuam chegando até você, depois de cruzar a Terra pelo outro lado. Para ter boas chances de deter um único neutrino, seria preciso uma parede de chumbo com um ano-luz de espessura. Por isso, os cientistas constroem detectores gigantescos. No Japão, o Super-Kamiokande é um tanque subterrâneo com cinquenta mil toneladas de água ultrapura, cercado por mais de onze mil sensores de luz. Na Antártida, um observatório usa um quilômetro cúbico de gelo como detector. Quando, raramente, um neutrino colide com um átomo, ele produz um minúsculo clarão azulado que denuncia sua passagem. Em mil novecentos e noventa e oito, os físicos descobriram que os neutrinos mudam de identidade enquanto viajam, alternando entre três tipos diferentes. Essa descoberta provou que eles têm massa e rendeu o Prêmio Nobel de Física de dois mil e quinze. E em mil novecentos e oitenta e sete, detectores registraram uma rajada de neutrinos horas antes de a luz de uma supernova chegar à Terra. Eles são mensageiros que escapam de onde a própria luz fica presa. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "neutrinos", "fisica", "particulas", "nobel", "sol", "ciencia", "curiosidades"],
+      "tags": [
+        "scapaticitecnologia",
+        "neutrinos",
+        "fisica",
+        "particulas",
+        "nobel",
+        "sol",
+        "ciencia",
+        "curiosidades"
+      ],
       "chapters": [
-        {"headline": "1. CEM TRILHÕES POR SEGUNDO", "stats": {"label": "PASSANDO POR VOCÊ", "value": "~100 TRILHÕES/S"}, "image_query": "invisible ghost particles streaming through human silhouette light rays"},
-        {"headline": "2. NASCIDOS NO NÚCLEO DO SOL", "stats": {"label": "ORIGEM PRINCIPAL", "value": "FUSÃO SOLAR"}, "image_query": "sun core nuclear fusion glowing plasma interior visualization"},
-        {"headline": "3. A TERRA É TRANSPARENTE", "stats": {"label": "BLINDAGEM NECESSÁRIA", "value": "1 ANO-LUZ DE CHUMBO"}, "image_query": "planet earth from space with rays passing straight through it"},
-        {"headline": "4. O TANQUE GIGANTE DO JAPÃO", "stats": {"label": "ÁGUA ULTRAPURA", "value": "50.000 TONELADAS"}, "image_query": "super kamiokande detector interior golden photomultiplier tubes"},
-        {"headline": "5. O CLARÃO AZUL", "stats": {"label": "NOBEL DE FÍSICA", "value": "2015"}, "image_query": "cherenkov radiation blue glow in water detector"},
-        {"headline": "6. MENSAGEIROS DAS SUPERNOVAS", "stats": {"label": "ALERTA DE 1987", "value": "HORAS ANTES DA LUZ"}, "image_query": "supernova 1987a remnant ring hubble image"}
+        {
+          "headline": "1. CEM TRILHÕES POR SEGUNDO",
+          "stats": {
+            "label": "PASSANDO POR VOCÊ",
+            "value": "~100 TRILHÕES/S"
+          },
+          "image_query": "invisible ghost particles streaming through human silhouette light rays"
+        },
+        {
+          "headline": "2. NASCIDOS NO NÚCLEO DO SOL",
+          "stats": {
+            "label": "ORIGEM PRINCIPAL",
+            "value": "FUSÃO SOLAR"
+          },
+          "image_query": "sun core nuclear fusion glowing plasma interior visualization"
+        },
+        {
+          "headline": "3. A TERRA É TRANSPARENTE",
+          "stats": {
+            "label": "BLINDAGEM NECESSÁRIA",
+            "value": "1 ANO-LUZ DE CHUMBO"
+          },
+          "image_query": "planet earth from space with rays passing straight through it"
+        },
+        {
+          "headline": "4. O TANQUE GIGANTE DO JAPÃO",
+          "stats": {
+            "label": "ÁGUA ULTRAPURA",
+            "value": "50.000 TONELADAS"
+          },
+          "image_query": "super kamiokande detector interior golden photomultiplier tubes"
+        },
+        {
+          "headline": "5. O CLARÃO AZUL",
+          "stats": {
+            "label": "NOBEL DE FÍSICA",
+            "value": "2015"
+          },
+          "image_query": "cherenkov radiation blue glow in water detector"
+        },
+        {
+          "headline": "6. MENSAGEIROS DAS SUPERNOVAS",
+          "stats": {
+            "label": "ALERTA DE 1987",
+            "value": "HORAS ANTES DA LUZ"
+          },
+          "image_query": "supernova 1987a remnant ring hubble image"
+        }
       ]
     },
     {
@@ -70,14 +274,65 @@
       "headline": "O GÊMEO MALIGNO DA TERRA",
       "description": "Mais de 460 °C, chuva de ácido e pressão esmagadora. Como um planeta tão parecido com o nosso se transformou no lugar mais hostil do Sistema Solar.",
       "narration": "Vênus tem quase o mesmo tamanho da Terra, uma massa parecida e já foi chamado de planeta gêmeo. Mas pousar lá seria a pior viagem da sua vida. A temperatura na superfície passa de quatrocentos e sessenta graus Celsius, quente o suficiente para derreter chumbo. Vênus é mais quente que Mercúrio, mesmo estando quase duas vezes mais longe do Sol. A culpa é de uma atmosfera composta por noventa e seis por cento de gás carbônico, tão densa que a pressão na superfície equivale a estar a novecentos metros de profundidade no oceano. Esse cobertor de gás prende o calor do Sol em um efeito estufa descontrolado, sem nenhuma chance de escapar. Acima disso, nuvens espessas de ácido sulfúrico cobrem o planeta inteiro e refletem a luz solar, fazendo de Vênus o ponto mais brilhante do céu noturno depois da Lua. As sondas soviéticas Venera foram as únicas a pousar e enviar imagens da superfície. A mais resistente funcionou por pouco mais de duas horas antes de ser esmagada e cozida. Vênus também gira ao contrário da maioria dos planetas, e tão devagar que um dia lá dura mais do que um ano inteiro. Muitos cientistas acreditam que Vênus pode ter tido oceanos de água há bilhões de anos, antes que o aumento gradual do brilho do Sol desencadeasse um efeito estufa sem volta. Novas missões da NASA e da Agência Espacial Europeia vão voltar a Vênus na próxima década para descobrir como um mundo parecido com o nosso se tornou o planeta mais hostil do Sistema Solar. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "venus", "planetas", "efeitoestufa", "sistemasolar", "astronomia", "ciencia", "nasa"],
+      "tags": [
+        "scapaticitecnologia",
+        "venus",
+        "planetas",
+        "efeitoestufa",
+        "sistemasolar",
+        "astronomia",
+        "ciencia",
+        "nasa"
+      ],
       "chapters": [
-        {"headline": "1. O PLANETA GÊMEO", "stats": {"label": "TAMANHO", "value": "95% DA TERRA"}, "image_query": "planet venus thick yellow clouds full disk from space"},
-        {"headline": "2. QUENTE O BASTANTE PARA DERRETER CHUMBO", "stats": {"label": "TEMPERATURA", "value": "+460 °C"}, "image_query": "venus volcanic surface glowing lava hellish orange landscape"},
-        {"headline": "3. O EFEITO ESTUFA DESCONTROLADO", "stats": {"label": "PRESSÃO NO SOLO", "value": "~92x A DA TERRA"}, "image_query": "dense toxic carbon dioxide atmosphere trapping heat planet visualization"},
-        {"headline": "4. NUVENS DE ÁCIDO SULFÚRICO", "stats": {"label": "COBERTURA", "value": "100% DO PLANETA"}, "image_query": "swirling sulfuric acid clouds venus ultraviolet image"},
-        {"headline": "5. AS SONDAS ESMAGADAS", "stats": {"label": "RECORDE DE SOBREVIVÊNCIA", "value": "~2 HORAS"}, "image_query": "soviet venera lander probe on rocky venus surface"},
-        {"headline": "6. OS OCEANOS PERDIDOS", "stats": {"label": "DIA VENUSIANO", "value": "243 DIAS TERRESTRES"}, "image_query": "ancient venus with oceans and clouds artist concept"}
+        {
+          "headline": "1. O PLANETA GÊMEO",
+          "stats": {
+            "label": "TAMANHO",
+            "value": "95% DA TERRA"
+          },
+          "image_query": "planet venus thick yellow clouds full disk from space"
+        },
+        {
+          "headline": "2. QUENTE O BASTANTE PARA DERRETER CHUMBO",
+          "stats": {
+            "label": "TEMPERATURA",
+            "value": "+460 °C"
+          },
+          "image_query": "venus volcanic surface glowing lava hellish orange landscape"
+        },
+        {
+          "headline": "3. O EFEITO ESTUFA DESCONTROLADO",
+          "stats": {
+            "label": "PRESSÃO NO SOLO",
+            "value": "~92x A DA TERRA"
+          },
+          "image_query": "dense toxic carbon dioxide atmosphere trapping heat planet visualization"
+        },
+        {
+          "headline": "4. NUVENS DE ÁCIDO SULFÚRICO",
+          "stats": {
+            "label": "COBERTURA",
+            "value": "100% DO PLANETA"
+          },
+          "image_query": "swirling sulfuric acid clouds venus ultraviolet image"
+        },
+        {
+          "headline": "5. AS SONDAS ESMAGADAS",
+          "stats": {
+            "label": "RECORDE DE SOBREVIVÊNCIA",
+            "value": "~2 HORAS"
+          },
+          "image_query": "soviet venera lander probe on rocky venus surface"
+        },
+        {
+          "headline": "6. OS OCEANOS PERDIDOS",
+          "stats": {
+            "label": "DIA VENUSIANO",
+            "value": "243 DIAS TERRESTRES"
+          },
+          "image_query": "ancient venus with oceans and clouds artist concept"
+        }
       ]
     },
     {
@@ -86,14 +341,65 @@
       "headline": "O PLANETA QUE PERDEU SEUS OCEANOS",
       "description": "Há 4 bilhões de anos, Marte tinha rios e lagos. A perda do campo magnético e o vento solar transformaram o planeta em um deserto congelado.",
       "narration": "Há cerca de quatro bilhões de anos, Marte tinha rios, lagos e talvez até um oceano cobrindo boa parte do hemisfério norte. Hoje, é um deserto congelado, com temperatura média de sessenta graus negativos. O que aconteceu? As pistas estão espalhadas pela superfície. Os jipes-robôs da NASA encontraram pedras arredondadas pela correnteza, sedimentos em camadas e minerais que só se formam na presença de água. A cratera Jezero, explorada pelo Perseverance, é o leito de um antigo lago, com um delta de rio ainda preservado. O grande vilão dessa história foi o próprio interior do planeta. Marte é bem menor que a Terra e esfriou mais rápido. Quando seu núcleo de ferro deixou de se movimentar, o planeta perdeu o campo magnético que funcionava como um escudo protetor. Sem essa proteção, o vento solar, um fluxo constante de partículas carregadas vindas do Sol, começou a arrancar a atmosfera marciana, molécula por molécula. Uma sonda da NASA que orbita Marte desde dois mil e catorze mediu esse processo acontecendo ao vivo, especialmente durante tempestades solares. Com uma atmosfera cada vez mais fina, a pressão caiu tanto que a água líquida não conseguia mais permanecer na superfície: ela evaporava ou congelava. Parte dessa água escapou para o espaço, mas outra parte ainda está lá, presa nas calotas polares e escondida no subsolo. Dados sísmicos recentes sugerem que pode haver grandes reservatórios de água líquida a vários quilômetros de profundidade. E onde existe água, a busca por sinais de vida antiga continua. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "marte", "agua", "perseverance", "nasa", "planetas", "astronomia", "ciencia"],
+      "tags": [
+        "scapaticitecnologia",
+        "marte",
+        "agua",
+        "perseverance",
+        "nasa",
+        "planetas",
+        "astronomia",
+        "ciencia"
+      ],
       "chapters": [
-        {"headline": "1. O MARTE AZUL", "stats": {"label": "HÁ 4 BILHÕES DE ANOS", "value": "RIOS E OCEANOS"}, "image_query": "ancient mars with blue ocean and rivers artist concept"},
-        {"headline": "2. AS PROVAS NA SUPERFÍCIE", "stats": {"label": "TEMPERATURA MÉDIA HOJE", "value": "-60 °C"}, "image_query": "mars rover on red rocky terrain with sedimentary layers"},
-        {"headline": "3. O DELTA DA CRATERA JEZERO", "stats": {"label": "EXPLORADA POR", "value": "PERSEVERANCE (2021)"}, "image_query": "jezero crater ancient river delta mars orbital image"},
-        {"headline": "4. O ESCUDO QUE DESLIGOU", "stats": {"label": "CAMPO MAGNÉTICO", "value": "PERDIDO HÁ BILHÕES DE ANOS"}, "image_query": "solar wind stripping atmosphere from mars magnetic field visualization"},
-        {"headline": "5. A ATMOSFERA ARRANCADA", "stats": {"label": "PRESSÃO ATUAL", "value": "~0,6% DA TERRA"}, "image_query": "mars thin atmosphere limb from orbit sunrise"},
-        {"headline": "6. A ÁGUA ESCONDIDA", "stats": {"label": "ONDE ESTÁ", "value": "POLOS E SUBSOLO"}, "image_query": "mars polar ice cap from orbit white swirls"}
+        {
+          "headline": "1. O MARTE AZUL",
+          "stats": {
+            "label": "HÁ 4 BILHÕES DE ANOS",
+            "value": "RIOS E OCEANOS"
+          },
+          "image_query": "ancient mars with blue ocean and rivers artist concept"
+        },
+        {
+          "headline": "2. AS PROVAS NA SUPERFÍCIE",
+          "stats": {
+            "label": "TEMPERATURA MÉDIA HOJE",
+            "value": "-60 °C"
+          },
+          "image_query": "mars rover on red rocky terrain with sedimentary layers"
+        },
+        {
+          "headline": "3. O DELTA DA CRATERA JEZERO",
+          "stats": {
+            "label": "EXPLORADA POR",
+            "value": "PERSEVERANCE (2021)"
+          },
+          "image_query": "jezero crater ancient river delta mars orbital image"
+        },
+        {
+          "headline": "4. O ESCUDO QUE DESLIGOU",
+          "stats": {
+            "label": "CAMPO MAGNÉTICO",
+            "value": "PERDIDO HÁ BILHÕES DE ANOS"
+          },
+          "image_query": "solar wind stripping atmosphere from mars magnetic field visualization"
+        },
+        {
+          "headline": "5. A ATMOSFERA ARRANCADA",
+          "stats": {
+            "label": "PRESSÃO ATUAL",
+            "value": "~0,6% DA TERRA"
+          },
+          "image_query": "mars thin atmosphere limb from orbit sunrise"
+        },
+        {
+          "headline": "6. A ÁGUA ESCONDIDA",
+          "stats": {
+            "label": "ONDE ESTÁ",
+            "value": "POLOS E SUBSOLO"
+          },
+          "image_query": "mars polar ice cap from orbit white swirls"
+        }
       ]
     },
     {
@@ -102,14 +408,527 @@
       "headline": "O DIA EM QUE O SOL VAI CRESCER",
       "description": "O Sol está na metade da vida. Antes de virar gigante vermelha, ele já terá evaporado os oceanos. A linha do tempo completa do destino da Terra.",
       "narration": "O Sol não vai durar para sempre. Ele tem cerca de quatro vírgula seis bilhões de anos e está mais ou menos na metade da sua vida. Mas o problema para a Terra vai começar muito antes do seu fim. A cada bilhão de anos, o Sol fica cerca de dez por cento mais brilhante. Daqui a aproximadamente um bilhão de anos, esse aumento será suficiente para evaporar os oceanos e transformar a Terra em um deserto escaldante, muito antes de qualquer transformação dramática. Daqui a cerca de cinco bilhões de anos, o hidrogênio do núcleo solar vai se esgotar. O núcleo vai se contrair e esquentar, enquanto as camadas externas se expandem de forma gigantesca. O Sol vai se transformar em uma gigante vermelha, centenas de vezes maior do que é hoje. Mercúrio e Vênus serão engolidos. O destino da Terra ainda é debatido: nessa fase, o Sol perderá muita massa, o que enfraquece sua gravidade e afasta as órbitas dos planetas. Mesmo assim, muitos modelos indicam que a Terra também acabará puxada para dentro da atmosfera solar. Enquanto isso, as luas geladas de Júpiter e Saturno poderão ganhar uma temporada de calor, com água líquida na superfície. No fim, o Sol vai expelir suas camadas externas, formando uma nebulosa planetária colorida, como as que o telescópio James Webb fotografa hoje. No centro, restará uma anã branca: um núcleo do tamanho da Terra, com cerca de metade da massa do Sol, esfriando lentamente por trilhões de anos. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "sol", "gigantevermelha", "fimdaterra", "astronomia", "estrelas", "ciencia", "universo"],
+      "tags": [
+        "scapaticitecnologia",
+        "sol",
+        "gigantevermelha",
+        "fimdaterra",
+        "astronomia",
+        "estrelas",
+        "ciencia",
+        "universo"
+      ],
       "chapters": [
-        {"headline": "1. A METADE DA VIDA DO SOL", "stats": {"label": "IDADE ATUAL", "value": "4,6 BILHÕES DE ANOS"}, "image_query": "the sun full disk solar flares sdo close up"},
-        {"headline": "2. OS OCEANOS VÃO FERVER", "stats": {"label": "EM ~1 BILHÃO DE ANOS", "value": "+10% DE BRILHO"}, "image_query": "scorched dry earth with evaporated oceans under blazing sun"},
-        {"headline": "3. O NASCIMENTO DA GIGANTE VERMELHA", "stats": {"label": "EM ~5 BILHÕES DE ANOS", "value": "CENTENAS DE VEZES MAIOR"}, "image_query": "red giant sun expanding over inner planets horizon"},
-        {"headline": "4. MERCÚRIO E VÊNUS ENGOLIDOS", "stats": {"label": "DESTINO DA TERRA", "value": "PROVAVELMENTE ENGOLIDA"}, "image_query": "planet being swallowed by giant red star surface"},
-        {"headline": "5. A NEBULOSA PLANETÁRIA", "stats": {"label": "CAMADAS EXPELIDAS", "value": "NUVEM COLORIDA"}, "image_query": "planetary nebula ring nebula james webb colorful shells"},
-        {"headline": "6. A ANÃ BRANCA ETERNA", "stats": {"label": "TAMANHO FINAL", "value": "IGUAL À TERRA"}, "image_query": "white dwarf star small bright core in center of nebula"}
+        {
+          "headline": "1. A METADE DA VIDA DO SOL",
+          "stats": {
+            "label": "IDADE ATUAL",
+            "value": "4,6 BILHÕES DE ANOS"
+          },
+          "image_query": "the sun full disk solar flares sdo close up"
+        },
+        {
+          "headline": "2. OS OCEANOS VÃO FERVER",
+          "stats": {
+            "label": "EM ~1 BILHÃO DE ANOS",
+            "value": "+10% DE BRILHO"
+          },
+          "image_query": "scorched dry earth with evaporated oceans under blazing sun"
+        },
+        {
+          "headline": "3. O NASCIMENTO DA GIGANTE VERMELHA",
+          "stats": {
+            "label": "EM ~5 BILHÕES DE ANOS",
+            "value": "CENTENAS DE VEZES MAIOR"
+          },
+          "image_query": "red giant sun expanding over inner planets horizon"
+        },
+        {
+          "headline": "4. MERCÚRIO E VÊNUS ENGOLIDOS",
+          "stats": {
+            "label": "DESTINO DA TERRA",
+            "value": "PROVAVELMENTE ENGOLIDA"
+          },
+          "image_query": "planet being swallowed by giant red star surface"
+        },
+        {
+          "headline": "5. A NEBULOSA PLANETÁRIA",
+          "stats": {
+            "label": "CAMADAS EXPELIDAS",
+            "value": "NUVEM COLORIDA"
+          },
+          "image_query": "planetary nebula ring nebula james webb colorful shells"
+        },
+        {
+          "headline": "6. A ANÃ BRANCA ETERNA",
+          "stats": {
+            "label": "TAMANHO FINAL",
+            "value": "IGUAL À TERRA"
+          },
+          "image_query": "white dwarf star small bright core in center of nebula"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-034-james-webb-l2-shield",
+      "title": "O escudo de 5 camadas que protege o Telescópio James Webb no frio extremo",
+      "headline": "O GUARDA-SOL ESPACIAL DE 5 CAMADAS",
+      "description": "Um lado do James Webb ferve a 85 °C enquanto o espelho trabalha a -233 °C. Entenda a engenharia do escudo do tamanho de uma quadra de tênis.",
+      "narration": "Para enxergar as primeiras galáxias do universo no infravermelho, o Telescópio Espacial James Webb enfrenta um desafio térmico absurdo: seus detectores precisam ficar mais frios do que o nitrogênio líquido, perto de duzentos e trinta graus negativos, para que o próprio calor do telescópio não cegue suas imagens. Mas o Sol brilha sem parar lá fora, aquecendo o lado iluminado da nave a oitenta e cinco graus Celsius. Como resolver uma diferença de mais de trezentos graus em poucos metros? A resposta é um guarda-sol gigante do tamanho de uma quadra de tênis, feito com cinco folhas ultrafinas de um polímero chamado Kapton, revestidas de alumínio e silício. Cada camada é mais fina que um fio de cabelo humano e separada por vácuo vazio. O truque genial está nos espaços entre as folhas: o calor que atravessa a primeira camada irradia para os lados no vácuo, reduzindo drasticamente a temperatura antes de chegar à camada seguinte. Assim, a energia solar cai passo a passo até sobrar menos de um watt passando pela quinta folha! Dobrado como um origami complexo dentro do foguete Ariane cinco, o escudo teve que abrir no espaço acionando dezenas de cabos, motores e polias sem nenhum astronauta por perto para ajudar. Um único rasgo fatal poderia ter encerrado a missão. Mas tudo funcionou com precisão cirúrgica, permitindo que o espelho dourado observe o universo primordial em silêncio térmico quase absoluto. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "jameswebb",
+        "engenharia",
+        "nasa",
+        "telescopio",
+        "astronomia",
+        "espaco"
+      ],
+      "chapters": [
+        {
+          "headline": "1. DIFERENÇA DE 300 °C",
+          "stats": {
+            "label": "LADO QUENTE vs FRIO",
+            "value": "+85 °C / -233 °C"
+          },
+          "image_query": "james webb space telescope sunshield five layers nasa"
+        },
+        {
+          "headline": "2. TAMANHO DE UMA QUADRA DE TÊNIS",
+          "stats": {
+            "label": "DIMENSÕES",
+            "value": "21 x 14 METROS"
+          },
+          "image_query": "james webb sunshield cleanroom testing northrop grumman"
+        },
+        {
+          "headline": "3. CINCO FOLHAS DE KAPTON",
+          "stats": {
+            "label": "ESPESSURA",
+            "value": "MENOR QUE FIO DE CABELO"
+          },
+          "image_query": "kapton foil golden thermal blanket spacecraft"
+        },
+        {
+          "headline": "4. O VÁCUO COMO ISOLANTE",
+          "stats": {
+            "label": "CALOR QUE ATRAVESSA",
+            "value": "< 1 WATT NA 5ª CAMADA"
+          },
+          "image_query": "james webb space telescope infrared shield space"
+        },
+        {
+          "headline": "5. ORIGAMI DE ALTA PRECISÃO",
+          "stats": {
+            "label": "LANÇAMENTO",
+            "value": "ARIANE 5 (DEZ/2021)"
+          },
+          "image_query": "ariane 5 rocket launch james webb space telescope"
+        },
+        {
+          "headline": "6. SILÊNCIO TÉRMICO NO PONTO L2",
+          "stats": {
+            "label": "DISTÂNCIA DA TERRA",
+            "value": "1,5 MILHÃO DE KM"
+          },
+          "image_query": "james webb mirror hexagon gold segments space"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-035-cern-lhc-higgs-boson",
+      "title": "Como o maior acelerador de partículas do mundo encontrou a partícula que dá massa ao universo",
+      "headline": "A CAÇA AO BÓSON DE HIGGS",
+      "description": "27 km sob a Suíça e a França, prótons colidem perto da velocidade da luz para revelar o campo invisível que impede átomos de voarem sem massa.",
+      "narration": "A cem metros de profundidade sob a fronteira entre a Suíça e a França existe a maior máquina já construída pela humanidade: o Grande Colisor de Hádrons, um anel subterrâneo de vinte e sete quilômetros onde prótons são acelerados a noventa e nove vírgula nove nove nove nove nove nove por cento da velocidade da luz. Quando esses feixes colidem frente a frente dentro de detectores do tamanho de prédios de cinco andares, a energia concentrada recria por frações minúsculas de segundo as condições logo após o Big Bang. Foi ali que, em quatro de julho de dois mil e doze, os físicos confirmaram a existência da peça mais procurada da física moderna: o Bóson de Higgs. Mas por que ele importa tanto? Sem o campo de Higgs preenchendo todo o espaço, partículas fundamentais como elétrons e quarks não teriam massa nenhuma e viajariam para sempre na velocidade da luz — impossibilitando a formação de átomos, estrelas, planetas e da própria vida. O campo funciona como um meio cósmico invisível: algumas partículas passam por ele sem resistência, como o fóton da luz; outras interagem fortemente e ganham inércia, ou seja, massa. O Bóson de Higgs é a menor vibração possível desse campo invisível, durando apenas um sextilionésimo de segundo antes de se transformar em outras partículas que os sensores do CERN reconstroem. Essa descoberta completou o Modelo Padrão da física e abriu novas perguntas sobre a matéria escura. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "cern",
+        "bosondehiggs",
+        "fisica",
+        "particulas",
+        "lhc",
+        "ciencia"
+      ],
+      "chapters": [
+        {
+          "headline": "1. UM ANEL DE 27 QUILÔMETROS",
+          "stats": {
+            "label": "PROFUNDIDADE",
+            "value": "~100 METROS NO SUBSOLO"
+          },
+          "image_query": "large hadron collider cern underground tunnel blue magnets"
+        },
+        {
+          "headline": "2. COLISÕES PERTO DA LUZ",
+          "stats": {
+            "label": "VELOCIDADE DOS PRÓTONS",
+            "value": "99,999999% DA LUZ"
+          },
+          "image_query": "atlas detector cern particle collision event display"
+        },
+        {
+          "headline": "3. O CAMPO INVISÍVEL DO ESPAÇO",
+          "stats": {
+            "label": "SEM O CAMPO HIGGS",
+            "value": "ÁTOMOS NÃO EXISTIRIAM"
+          },
+          "image_query": "cms detector cern huge cylindrical cavern"
+        },
+        {
+          "headline": "4. 4 DE JULHO DE 2012",
+          "stats": {
+            "label": "VIDA DO BÓSON",
+            "value": "10^-22 SEGUNDOS"
+          },
+          "image_query": "higgs boson decay tracks four leptons cern"
+        },
+        {
+          "headline": "5. PREENCHENDO O MODELO PADRÃO",
+          "stats": {
+            "label": "NOBEL DE FÍSICA",
+            "value": "2013 (HIGGS E ENGLERT)"
+          },
+          "image_query": "cern control room physicists screens data"
+        },
+        {
+          "headline": "6. PRÓXIMO ALVO: MATÉRIA ESCURA",
+          "stats": {
+            "label": "UPGRADE ATUAL",
+            "value": "HIGH-LUMINOSITY LHC"
+          },
+          "image_query": "superconducting magnet assembly cern laboratory"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-036-enceladus-ice-geysers",
+      "title": "Encélado: a lua congelada que cospe água do seu oceano direto para o espaço",
+      "headline": "OS GÊISERES DE ENCÉLADO",
+      "description": "Com apenas 500 km de largura, a lua de Saturno lança jatos de vapor e sais orgânicos a centenas de quilômetros de altura, provando ter um mar ativo.",
+      "narration": "Imagine uma pequena lua gelada com apenas quinhentos quilômetros de largura — menor que o estado de São Paulo — escondendo um oceano líquido quente sob sua crosta branca e atirando jatos gigantescos desse mar direto para o espaço! Essa lua existe e orbita Saturno: chama-se Encélado. Quando a sonda Cassini chegou perto dela, flagrou dezenas de gêiseres saindo por rachaduras azuladas perto do polo sul, conhecidas como listras de tigre. Os jatos sobem a centenas de quilômetros de altitude e são tão fartos que alimentam um dos anéis inteiros de Saturno com cristais de gelo! O mais empolgante aconteceu quando a Cassini atravessou literalmente essas nuvens de vapor sem precisar pousar nem perfurar um metro de gelo: seus espectrômetros detectaram água salgada, moléculas orgânicas complexas, sílica nanométrica e gás hidrogênio. Na Terra, essa combinação exata só surge em fontes hidrotermais no fundo escuro dos oceanos — ambientes onde micróbios sobrevivem sem precisar da luz do Sol, usando energia química das rochas quentes! Como a gravidade de Saturno estica e aquece o núcleo rochoso de Encélado sem parar, aquele oceano oculto tem calor, água líquida e química orgânica ao mesmo tempo. Por isso muitos astrobiólogos consideram Encélado o lugar mais fácil para testar se existe vida microbiana no Sistema Solar. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "encelado",
+        "saturno",
+        "cassini",
+        "astrobiologia",
+        "nasa",
+        "astronomia"
+      ],
+      "chapters": [
+        {
+          "headline": "1. MENOR QUE SÃO PAULO",
+          "stats": {
+            "label": "DIÂMETRO",
+            "value": "~504 QUILÔMETROS"
+          },
+          "image_query": "enceladus icy moon saturn bright surface cassini"
+        },
+        {
+          "headline": "2. AS LISTRAS DE TIGRE",
+          "stats": {
+            "label": "JATOS DO POLO SUL",
+            "value": "ÁGUA E CRISTAIS DE GELO"
+          },
+          "image_query": "enceladus water vapor plumes erupting south pole cassini"
+        },
+        {
+          "headline": "3. ALIMENTANDO OS ANÉIS DE SATURNO",
+          "stats": {
+            "label": "ANEL GERADO",
+            "value": "ANEL E DE SATURNO"
+          },
+          "image_query": "saturn rings enceladus backlit sunlight cassini"
+        },
+        {
+          "headline": "4. AMOSTRAGEM SEM POUSAR",
+          "stats": {
+            "label": "HIDROGÊNIO DETECTADO",
+            "value": "INDÍCIO HIDROTERMAL"
+          },
+          "image_query": "cassini spacecraft flying through icy plume saturn"
+        },
+        {
+          "headline": "5. FONTES QUENTES NO ESCURO",
+          "stats": {
+            "label": "INGREDIENTES",
+            "value": "ÁGUA + CALOR + ORGÂNICOS"
+          },
+          "image_query": "deep ocean hydrothermal vent black smoker seafloor"
+        },
+        {
+          "headline": "6. ALVO DE FUTURAS MISSÕES",
+          "stats": {
+            "label": "HABITABILIDADE",
+            "value": "PRIORIDADE MÁXIMA"
+          },
+          "image_query": "ice moon cutaway ocean hydrothermal core"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-037-parker-solar-probe-touch-sun",
+      "title": "A sonda da NASA que tocou a atmosfera do Sol e virou o objeto mais rápido da história",
+      "headline": "TOCANDO A ATMOSFERA DO SOL",
+      "description": "Protegida por um escudo de carbono a mais de 1.300 °C, a Parker Solar Probe superou 630 mil km/h ao mergulhar dentro da coroa solar.",
+      "narration": "Nenhuma máquina feita pelo ser humano jamais chegou tão perto de uma estrela quanto a sonda Parker Solar Probe da NASA. Lançada em dois mil e dezoito, ela já mergulhou literalmente dentro da coroa — a atmosfera externa superaquecida do Sol — quebrando todos os recordes de velocidade já registrados por um objeto construído pela humanidade: mais de seiscentos e trinta mil quilômetros por hora! Nessa velocidade vertiginosa, você cruzaria o Brasil inteiro de norte a sul em menos de trinta segundos. Para não derreter ao enfrentar uma radiação centenas de vezes mais intensa que a recebida pela Terra, toda a eletrônica da nave se esconde atrás de um escudo de espuma de carbono com onze centímetros de espessura e pintura cerâmica branca. Enquanto a face frontal do escudo ultrapassa mil e trezentos graus Celsius, os computadores logo atrás permanecem confortavelmente a cerca de trinta graus! Mas qual o objetivo de correr tanto risco? Resolver um dos maiores enigmas da astronomia: por que a superfície visível do Sol tem cerca de cinco mil e quinhentos graus, enquanto a coroa ao redor dela salta misteriosamente para mais de um milhão de graus? Mergulhando direto nas linhas magnéticas solares, a Parker descobriu zigue-zagues magnéticos gigantes que aceleram o vento solar — ajudando a prever tempestades espaciais antes que atinjam nossos satélites e redes elétricas. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "parkersolarprobe",
+        "sol",
+        "nasa",
+        "velocidade",
+        "astronomia",
+        "engenharia"
+      ],
+      "chapters": [
+        {
+          "headline": "1. DENTRO DA COROA SOLAR",
+          "stats": {
+            "label": "LANÇAMENTO",
+            "value": "AGOSTO DE 2018"
+          },
+          "image_query": "parker solar probe spacecraft approaching sun corona nasa"
+        },
+        {
+          "headline": "2. O OBJETO MAIS RÁPIDO DA HISTÓRIA",
+          "stats": {
+            "label": "VELOCIDADE RECORDE",
+            "value": "+635.000 KM/H"
+          },
+          "image_query": "sun solar flare plasma eruption sdo extreme ultraviolet"
+        },
+        {
+          "headline": "3. ESCUDO DE CARBONO A 1.300 °C",
+          "stats": {
+            "label": "ATRÁS DO ESCUDO",
+            "value": "~30 °C TEMPERATURA INTERNA"
+          },
+          "image_query": "parker solar probe thermal protection heat shield testing"
+        },
+        {
+          "headline": "4. O PARADOXO DA COROA SOLAR",
+          "stats": {
+            "label": "COROA vs SUPERFÍCIE",
+            "value": "+1 MILHÃO °C vs 5.500 °C"
+          },
+          "image_query": "solar corona magnetic loops total eclipse nasa"
+        },
+        {
+          "headline": "5. ZIGUE-ZAGUES MAGNÉTICOS",
+          "stats": {
+            "label": "DESCOBERTA",
+            "value": "ORIGEM DO VENTO SOLAR"
+          },
+          "image_query": "solar wind magnetic switchbacks sun space visualization"
+        },
+        {
+          "headline": "6. PROTEGENDO A TERRA",
+          "stats": {
+            "label": "UTILIDADE",
+            "value": "PREVISÃO DE TEMPESTADES"
+          },
+          "image_query": "coronal mass ejection sun earth magnetosphere"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-038-icecube-antarctica-neutrinos",
+      "title": "Por que cientistas enterraram um telescópio de 1 bilhão de toneladas dentro do gelo da Antártida?",
+      "headline": "O TELESCÓPIO SOB O GELO POLAR",
+      "description": "O observatório IceCube usa um quilômetro cúbico de gelo puro e escuro na Antártida para capturar neutrinos vindos de galáxias distantes.",
+      "narration": "Quando imaginamos um telescópio, pensamos em cúpulas no topo de montanhas secas apontadas para as estrelas. Mas no Polo Sul geográfico existe um dos observatórios mais estranhos e geniais do planeta: o IceCube, um telescópio enterrado a até dois quilômetros e meio de profundidade dentro do gelo sólido da Antártida! Em vez de lentes de vidro, os engenheiros perfuraram oitenta e seis poços profundos usando jatos de água quente e desceram mais de cinco mil sensores ópticos esféricos em um bloco de um quilômetro cúbico — cerca de um bilhão de toneladas de gelo cristalino e totalmente livre de luz solar. Por que todo esse trabalho? Para capturar neutrinos cósmicos de altíssima energia vindos de buracos negros supermassivos e explosões estelares em outras galáxias. Como essas partículas fantasmas atravessam rocha e água quase sem parar, os cientistas usam a Terra inteira como filtro e observam principalmente neutrinos que cruzam o planeta vindo do hemisfério norte! Quando um deles raramente colide com um átomo de gelo, nasce uma partícula carregada mais rápida que a luz dentro do gelo, produzindo um rastro de luz azul chamado radiação Cherenkov. Os sensores cronometram essa luz e revelam de qual galáxia o mensageiro veio. Em dois mil e vinte e três, o IceCube produziu o primeiro retrato da Via Láctea visto apenas com neutrinos! Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "icecube",
+        "antartida",
+        "neutrinos",
+        "fisica",
+        "astronomia",
+        "ciencia"
+      ],
+      "chapters": [
+        {
+          "headline": "1. UM QUILÔMETRO CÚBICO DE GELO",
+          "stats": {
+            "label": "MASSA DO DETECTOR",
+            "value": "~1 BILHÃO DE TONELADAS"
+          },
+          "image_query": "icecube south pole laboratory building antarctica snow"
+        },
+        {
+          "headline": "2. PERFURADO COM ÁGUA QUENTE",
+          "stats": {
+            "label": "PROFUNDIDADE",
+            "value": "ATÉ 2.450 METROS"
+          },
+          "image_query": "antarctica polar ice sheet drilling station winter"
+        },
+        {
+          "headline": "3. CINCO MIL OLHOS NO ESCURO",
+          "stats": {
+            "label": "SENSORES ÓPTICOS",
+            "value": "5.160 ESFERAS NO GELO"
+          },
+          "image_query": "icecube digital optical module glass sphere sensor"
+        },
+        {
+          "headline": "4. OLHANDO ATRAVÉS DA TERRA",
+          "stats": {
+            "label": "FILTRO NATURAL",
+            "value": "O PRÓPRIO PLANETA"
+          },
+          "image_query": "cherenkov blue light cone particle physics water ice"
+        },
+        {
+          "headline": "5. MENSAGEIROS DE BLASARES",
+          "stats": {
+            "label": "PRIMEIRA FONTE (2018)",
+            "value": "GALÁXIA TXS 0506+056"
+          },
+          "image_query": "blazar active galactic nucleus jet space"
+        },
+        {
+          "headline": "6. O RETRATO DA VIA LÁCTEA (2023)",
+          "stats": {
+            "label": "MAPA INÉDITO",
+            "value": "GALÁXIA EM NEUTRINOS"
+          },
+          "image_query": "milky way galactic plane night sky stars"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-039-magnetosphere-solar-wind",
+      "title": "O escudo invisível que impede o Sol de arrancar a atmosfera da Terra como fez em Marte",
+      "headline": "A MAGNETOSFERA PROTETORA",
+      "description": "Correntes de ferro líquido no núcleo criam um campo magnético que desvia o vento solar a 65 mil km de altitude — e gera as auroras polares.",
+      "narration": "A cada segundo, o Sol sopra contra a Terra uma tempestade contínua de prótons e elétrons carregados a mais de um milhão e meio de quilômetros por hora: é o vento solar. Se esse fluxo atingisse diretamente o nosso ar, iria lentamente ionizar e arrancar nossa atmosfera para o espaço, deixando a superfície seca e estéril como a de Marte. O que impede isso agora mesmo é uma bolha magnética invisível que se estende por mais de sessenta e cinco mil quilômetros à frente do planeta: a magnetosfera. Ela nasce nas profundezas da Terra, a quase três mil quilômetros abaixo dos nossos pés, onde o movimento giratório de ferro líquido condutor no núcleo externo gera correntes elétricas gigantescas como um dínamo planetário. Quando as partículas do vento solar batem nessa barreira, são desviadas para os lados e canalizadas ao longo das linhas magnéticas em direção aos polos norte e sul. Ao colidir com átomos de oxigênio e nitrogênio na alta atmosfera, essa energia se transforma no espetáculo luminoso das auroras boreais e austrais — cores verdes e vermelhas dançando no céu noturno! E o campo magnético nem sequer é fixo: registros em rochas vulcânicas provam que seus polos já se inverteram centenas de vezes ao longo de milhões de anos sem jamais extinguir a vida na Terra. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "magnetosfera",
+        "terra",
+        "auroraboreal",
+        "ventosolar",
+        "geofisica",
+        "ciencia"
+      ],
+      "chapters": [
+        {
+          "headline": "1. O SOPRO CONSTANTE DO SOL",
+          "stats": {
+            "label": "VENTO SOLAR",
+            "value": "+1,5 MILHÃO KM/H"
+          },
+          "image_query": "earth magnetosphere deflecting solar wind nasa"
+        },
+        {
+          "headline": "2. O DÍNAMO DE FERRO LÍQUIDO",
+          "stats": {
+            "label": "ORIGEM DO CAMPO",
+            "value": "NÚCLEO EXTERNO (~2.900 KM)"
+          },
+          "image_query": "earth interior molten iron outer core magnetic field"
+        },
+        {
+          "headline": "3. POR QUE MARTE PERDEU SEU AR",
+          "stats": {
+            "label": "DIFERENÇA CHAVE",
+            "value": "ESCUDO ATIVO NA TERRA"
+          },
+          "image_query": "mars barren red planet thin atmosphere horizon"
+        },
+        {
+          "headline": "4. AURORAS NOS POLOS",
+          "stats": {
+            "label": "LUZ VERDE",
+            "value": "OXIGÊNIO A 100-300 KM"
+          },
+          "image_query": "aurora borealis green lights from international space station"
+        },
+        {
+          "headline": "5. INVERSÕES DE POLOS NO PASSADO",
+          "stats": {
+            "label": "REGISTROS",
+            "value": "CENTENAS DE REVERSÕES"
+          },
+          "image_query": "volcanic basalt rock layers paleomagnetism geology"
+        },
+        {
+          "headline": "6. PROTEGENDO NOSSA TECNOLOGIA",
+          "stats": {
+            "label": "ALERTA ESPACIAL",
+            "value": "MONITORADO 24H/DIA"
+          },
+          "image_query": "noaa space weather satellite monitoring earth"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-040-dark-matter-invisible-glue",
+      "title": "Matéria Escura: por que 85% de toda a massa do universo é completamente invisível?",
+      "headline": "A COLA INVISÍVEL DAS GALÁXIAS",
+      "description": "Estrelas na borda das galáxias giram rápido demais para serem seguradas apenas pela matéria visível. Veja as provas da Matéria Escura.",
+      "narration": "Se você somar todas as estrelas brilhantes, planetas, nuvens de gás e buracos negros que conseguimos ver com telescópios, isso representa apenas cerca de quinze por cento de toda a matéria do universo. Os outros oitenta e cinco por cento são feitos de algo completamente invisível que não emite, não reflete nem absorve luz: a Matéria Escura. A grande detetive que provou esse enigma nos anos setenta foi a astrônoma Vera Rubin. Ao medir a velocidade de rotação das galáxias espirais, ela esperava que estrelas bem distantes do centro girassem mais devagar, assim como Netuno orbita o Sol muito mais devagar do que Mercúrio. Mas os dados mostraram o oposto: estrelas na borda externa giravam praticamente tão rápido quanto as do meio! Pela gravidade apenas da matéria visível, essas galáxias deveriam ter se despedaçado arremessando suas estrelas pelo espaço. Algo massivo e invisível envolve cada galáxia como um halo gravitacional segurando tudo unido. Mais tarde, o efeito de lente gravitacional e colisões como o Aglomerado da Bala mostraram a massa escura separada do gás quente normal! Mesmo sabendo que não é feita de átomos comuns, os físicos ainda buscam capturar uma partícula de matéria escura em detectores subterrâneos. Descobrir o que ela é será a maior virada da física desde Einstein. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "materiaescura",
+        "galaxias",
+        "cosmologia",
+        "fisica",
+        "universo",
+        "ciencia"
+      ],
+      "chapters": [
+        {
+          "headline": "1. SÓ VEMOS 15% DA MATÉRIA",
+          "stats": {
+            "label": "MATÉRIA ESCURA",
+            "value": "~85% DA MASSA CÓSMICA"
+          },
+          "image_query": "spiral galaxy rotation dark matter halo blue"
+        },
+        {
+          "headline": "2. A DESCOBERTA DE VERA RUBIN",
+          "stats": {
+            "label": "CURVA DE ROTAÇÃO",
+            "value": "BORDAS RÁPIDAS DEMAIS"
+          },
+          "image_query": "andromeda spiral galaxy hubble high resolution"
+        },
+        {
+          "headline": "3. GALÁXIAS SEGURADAS NO LUGAR",
+          "stats": {
+            "label": "ESTRUTURA",
+            "value": "HALO GRAVITACIONAL"
+          },
+          "image_query": "dark matter cosmic web simulation filaments"
+        },
+        {
+          "headline": "4. A PROVA DO AGLOMERADO DA BALA",
+          "stats": {
+            "label": "SEPARAÇÃO REAL",
+            "value": "GÁS vs GRAVIDADE"
+          },
+          "image_query": "bullet cluster dark matter lensing chandra hubble"
+        },
+        {
+          "headline": "5. LENTES GRAVITACIONAIS",
+          "stats": {
+            "label": "LUZ ENTORTADA",
+            "value": "MAPEIA MASSA INVISÍVEL"
+          },
+          "image_query": "abell galaxy cluster gravitational lensing arcs hubble"
+        },
+        {
+          "headline": "6. DETECTORES NO SUBSOLO",
+          "stats": {
+            "label": "CANDIDATOS",
+            "value": "WIMPS E ÁXIONS"
+          },
+          "image_query": "xenon dark matter detector underground laboratory"
+        }
       ]
     }
   ],
@@ -120,14 +939,65 @@
       "headline": "A LUA ESTÁ SE AFASTANDO",
       "description": "Espelhos deixados pela Apollo 11 provam que a Lua se afasta todos os anos. Como as marés freiam a Terra e por que os eclipses totais vão acabar.",
       "narration": "Todos os anos, a Lua se afasta cerca de três vírgula oito centímetros da Terra, mais ou menos a velocidade com que suas unhas crescem. Sabemos disso com precisão graças aos astronautas da missão Apollo onze. Em mil novecentos e sessenta e nove, eles deixaram espelhos especiais na superfície lunar. Desde então, observatórios disparam lasers contra esses espelhos e medem quanto tempo a luz leva para ir e voltar. A explicação está nas marés. A gravidade da Lua puxa os oceanos da Terra, criando duas protuberâncias de água. Como a Terra gira mais rápido do que a Lua completa sua órbita, essas protuberâncias ficam um pouco à frente da Lua e a puxam para adiante, dando a ela energia extra. O resultado: a Lua sobe para uma órbita cada vez mais alta, enquanto a rotação da Terra vai freando. Há cerca de seiscentos e vinte milhões de anos, um dia na Terra durava aproximadamente vinte e duas horas. E logo após sua formação, a Lua estava muito mais próxima e parecia gigantesca no céu. A teoria mais aceita sobre sua origem diz que ela nasceu de uma colisão entre a Terra jovem e um planeta do tamanho de Marte, chamado Theia, há cerca de quatro vírgula cinco bilhões de anos. No futuro distante, a Lua estará longe demais para cobrir totalmente o Sol, e os eclipses solares totais deixarão de existir. Aproveite: estamos vivendo justamente na época em que eles ainda são perfeitos. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "lua", "apollo11", "mares", "eclipse", "astronomia", "ciencia", "curiosidades"],
+      "tags": [
+        "scapaticitecnologia",
+        "lua",
+        "apollo11",
+        "mares",
+        "eclipse",
+        "astronomia",
+        "ciencia",
+        "curiosidades"
+      ],
       "chapters": [
-        {"headline": "1. A LUA ESTÁ FUGINDO", "stats": {"label": "AFASTAMENTO ANUAL", "value": "3,8 CM POR ANO"}, "image_query": "full moon rising over earth horizon dramatic"},
-        {"headline": "2. OS ESPELHOS DA APOLLO 11", "stats": {"label": "INSTALADOS EM", "value": "JULHO DE 1969"}, "image_query": "laser beam fired from observatory toward the moon at night"},
-        {"headline": "3. O CABO DE GUERRA DAS MARÉS", "stats": {"label": "EFEITO NA TERRA", "value": "ROTAÇÃO MAIS LENTA"}, "image_query": "ocean tides pulled by moon gravity earth visualization"},
-        {"headline": "4. QUANDO O DIA TINHA 22 HORAS", "stats": {"label": "HÁ 620 MILHÕES DE ANOS", "value": "~22 HORAS POR DIA"}, "image_query": "ancient earth with huge moon close in the sky primordial landscape"},
-        {"headline": "5. O IMPACTO DE THEIA", "stats": {"label": "ORIGEM DA LUA", "value": "~4,5 BILHÕES DE ANOS"}, "image_query": "giant impact planet theia colliding with early earth"},
-        {"headline": "6. O FIM DOS ECLIPSES TOTAIS", "stats": {"label": "ECLIPSES PERFEITOS", "value": "UMA JANELA TEMPORÁRIA"}, "image_query": "total solar eclipse corona diamond ring"}
+        {
+          "headline": "1. A LUA ESTÁ FUGINDO",
+          "stats": {
+            "label": "AFASTAMENTO ANUAL",
+            "value": "3,8 CM POR ANO"
+          },
+          "image_query": "full moon rising over earth horizon dramatic"
+        },
+        {
+          "headline": "2. OS ESPELHOS DA APOLLO 11",
+          "stats": {
+            "label": "INSTALADOS EM",
+            "value": "JULHO DE 1969"
+          },
+          "image_query": "laser beam fired from observatory toward the moon at night"
+        },
+        {
+          "headline": "3. O CABO DE GUERRA DAS MARÉS",
+          "stats": {
+            "label": "EFEITO NA TERRA",
+            "value": "ROTAÇÃO MAIS LENTA"
+          },
+          "image_query": "ocean tides pulled by moon gravity earth visualization"
+        },
+        {
+          "headline": "4. QUANDO O DIA TINHA 22 HORAS",
+          "stats": {
+            "label": "HÁ 620 MILHÕES DE ANOS",
+            "value": "~22 HORAS POR DIA"
+          },
+          "image_query": "ancient earth with huge moon close in the sky primordial landscape"
+        },
+        {
+          "headline": "5. O IMPACTO DE THEIA",
+          "stats": {
+            "label": "ORIGEM DA LUA",
+            "value": "~4,5 BILHÕES DE ANOS"
+          },
+          "image_query": "giant impact planet theia colliding with early earth"
+        },
+        {
+          "headline": "6. O FIM DOS ECLIPSES TOTAIS",
+          "stats": {
+            "label": "ECLIPSES PERFEITOS",
+            "value": "UMA JANELA TEMPORÁRIA"
+          },
+          "image_query": "total solar eclipse corona diamond ring"
+        }
       ]
     },
     {
@@ -136,14 +1006,65 @@
       "headline": "O MUNDO DOS MARES DE METANO",
       "description": "Titã tem chuva, rios e mares, mas nada disso é água. A lua de Saturno que pode ser um retrato congelado da Terra primitiva.",
       "narration": "Existe um lugar no Sistema Solar, além da Terra, onde chove, rios correm e lagos se acumulam na superfície. Mas nada disso é água. Estamos falando de Titã, a maior lua de Saturno. Titã é maior que o planeta Mercúrio e é a única lua conhecida com uma atmosfera densa. Lá, a pressão no solo é cerca de cinquenta por cento maior que na Terra, e o ar é composto principalmente de nitrogênio, assim como o nosso. Mas a temperatura gira em torno de cento e oitenta graus negativos. Nesse frio extremo, o metano e o etano, que aqui na Terra são gases, se tornam líquidos. Eles formam nuvens, caem como chuva, escavam vales e preenchem mares inteiros. O maior deles é maior que o Mar Cáspio. Em dois mil e cinco, a sonda europeia Huygens, levada pela missão Cassini, pousou em Titã. Foi o pouso mais distante já realizado pela humanidade. As imagens mostraram pedras arredondadas de gelo, como seixos em um leito de rio seco. Com uma atmosfera tão espessa e gravidade tão baixa, um ser humano poderia literalmente voar em Titã batendo asas presas aos braços. É exatamente essa combinação que a NASA vai aproveitar: um drone de oito hélices, movido a energia nuclear, deve chegar a Titã na próxima década para voar entre dunas e crateras procurando a química que antecedeu a vida. Titã pode ser um retrato congelado de como a Terra era antes do surgimento dos primeiros seres vivos. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "tita", "saturno", "luas", "nasa", "astrobiologia", "astronomia", "ciencia"],
+      "tags": [
+        "scapaticitecnologia",
+        "tita",
+        "saturno",
+        "luas",
+        "nasa",
+        "astrobiologia",
+        "astronomia",
+        "ciencia"
+      ],
       "chapters": [
-        {"headline": "1. UMA LUA COM CHUVA E RIOS", "stats": {"label": "MAIOR LUA DE SATURNO", "value": "MAIOR QUE MERCÚRIO"}, "image_query": "titan moon hazy orange atmosphere in front of saturn"},
-        {"headline": "2. A ATMOSFERA DE NITROGÊNIO", "stats": {"label": "PRESSÃO NO SOLO", "value": "1,5x A DA TERRA"}, "image_query": "thick orange haze atmosphere of titan from cassini"},
-        {"headline": "3. MARES DE METANO LÍQUIDO", "stats": {"label": "TEMPERATURA", "value": "~ -180 °C"}, "image_query": "methane lakes and seas on titan surface radar image"},
-        {"headline": "4. O POUSO MAIS DISTANTE DA HISTÓRIA", "stats": {"label": "POUSO DA HUYGENS", "value": "JANEIRO DE 2005"}, "image_query": "huygens probe descending through titan clouds parachute"},
-        {"headline": "5. VOAR COM ASAS NOS BRAÇOS", "stats": {"label": "GRAVIDADE", "value": "14% DA TERRA"}, "image_query": "orange dunes and icy pebbles landscape titan surface"},
-        {"headline": "6. O DRONE NUCLEAR DA NASA", "stats": {"label": "OITO HÉLICES", "value": "CHEGADA NOS ANOS 2030"}, "image_query": "rotorcraft drone flying over titan dunes artist concept"}
+        {
+          "headline": "1. UMA LUA COM CHUVA E RIOS",
+          "stats": {
+            "label": "MAIOR LUA DE SATURNO",
+            "value": "MAIOR QUE MERCÚRIO"
+          },
+          "image_query": "titan moon hazy orange atmosphere in front of saturn"
+        },
+        {
+          "headline": "2. A ATMOSFERA DE NITROGÊNIO",
+          "stats": {
+            "label": "PRESSÃO NO SOLO",
+            "value": "1,5x A DA TERRA"
+          },
+          "image_query": "thick orange haze atmosphere of titan from cassini"
+        },
+        {
+          "headline": "3. MARES DE METANO LÍQUIDO",
+          "stats": {
+            "label": "TEMPERATURA",
+            "value": "~ -180 °C"
+          },
+          "image_query": "methane lakes and seas on titan surface radar image"
+        },
+        {
+          "headline": "4. O POUSO MAIS DISTANTE DA HISTÓRIA",
+          "stats": {
+            "label": "POUSO DA HUYGENS",
+            "value": "JANEIRO DE 2005"
+          },
+          "image_query": "huygens probe descending through titan clouds parachute"
+        },
+        {
+          "headline": "5. VOAR COM ASAS NOS BRAÇOS",
+          "stats": {
+            "label": "GRAVIDADE",
+            "value": "14% DA TERRA"
+          },
+          "image_query": "orange dunes and icy pebbles landscape titan surface"
+        },
+        {
+          "headline": "6. O DRONE NUCLEAR DA NASA",
+          "stats": {
+            "label": "OITO HÉLICES",
+            "value": "CHEGADA NOS ANOS 2030"
+          },
+          "image_query": "rotorcraft drone flying over titan dunes artist concept"
+        }
       ]
     },
     {
@@ -152,14 +1073,65 @@
       "headline": "O PROJÉTIL CÓSMICO IMPOSSÍVEL",
       "description": "Em 1991, uma única partícula subatômica atingiu a atmosfera com energia 40 milhões de vezes maior que a do maior acelerador do mundo. De onde ela veio?",
       "narration": "Em outubro de mil novecentos e noventa e um, um detector no deserto de Utah, nos Estados Unidos, registrou algo que parecia impossível. Uma única partícula subatômica, menor que um átomo, atingiu a atmosfera com a energia de uma bola de tênis lançada em alta velocidade. Os cientistas ficaram tão chocados que ela ganhou um apelido de espanto, e até hoje é lembrada como a partícula meu Deus. Sua energia foi cerca de quarenta milhões de vezes maior do que a das colisões no Grande Colisor de Hádrons, o acelerador mais poderoso já construído. Partículas assim fazem parte dos raios cósmicos: núcleos atômicos que viajam pelo espaço quase na velocidade da luz. Quando atingem a atmosfera, colidem com moléculas de ar e geram uma chuva de bilhões de partículas secundárias que se espalham por quilômetros. O mistério é a origem. Para acelerar algo a esse ponto, é preciso um ambiente extremo, como os jatos de buracos negros supermassivos, explosões de raios gama ou estrelas de nêutrons com campos magnéticos colossais. E há outro problema: partículas com tanta energia perdem força ao atravessar a radiação que preenche o universo, o que significa que elas precisam vir de relativamente perto. Em dois mil e vinte e um, outro detector no mesmo deserto captou uma partícula quase tão energética, batizada com o nome da deusa japonesa do Sol, Amaterasu. Ao rastrear sua direção, os cientistas encontraram apenas uma região quase vazia do espaço, sem nenhuma fonte óbvia. Algo lá fora está acelerando matéria de uma forma que a física ainda não consegue explicar. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "raioscosmicos", "fisica", "particulas", "misterio", "universo", "ciencia", "astronomia"],
+      "tags": [
+        "scapaticitecnologia",
+        "raioscosmicos",
+        "fisica",
+        "particulas",
+        "misterio",
+        "universo",
+        "ciencia",
+        "astronomia"
+      ],
       "chapters": [
-        {"headline": "1. O DISPARO DE 1991", "stats": {"label": "LOCAL DA DETECÇÃO", "value": "DESERTO DE UTAH (EUA)"}, "image_query": "desert observatory at night under starry sky cosmic ray detector"},
-        {"headline": "2. A ENERGIA DE UMA BOLA DE TÊNIS", "stats": {"label": "COMPARADA AO LHC", "value": "40 MILHÕES DE VEZES"}, "image_query": "single glowing particle streaking through space at light speed"},
-        {"headline": "3. A CHUVA DE PARTÍCULAS", "stats": {"label": "PARTÍCULAS SECUNDÁRIAS", "value": "BILHÕES"}, "image_query": "cosmic ray air shower cascade hitting earth atmosphere visualization"},
-        {"headline": "4. OS ACELERADORES CÓSMICOS", "stats": {"label": "SUSPEITOS", "value": "JATOS DE BURACOS NEGROS"}, "image_query": "supermassive black hole relativistic jet active galaxy"},
-        {"headline": "5. A PARTÍCULA AMATERASU", "stats": {"label": "DETECTADA EM", "value": "MAIO DE 2021"}, "image_query": "array of ground detectors spread across desert landscape"},
-        {"headline": "6. VINDA DO VAZIO", "stats": {"label": "FONTE IDENTIFICADA", "value": "NENHUMA"}, "image_query": "vast empty dark region of space with few distant galaxies"}
+        {
+          "headline": "1. O DISPARO DE 1991",
+          "stats": {
+            "label": "LOCAL DA DETECÇÃO",
+            "value": "DESERTO DE UTAH (EUA)"
+          },
+          "image_query": "desert observatory at night under starry sky cosmic ray detector"
+        },
+        {
+          "headline": "2. A ENERGIA DE UMA BOLA DE TÊNIS",
+          "stats": {
+            "label": "COMPARADA AO LHC",
+            "value": "40 MILHÕES DE VEZES"
+          },
+          "image_query": "single glowing particle streaking through space at light speed"
+        },
+        {
+          "headline": "3. A CHUVA DE PARTÍCULAS",
+          "stats": {
+            "label": "PARTÍCULAS SECUNDÁRIAS",
+            "value": "BILHÕES"
+          },
+          "image_query": "cosmic ray air shower cascade hitting earth atmosphere visualization"
+        },
+        {
+          "headline": "4. OS ACELERADORES CÓSMICOS",
+          "stats": {
+            "label": "SUSPEITOS",
+            "value": "JATOS DE BURACOS NEGROS"
+          },
+          "image_query": "supermassive black hole relativistic jet active galaxy"
+        },
+        {
+          "headline": "5. A PARTÍCULA AMATERASU",
+          "stats": {
+            "label": "DETECTADA EM",
+            "value": "MAIO DE 2021"
+          },
+          "image_query": "array of ground detectors spread across desert landscape"
+        },
+        {
+          "headline": "6. VINDA DO VAZIO",
+          "stats": {
+            "label": "FONTE IDENTIFICADA",
+            "value": "NENHUMA"
+          },
+          "image_query": "vast empty dark region of space with few distant galaxies"
+        }
       ]
     },
     {
@@ -168,14 +1140,65 @@
       "headline": "A ESTRELA CONVIDADA DE 1054",
       "description": "Astrônomos chineses registraram uma estrela visível de dia por 23 dias. Hoje vemos a Nebulosa do Caranguejo e o pulsar que gira 30 vezes por segundo.",
       "narration": "No dia quatro de julho do ano mil e cinquenta e quatro, astrônomos chineses registraram uma estrela convidada que surgiu de repente na constelação de Touro. Ela brilhava tanto que ficou visível em plena luz do dia por vinte e três dias, e à noite por quase dois anos. Eles não sabiam, mas estavam testemunhando a morte de uma estrela gigante a cerca de seis mil e quinhentos anos-luz de distância. Ou seja, a explosão real tinha acontecido milhares de anos antes, e sua luz estava chegando apenas naquele momento. Hoje, quando apontamos telescópios para aquele ponto do céu, encontramos a Nebulosa do Caranguejo: uma nuvem de gás e filamentos coloridos com cerca de onze anos-luz de diâmetro, ainda se expandindo a mais de mil quilômetros por segundo. No coração dela, existe algo ainda mais impressionante: um pulsar. É o núcleo esmagado da estrela original, uma estrela de nêutrons com cerca de vinte quilômetros de diâmetro que gira trinta vezes por segundo. A cada volta, ela dispara feixes de radiação como um farol cósmico, varrendo a Terra com a precisão de um relógio. Esse pulsar é tão poderoso que alimenta o brilho de toda a nebulosa com a sua energia de rotação. A Nebulosa do Caranguejo é um dos objetos mais estudados da astronomia, observada em ondas de rádio, luz visível, raios X e raios gama. Ela é a prova viva de que as estrelas morrem, mas deixam sementes: os elementos espalhados por explosões assim formam novos planetas e, eventualmente, seres como nós. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "nebulosadocaranguejo", "supernova", "pulsar", "historia", "astronomia", "ciencia", "universo"],
+      "tags": [
+        "scapaticitecnologia",
+        "nebulosadocaranguejo",
+        "supernova",
+        "pulsar",
+        "historia",
+        "astronomia",
+        "ciencia",
+        "universo"
+      ],
       "chapters": [
-        {"headline": "1. A ESTRELA CONVIDADA", "stats": {"label": "REGISTRO CHINÊS", "value": "4 DE JULHO DE 1054"}, "image_query": "ancient chinese astronomers observing bright new star in the sky"},
-        {"headline": "2. VISÍVEL EM PLENA LUZ DO DIA", "stats": {"label": "DURAÇÃO DIURNA", "value": "23 DIAS"}, "image_query": "bright star visible in daytime blue sky beside the sun"},
-        {"headline": "3. LUZ QUE VIAJOU MILÊNIOS", "stats": {"label": "DISTÂNCIA", "value": "~6.500 ANOS-LUZ"}, "image_query": "supernova explosion light expanding through space"},
-        {"headline": "4. A NEBULOSA DO CARANGUEJO", "stats": {"label": "EXPANSÃO", "value": "+1.000 KM/S"}, "image_query": "crab nebula hubble webb colorful filaments"},
-        {"headline": "5. O PULSAR NO CORAÇÃO", "stats": {"label": "ROTAÇÃO", "value": "30 VOLTAS POR SEGUNDO"}, "image_query": "crab pulsar chandra x-ray rings and jets"},
-        {"headline": "6. AS SEMENTES DA VIDA", "stats": {"label": "LEGADO", "value": "NOVOS PLANETAS"}, "image_query": "stellar nursery cloud forming new stars and planets"}
+        {
+          "headline": "1. A ESTRELA CONVIDADA",
+          "stats": {
+            "label": "REGISTRO CHINÊS",
+            "value": "4 DE JULHO DE 1054"
+          },
+          "image_query": "ancient chinese astronomers observing bright new star in the sky"
+        },
+        {
+          "headline": "2. VISÍVEL EM PLENA LUZ DO DIA",
+          "stats": {
+            "label": "DURAÇÃO DIURNA",
+            "value": "23 DIAS"
+          },
+          "image_query": "bright star visible in daytime blue sky beside the sun"
+        },
+        {
+          "headline": "3. LUZ QUE VIAJOU MILÊNIOS",
+          "stats": {
+            "label": "DISTÂNCIA",
+            "value": "~6.500 ANOS-LUZ"
+          },
+          "image_query": "supernova explosion light expanding through space"
+        },
+        {
+          "headline": "4. A NEBULOSA DO CARANGUEJO",
+          "stats": {
+            "label": "EXPANSÃO",
+            "value": "+1.000 KM/S"
+          },
+          "image_query": "crab nebula hubble webb colorful filaments"
+        },
+        {
+          "headline": "5. O PULSAR NO CORAÇÃO",
+          "stats": {
+            "label": "ROTAÇÃO",
+            "value": "30 VOLTAS POR SEGUNDO"
+          },
+          "image_query": "crab pulsar chandra x-ray rings and jets"
+        },
+        {
+          "headline": "6. AS SEMENTES DA VIDA",
+          "stats": {
+            "label": "LEGADO",
+            "value": "NOVOS PLANETAS"
+          },
+          "image_query": "stellar nursery cloud forming new stars and planets"
+        }
       ]
     },
     {
@@ -184,14 +1207,65 @@
       "headline": "O GUARDIÃO DO SISTEMA SOLAR",
       "description": "Mais de 1.300 Terras caberiam dentro dele. Como a gravidade de Júpiter desvia cometas e moldou a formação dos planetas rochosos.",
       "narration": "Júpiter é tão grande que caberiam mais de mil e trezentas Terras dentro dele. Mas o que poucos sabem é que esse gigante pode ter tido um papel decisivo na nossa existência. Júpiter tem duas vezes e meia a massa de todos os outros planetas do Sistema Solar somados. Sua gravidade é tão poderosa que funciona como um aspirador cósmico, capturando ou desviando cometas e asteroides que poderiam atingir os planetas internos. Em julho de mil novecentos e noventa e quatro, o mundo assistiu, pela primeira vez, a uma colisão entre corpos do Sistema Solar: um cometa se partiu em mais de vinte fragmentos e mergulhou na atmosfera de Júpiter. Algumas das cicatrizes deixadas eram maiores do que a própria Terra. Mas a história é mais complexa. Alguns modelos sugerem que, no início do Sistema Solar, Júpiter migrou em direção ao Sol e depois recuou, empurrando material rochoso e definindo o tamanho de planetas como Marte e a Terra. Ou seja, Júpiter pode ter sido ao mesmo tempo protetor e arquiteto. Sua atmosfera abriga a Grande Mancha Vermelha, uma tempestade maior que a Terra, observada há pelo menos cento e cinquenta anos. Curiosamente, ela está encolhendo, e os cientistas ainda tentam entender por quê. Júpiter também tem o campo magnético mais forte entre os planetas, criando auroras permanentes em seus polos. E a sonda Juno, em órbita desde dois mil e dezesseis, revelou que o núcleo do planeta é difuso, como se tivesse sido misturado por uma colisão gigantesca em um passado distante. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "jupiter", "planetas", "sistemasolar", "juno", "nasa", "astronomia", "ciencia"],
+      "tags": [
+        "scapaticitecnologia",
+        "jupiter",
+        "planetas",
+        "sistemasolar",
+        "juno",
+        "nasa",
+        "astronomia",
+        "ciencia"
+      ],
       "chapters": [
-        {"headline": "1. MIL E TREZENTAS TERRAS", "stats": {"label": "VOLUME", "value": "+1.300 TERRAS"}, "image_query": "jupiter full disk great red spot juno high resolution"},
-        {"headline": "2. O ASPIRADOR CÓSMICO", "stats": {"label": "MASSA", "value": "2,5x TODOS OS PLANETAS"}, "image_query": "comet trajectory deflected by giant planet gravity visualization"},
-        {"headline": "3. O IMPACTO DE 1994", "stats": {"label": "FRAGMENTOS DO COMETA", "value": "+20 PEDAÇOS"}, "image_query": "comet fragments impact scars on jupiter atmosphere 1994"},
-        {"headline": "4. PROTETOR E ARQUITETO", "stats": {"label": "MIGRAÇÃO PRIMORDIAL", "value": "MOLDOU MARTE E TERRA"}, "image_query": "early solar system protoplanetary disk giant planet migration"},
-        {"headline": "5. A GRANDE MANCHA VERMELHA", "stats": {"label": "OBSERVADA HÁ", "value": "+150 ANOS"}, "image_query": "jupiter great red spot storm close up swirling clouds"},
-        {"headline": "6. AS AURORAS E O NÚCLEO DIFUSO", "stats": {"label": "SONDA JUNO", "value": "EM ÓRBITA DESDE 2016"}, "image_query": "jupiter polar aurora ultraviolet glowing ring"}
+        {
+          "headline": "1. MIL E TREZENTAS TERRAS",
+          "stats": {
+            "label": "VOLUME",
+            "value": "+1.300 TERRAS"
+          },
+          "image_query": "jupiter full disk great red spot juno high resolution"
+        },
+        {
+          "headline": "2. O ASPIRADOR CÓSMICO",
+          "stats": {
+            "label": "MASSA",
+            "value": "2,5x TODOS OS PLANETAS"
+          },
+          "image_query": "comet trajectory deflected by giant planet gravity visualization"
+        },
+        {
+          "headline": "3. O IMPACTO DE 1994",
+          "stats": {
+            "label": "FRAGMENTOS DO COMETA",
+            "value": "+20 PEDAÇOS"
+          },
+          "image_query": "comet fragments impact scars on jupiter atmosphere 1994"
+        },
+        {
+          "headline": "4. PROTETOR E ARQUITETO",
+          "stats": {
+            "label": "MIGRAÇÃO PRIMORDIAL",
+            "value": "MOLDOU MARTE E TERRA"
+          },
+          "image_query": "early solar system protoplanetary disk giant planet migration"
+        },
+        {
+          "headline": "5. A GRANDE MANCHA VERMELHA",
+          "stats": {
+            "label": "OBSERVADA HÁ",
+            "value": "+150 ANOS"
+          },
+          "image_query": "jupiter great red spot storm close up swirling clouds"
+        },
+        {
+          "headline": "6. AS AURORAS E O NÚCLEO DIFUSO",
+          "stats": {
+            "label": "SONDA JUNO",
+            "value": "EM ÓRBITA DESDE 2016"
+          },
+          "image_query": "jupiter polar aurora ultraviolet glowing ring"
+        }
       ]
     },
     {
@@ -200,14 +1274,65 @@
       "headline": "A CHUVA DE DIAMANTES",
       "description": "Pressão extrema e metano podem formar diamantes que afundam como granizo nos gigantes de gelo. Experimentos com lasers recriaram o fenômeno em laboratório.",
       "narration": "Nos planetas mais distantes do Sistema Solar, pode estar chovendo diamantes neste exato momento. Urano e Netuno são chamados de gigantes de gelo. Por baixo das nuvens azuladas, eles escondem um oceano denso e quente de água, amônia e metano, comprimido por pressões milhões de vezes maiores que a da atmosfera terrestre. O metano é formado por carbono e hidrogênio. A milhares de quilômetros de profundidade, a pressão e o calor são tão intensos que essas moléculas se quebram. O hidrogênio é liberado, e os átomos de carbono se unem em cristais compactos: diamantes. Por serem mais pesados que o material ao redor, esses diamantes afundam lentamente em direção ao núcleo, como um granizo cósmico. Por décadas, isso foi apenas uma hipótese. Até que, em dois mil e dezessete, cientistas nos Estados Unidos dispararam lasers de altíssima potência contra plásticos feitos de carbono e hidrogênio, recriando por frações de segundo as condições do interior desses planetas. O resultado: minúsculos diamantes se formaram diante dos instrumentos. Experimentos posteriores, com plásticos contendo oxigênio, mostraram que essa chuva pode ser ainda mais comum do que se imaginava. Alguns pesquisadores sugerem que, nas regiões mais profundas, possam existir até oceanos de carbono líquido, com blocos de diamante flutuando. Esse processo também pode ajudar a explicar por que Netuno emite mais calor do que recebe do Sol: a queda dos diamantes libera energia gravitacional. Urano e Netuno foram visitados uma única vez, pela sonda Voyager dois, nos anos oitenta. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "netuno", "urano", "diamantes", "planetas", "sistemasolar", "ciencia", "curiosidades"],
+      "tags": [
+        "scapaticitecnologia",
+        "netuno",
+        "urano",
+        "diamantes",
+        "planetas",
+        "sistemasolar",
+        "ciencia",
+        "curiosidades"
+      ],
       "chapters": [
-        {"headline": "1. CHOVENDO DIAMANTES", "stats": {"label": "ONDE", "value": "URANO E NETUNO"}, "image_query": "neptune deep blue planet voyager 2 full disk"},
-        {"headline": "2. OS GIGANTES DE GELO", "stats": {"label": "PRESSÃO INTERNA", "value": "MILHÕES DE ATMOSFERAS"}, "image_query": "cutaway interior of ice giant planet layers ocean core"},
-        {"headline": "3. O METANO SE PARTE", "stats": {"label": "INGREDIENTE", "value": "CARBONO + HIDROGÊNIO"}, "image_query": "carbon atoms crystallizing into diamond lattice under pressure"},
-        {"headline": "4. GRANIZO DE DIAMANTE", "stats": {"label": "DESTINO", "value": "AFUNDAM ATÉ O NÚCLEO"}, "image_query": "diamonds falling like hail through dark blue planetary atmosphere"},
-        {"headline": "5. RECRIADO COM LASERS", "stats": {"label": "PRIMEIRA PROVA", "value": "2017"}, "image_query": "high power laser laboratory experiment bright beam target chamber"},
-        {"headline": "6. O CALOR EXTRA DE NETUNO", "stats": {"label": "ÚNICA VISITA", "value": "VOYAGER 2 (ANOS 80)"}, "image_query": "uranus pale cyan planet with faint rings"}
+        {
+          "headline": "1. CHOVENDO DIAMANTES",
+          "stats": {
+            "label": "ONDE",
+            "value": "URANO E NETUNO"
+          },
+          "image_query": "neptune deep blue planet voyager 2 full disk"
+        },
+        {
+          "headline": "2. OS GIGANTES DE GELO",
+          "stats": {
+            "label": "PRESSÃO INTERNA",
+            "value": "MILHÕES DE ATMOSFERAS"
+          },
+          "image_query": "cutaway interior of ice giant planet layers ocean core"
+        },
+        {
+          "headline": "3. O METANO SE PARTE",
+          "stats": {
+            "label": "INGREDIENTE",
+            "value": "CARBONO + HIDROGÊNIO"
+          },
+          "image_query": "carbon atoms crystallizing into diamond lattice under pressure"
+        },
+        {
+          "headline": "4. GRANIZO DE DIAMANTE",
+          "stats": {
+            "label": "DESTINO",
+            "value": "AFUNDAM ATÉ O NÚCLEO"
+          },
+          "image_query": "diamonds falling like hail through dark blue planetary atmosphere"
+        },
+        {
+          "headline": "5. RECRIADO COM LASERS",
+          "stats": {
+            "label": "PRIMEIRA PROVA",
+            "value": "2017"
+          },
+          "image_query": "high power laser laboratory experiment bright beam target chamber"
+        },
+        {
+          "headline": "6. O CALOR EXTRA DE NETUNO",
+          "stats": {
+            "label": "ÚNICA VISITA",
+            "value": "VOYAGER 2 (ANOS 80)"
+          },
+          "image_query": "uranus pale cyan planet with faint rings"
+        }
       ]
     },
     {
@@ -216,14 +1341,527 @@
       "headline": "A SEXTA-FEIRA 13 DE 2029",
       "description": "Em 13 de abril de 2029, um asteroide de 340 metros passará a 32 mil km da Terra, visível a olho nu. Do alarme de 2004 à missão que vai acompanhá-lo.",
       "narration": "No dia treze de abril de dois mil e vinte e nove, uma sexta-feira treze, um asteroide do tamanho de três campos de futebol vai passar tão perto da Terra que poderá ser visto a olho nu. Ele se chama Apófis, nome do deus egípcio do caos. Com cerca de trezentos e quarenta metros de diâmetro, ele vai passar a apenas trinta e dois mil quilômetros da superfície, mais perto do que os satélites que transmitem sinais de televisão. Quando foi descoberto, em dois mil e quatro, Apófis causou alarme mundial. Os primeiros cálculos indicavam uma chance de quase três por cento de colisão em dois mil e vinte e nove, a maior já registrada para um asteroide desse porte. Se atingisse a Terra, liberaria energia suficiente para devastar uma região inteira. Felizmente, observações com radar ao longo dos anos refinaram sua órbita, e em dois mil e vinte e um a NASA descartou qualquer risco de impacto por pelo menos cem anos. Mas a passagem de dois mil e vinte e nove será um laboratório natural extraordinário. A gravidade da Terra vai alterar a rotação do asteroide e pode até provocar tremores e deslizamentos em sua superfície. A mesma sonda que trouxe amostras do asteroide Bennu foi redirecionada para acompanhar Apófis logo após o encontro. A Agência Espacial Europeia também planeja uma missão para escoltá-lo durante a aproximação. Pela primeira vez, a humanidade vai observar de perto um asteroide sendo moldado pela gravidade do nosso planeta. Marque na agenda: essa será uma das noites mais incríveis da década. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "apophis", "asteroide", "nasa", "defesaplanetaria", "astronomia", "ciencia", "espaco"],
+      "tags": [
+        "scapaticitecnologia",
+        "apophis",
+        "asteroide",
+        "nasa",
+        "defesaplanetaria",
+        "astronomia",
+        "ciencia",
+        "espaco"
+      ],
       "chapters": [
-        {"headline": "1. A SEXTA-FEIRA 13 DE 2029", "stats": {"label": "DATA DA PASSAGEM", "value": "13 DE ABRIL DE 2029"}, "image_query": "large rocky asteroid approaching earth in space"},
-        {"headline": "2. MAIS PERTO QUE OS SATÉLITES", "stats": {"label": "DISTÂNCIA MÍNIMA", "value": "~32.000 KM"}, "image_query": "asteroid passing between earth and geostationary satellites orbit"},
-        {"headline": "3. O ALARME DE 2004", "stats": {"label": "RISCO INICIAL", "value": "~2,7% DE IMPACTO"}, "image_query": "planetary defense control room screens tracking asteroid"},
-        {"headline": "4. RISCO DESCARTADO", "stats": {"label": "CONFIRMAÇÃO DA NASA", "value": "2021 (+100 ANOS SEGUROS)"}, "image_query": "large radar dish antenna observatory at night"},
-        {"headline": "5. MOLDADO PELA GRAVIDADE DA TERRA", "stats": {"label": "TAMANHO", "value": "~340 METROS"}, "image_query": "close up of rocky asteroid surface boulders and dust"},
-        {"headline": "6. A SONDA QUE VAI ACOMPANHÁ-LO", "stats": {"label": "VISÍVEL A OLHO NU", "value": "SIM"}, "image_query": "spacecraft approaching asteroid with sun behind"}
+        {
+          "headline": "1. A SEXTA-FEIRA 13 DE 2029",
+          "stats": {
+            "label": "DATA DA PASSAGEM",
+            "value": "13 DE ABRIL DE 2029"
+          },
+          "image_query": "large rocky asteroid approaching earth in space"
+        },
+        {
+          "headline": "2. MAIS PERTO QUE OS SATÉLITES",
+          "stats": {
+            "label": "DISTÂNCIA MÍNIMA",
+            "value": "~32.000 KM"
+          },
+          "image_query": "asteroid passing between earth and geostationary satellites orbit"
+        },
+        {
+          "headline": "3. O ALARME DE 2004",
+          "stats": {
+            "label": "RISCO INICIAL",
+            "value": "~2,7% DE IMPACTO"
+          },
+          "image_query": "planetary defense control room screens tracking asteroid"
+        },
+        {
+          "headline": "4. RISCO DESCARTADO",
+          "stats": {
+            "label": "CONFIRMAÇÃO DA NASA",
+            "value": "2021 (+100 ANOS SEGUROS)"
+          },
+          "image_query": "large radar dish antenna observatory at night"
+        },
+        {
+          "headline": "5. MOLDADO PELA GRAVIDADE DA TERRA",
+          "stats": {
+            "label": "TAMANHO",
+            "value": "~340 METROS"
+          },
+          "image_query": "close up of rocky asteroid surface boulders and dust"
+        },
+        {
+          "headline": "6. A SONDA QUE VAI ACOMPANHÁ-LO",
+          "stats": {
+            "label": "VISÍVEL A OLHO NU",
+            "value": "SIM"
+          },
+          "image_query": "spacecraft approaching asteroid with sun behind"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-041-supermassive-sagittarius-a-star",
+      "title": "A foto real do buraco negro gigante no centro da nossa própria Via Láctea",
+      "headline": "O MONSTRO NO CORAÇÃO DA GALÁXIA",
+      "description": "A 26 mil anos-luz da Terra mora Sagitário A*, com 4 milhões de sóis de massa. Como um telescópio do tamanho da Terra fotografou sua sombra.",
+      "narration": "Bem no coração da nossa Via Láctea, a cerca de vinte e seis mil anos-luz de distância, existe um buraco negro supermassivo com quatro milhões de vezes a massa do Sol: Sagitário A estrela. Por décadas, sabemos que ele estava lá observando estrelas inteiras acelerarem a milhares de quilômetros por segundo ao redor de um ponto totalmente escuro. Mas fotografar esse monstro parecia impossível: enxergar seu anel luminoso da Terra equivale a tentar fotografar uma rosquinha pousada na superfície da Lua! Para conseguir tal ampliação, o projeto Event Horizon Telescope ligou radiotelescópios espalhados do Polo Sul ao Havaí, do Chile à Europa, sincronizados com relógios atômicos para formar um único telescópio virtual do tamanho inteiro do planeta Terra. Em maio de dois mil e vinte e dois, o mundo viu pela primeira vez a imagem histórica: um anel brilhante e alaranjado de gás superaquecido contornando a sombra central onde nem a luz escapa. Ao contrário do gigante ainda maior fotografado na galáxia M87, o gás ao redor de Sagitário A estrela completa uma volta em apenas alguns minutos, mudando o brilho diante das câmeras enquanto a foto era montada! Mesmo sendo imenso, ele está hoje em uma dieta tranquila — quase em silêncio gravitacional no centro do nosso lar cósmico. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "buraconegro",
+        "sagitarioa",
+        "vialactea",
+        "eht",
+        "astronomia",
+        "ciencia"
+      ],
+      "chapters": [
+        {
+          "headline": "1. QUATRO MILHÕES DE SÓIS",
+          "stats": {
+            "label": "DISTÂNCIA DA TERRA",
+            "value": "~26.000 ANOS-LUZ"
+          },
+          "image_query": "sagittarius a star black hole event horizon telescope"
+        },
+        {
+          "headline": "2. ESTRELAS DANÇANDO NO ESCURO",
+          "stats": {
+            "label": "ESTRELA S2",
+            "value": "7.600 KM/S NO PERIÁSTRO"
+          },
+          "image_query": "milky way galactic center infrared stars eso"
+        },
+        {
+          "headline": "3. UMA ROSQUINHA NA LUA",
+          "stats": {
+            "label": "DESAFIO ÓPTICO",
+            "value": "RESOLUÇÃO MICROARCSEGUNDOS"
+          },
+          "image_query": "alma radio telescope array atacama desert night"
+        },
+        {
+          "headline": "4. TELESCÓPIO DO TAMANHO DA TERRA",
+          "stats": {
+            "label": "TECNOLOGIA",
+            "value": "INTERFEROMETRIA VLBI"
+          },
+          "image_query": "earth globe radio observatories network space"
+        },
+        {
+          "headline": "5. A FOTO HISTÓRICA DE 2022",
+          "stats": {
+            "label": "ANEL LUMINOSO",
+            "value": "GÁS A BILHÕES DE KELVINS"
+          },
+          "image_query": "m87 black hole glowing orange accretion ring"
+        },
+        {
+          "headline": "6. UM GIGANTE ADORMECIDO",
+          "stats": {
+            "label": "ESTADO ATUAL",
+            "value": "BAIXA TAXA DE ACREÇÃO"
+          },
+          "image_query": "milky way core dark dust lanes nasa"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-042-starlink-optical-lasers-orbit",
+      "title": "Como satélites em órbita já conversam entre si usando feixes de laser no vácuo",
+      "headline": "INTERNET A LASER NO ESPAÇO",
+      "description": "A luz viaja cerca de 47% mais rápido no vácuo do que dentro de cabos de fibra óptica de vidro. Veja como enlaces ópticos a laser ligam satélites.",
+      "narration": "Quando você envia dados de São Paulo para Tóquio hoje, o sinal viaja por milhares de quilômetros dentro de cabos submarinos de fibra óptica feitos de vidro. Mas há um limite físico pouco conhecido: dentro do vidro da fibra óptica, a luz reduz sua velocidade para cerca de duzentos mil quilômetros por segundo — mais de trinta por cento mais devagar do que no vácuo! É por isso que grandes constelações de satélites modernos e missões da NASA estão migrando das ondas de rádio tradicionais para comunicações ópticas por feixes de laser diretamente no espaço. No vácuo da órbita baixa, um feixe de laser infravermelho viaja na velocidade máxima da luz, transmitindo dezenas ou centenas de gigabits por segundo entre dois satélites que se movem a vinte e oito mil quilômetros por hora! O desafio de engenharia é surreal: mirar um feixe fino através de milhares de quilômetros entre duas plataformas em movimento rápido exige espelhos de ajuste fino que reagem em frações de milissegundo, com precisão melhor que acertar uma moeda a quilômetros de distância. Além de acelerar rotas intercontinentais sem precisar de estações no meio do oceano, lasers espaciais também permitem enviar vídeos em alta definição até da Lua e além, como a NASA demonstrou recentemente na missão Psyche a milhões de quilômetros da Terra. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "laser",
+        "satelites",
+        "tecnologia",
+        "internet",
+        "engenharia",
+        "espaco"
+      ],
+      "chapters": [
+        {
+          "headline": "1. MAIS RÁPIDO QUE A FIBRA ÓPTICA",
+          "stats": {
+            "label": "LUZ NO VÁCUO vs VIDRO",
+            "value": "~47% MAIS RÁPIDA"
+          },
+          "image_query": "optical laser satellite communication constellation earth orbit"
+        },
+        {
+          "headline": "2. MIRANDO A 28 MIL KM/H",
+          "stats": {
+            "label": "VELOCIDADE RELATIVA",
+            "value": "~7,8 KM POR SEGUNDO"
+          },
+          "image_query": "satellite constellation mesh network earth space"
+        },
+        {
+          "headline": "3. CENTENAS DE GIGABITS NO VÁCUO",
+          "stats": {
+            "label": "CAPACIDADE ÓPTICA",
+            "value": "100+ GBPS POR ENLACE"
+          },
+          "image_query": "laser optical communication terminal spacecraft"
+        },
+        {
+          "headline": "4. ROTA SEM CABOS SUBMARINOS",
+          "stats": {
+            "label": "COBERTURA",
+            "value": "OCEANOS E POLOS"
+          },
+          "image_query": "submarine fiber optic cables earth globe network"
+        },
+        {
+          "headline": "5. NASA DSOC NO ESPAÇO PROFUNDO",
+          "stats": {
+            "label": "TESTE HISTÓRICO",
+            "value": "VÍDEO A MILHÕES DE KM"
+          },
+          "image_query": "psyche spacecraft nasa deep space optical laser"
+        },
+        {
+          "headline": "6. A FUTURA RODOVIA CÓSMICA",
+          "stats": {
+            "label": "PRÓXIMO PASSO",
+            "value": "MARTE COM BANDA LARGA"
+          },
+          "image_query": "earth and mars laser communication link space"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-043-asteroid-belt-ceres-vesta",
+      "title": "Cinturão de Asteroides: o planeta que Júpiter não deixou nascer",
+      "headline": "OS DESTROÇOS DE UM PLANETA INACABADO",
+      "description": "Esqueça os filmes de ficção: os asteroides entre Marte e Júpiter ficam a milhões de km uns dos outros, e juntos somam menos massa que a Lua.",
+      "narration": "Nos filmes de ficção científica, atravessar um cinturão de asteroides é um pesadelo onde naves desviam o tempo todo de rochas gigantes batendo umas nas outras. Na vida real, entre Marte e Júpiter, o Cinturão Principal de Asteroides é surpreendentemente vazio! As distâncias médias entre dois asteroides grandes chegam a milhões de quilômetros — tanto que dezenas de sondas espaciais já atravessaram o cinturão sem nunca precisar desviar de uma única pedra. E se você juntasse todos os milhões de asteroides dali em uma única bola, a massa total daria apenas cerca de três por cento da massa da nossa Lua! Mas por que nunca nasceu um planeta nesse espaço? O culpado tem nome: Júpiter. Logo no início do Sistema Solar, enquanto poeira e rochas tentavam se juntar pela gravidade entre Marte e Júpiter, a atração colossal do planeta gigante sacudia aquela órbita em ressonâncias violentas. Em vez de se fundirem suavemente em um novo planeta rochoso, os fragmentos colidiam rápido demais e se quebravam! Mesmo assim, ali vivem mundos fascinantes explorados pela sonda Dawn da NASA: o protoplaneta metálico e vulcânico antigo Vesta, e Ceres, um planeta-anão esférico que guarda salmoura congelada debaixo da crosta. Eles são fósseis intactos da receita original que construiu a Terra. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "asteroides",
+        "ceres",
+        "vesta",
+        "sistemasolar",
+        "astronomia",
+        "nasa"
+      ],
+      "chapters": [
+        {
+          "headline": "1. O MITO DOS FILMES",
+          "stats": {
+            "label": "DISTÂNCIA MÉDIA",
+            "value": "MILHÕES DE KM"
+          },
+          "image_query": "asteroid belt inner solar system orbits diagram nasa"
+        },
+        {
+          "headline": "2. MENOR QUE A NOSSA LUA",
+          "stats": {
+            "label": "MASSA TOTAL DO CINTURÃO",
+            "value": "~3% DA LUA"
+          },
+          "image_query": "rocky asteroid vesta craters dawn spacecraft nasa"
+        },
+        {
+          "headline": "3. O CULPADO É JÚPITER",
+          "stats": {
+            "label": "EFEITO GRAVITACIONAL",
+            "value": "IMPEDIU A FUSÃO"
+          },
+          "image_query": "jupiter and early rocky planetesimals protoplanetary disk"
+        },
+        {
+          "headline": "4. VESTA: O PROTOPLANETA",
+          "stats": {
+            "label": "MONTANHA GIGANTE",
+            "value": "MAIS ALTA QUE O EVEREST"
+          },
+          "image_query": "vesta asteroid giant crater dawn nasa"
+        },
+        {
+          "headline": "5. CERES: O PLANETA-ANÃO",
+          "stats": {
+            "label": "DIÂMETRO",
+            "value": "~940 QUILÔMETROS"
+          },
+          "image_query": "ceres dwarf planet occator crater bright spots dawn"
+        },
+        {
+          "headline": "6. FÓSSEIS DO SISTEMA SOLAR",
+          "stats": {
+            "label": "IDADE DOS FRAGMENTOS",
+            "value": "4,5 BILHÕES DE ANOS"
+          },
+          "image_query": "psyche metal asteroid concept nasa"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-044-exoplanet-trappist-1-system",
+      "title": "TRAPPIST-1: o sistema solar com sete planetas parecidos com a Terra ao redor de um só sol",
+      "headline": "SETE TERRAS EM UM ÚNICO SISTEMA",
+      "description": "A 40 anos-luz, sete planetas rochosos orbitam uma anã vermelha tão perto que de um planeta você veria os vizinhos maiores que a nossa Lua.",
+      "narration": "Imagine olhar para o céu noturno e ver três ou quatro planetas vizinhos passando tão perto que parecem maiores do que a nossa Lua cheia! Essa paisagem existe de verdade a apenas quarenta anos-luz da Terra, em um sistema extraordinário chamado TRAPPIST-1. Ao redor de uma pequena estrela anã vermelha — pouco maior que Júpiter e muito mais fria que o nosso Sol — orbitam nada menos que sete planetas rochosos com tamanho e densidade muito parecidos com os da Terra! Todos os sete caberiam confortavelmente dentro da órbita de Mercúrio ao redor do nosso Sol. Por ser uma estrela fraca, três desses planetas ficam exatamente na zona habitável, onde a temperatura permitiria água líquida na superfície caso tenham atmosferas adequadas. Mas viver lá seria radicalmente diferente da Terra: tão perto de sua estrela, quase todos provavelmente têm rotação sincronizada — um lado fica preso em dia eterno e o outro em noite congelante, separados por um anel de crepúsculo permanente. Além disso, anãs vermelhas jovens disparam erupções ultravioletas violentas que podem arrancar atmosferas. O Telescópio James Webb já mediu a temperatura dos planetas internos e agora investiga os da zona habitável para descobrir se algum deles preservou ar e água! Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "trappist1",
+        "exoplanetas",
+        "jameswebb",
+        "astrobiologia",
+        "astronomia",
+        "universo"
+      ],
+      "chapters": [
+        {
+          "headline": "1. SETE PLANETAS ROCHOSOS",
+          "stats": {
+            "label": "DISTÂNCIA",
+            "value": "~40 ANOS-LUZ"
+          },
+          "image_query": "trappist 1 seven earth sized exoplanets nasa"
+        },
+        {
+          "headline": "2. UMA ESTRELA DO TAMANHO DE JÚPITER",
+          "stats": {
+            "label": "TIPO ESTELAR",
+            "value": "ANÃ VERMELHA ULTRAFRIA"
+          },
+          "image_query": "red dwarf star trappist 1 size comparison sun jupiter"
+        },
+        {
+          "headline": "3. TRÊS NA ZONA HABITÁVEL",
+          "stats": {
+            "label": "PLANETAS E, F e G",
+            "value": "CANDIDATOS A ÁGUA"
+          },
+          "image_query": "trappist 1f surface rocky exoplanet red star sky"
+        },
+        {
+          "headline": "4. DIA ETERNO DE UM LADO",
+          "stats": {
+            "label": "ROTAÇÃO",
+            "value": "TRAVADA POR MARÉ"
+          },
+          "image_query": "tidally locked exoplanet terminator twilight zone"
+        },
+        {
+          "headline": "5. O TESTE DO JAMES WEBB",
+          "stats": {
+            "label": "PRIMEIRO VEREDITO",
+            "value": "1B SEM ATMOSFERA DENSA"
+          },
+          "image_query": "james webb exoplanet infrared transit spectroscopy"
+        },
+        {
+          "headline": "6. VIZINHOS GIGANTES NO CÉU",
+          "stats": {
+            "label": "ANO EM 1B A 1H",
+            "value": "1,5 A 19 DIAS"
+          },
+          "image_query": "exoplanet sky view giant neighboring planets"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-045-gravitational-lensing-einstein-ring",
+      "title": "Anéis de Einstein: quando a gravidade de uma galáxia vira uma lupa gigante no espaço",
+      "headline": "AS LUPAS NATURAIS DO UNIVERSO",
+      "description": "Massas gigantescas entortam o caminho da luz de galáxias ao fundo, criando arcos e anéis perfeitos que ampliam o universo distante.",
+      "narration": "Quando olhamos fotos profundas do Telescópio Hubble e do James Webb, muitas vezes vemos arcos curvos brilhantes ou até círculos de luz quase perfeitos envolvendo aglomerados de galáxias. Esses círculos não são objetos reais redondos: são miragens cósmicas chamadas Anéis de Einstein! Albert Einstein previu na Relatividade Geral que a massa não apenas puxa outros objetos — ela literalmente entorta a geometria do próprio espaço-tempo. Assim, quando um raio de luz vindo de uma galáxia muito distante passa perto de um grande aglomerado de galáxias no meio do caminho, essa luz segue a curvatura do espaço e desvia como se atravessasse uma lente de vidro gigantesca. Quando o alinhamento entre a fonte distante, a galáxia intermediária e a Terra é quase perfeito, a imagem da galáxia de trás se estica e se dobra em um anel luminoso ao redor da lente! Esse fenômeno é o maior presente da natureza para os astrônomos: essas lentes gravitacionais naturais ampliam a luz de objetos extremamente distantes em dezenas de vezes, permitindo que o James Webb enxergue estrelas individuais e galáxias bebês que seriam fracas demais para qualquer espelho construído por nós. Além disso, a forma dos arcos revela exatamente quanto de matéria escura invisível existe dentro da lente! Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "aneisdeeinstein",
+        "lentegravitacional",
+        "einstein",
+        "jameswebb",
+        "astronomia",
+        "fisica"
+      ],
+      "chapters": [
+        {
+          "headline": "1. CÍRCULOS DE LUZ NO ESPAÇO",
+          "stats": {
+            "label": "FENÔMENO",
+            "value": "ANEL DE EINSTEIN"
+          },
+          "image_query": "einstein ring gravitational lensing hubble galaxy"
+        },
+        {
+          "headline": "2. GRAVIDADE ENTORTA O ESPAÇO",
+          "stats": {
+            "label": "PREVISÃO",
+            "value": "RELATIVIDADE GERAL (1915)"
+          },
+          "image_query": "spacetime curvature massive galaxy bending light rays"
+        },
+        {
+          "headline": "3. ALINHAMENTO QUASE PERFEITO",
+          "stats": {
+            "label": "EFEITO ÓPTICO",
+            "value": "MULTIPLICA IMAGENS"
+          },
+          "image_query": "einstein cross four images quasar gravitational lens"
+        },
+        {
+          "headline": "4. TELESCÓPIOS DA NATUREZA",
+          "stats": {
+            "label": "AMPLIAÇÃO",
+            "value": "10x A 50x MAIS BRILHO"
+          },
+          "image_query": "james webb galaxy cluster gravitational lensing arcs"
+        },
+        {
+          "headline": "5. PESANDO O INVISÍVEL",
+          "stats": {
+            "label": "REVELAÇÃO",
+            "value": "MAPEIA MATÉRIA ESCURA"
+          },
+          "image_query": "smacs 0723 deep field james webb lensing"
+        },
+        {
+          "headline": "6. ESTRELAS A BILHÕES DE ANOS-LUZ",
+          "stats": {
+            "label": "RECORDE",
+            "value": "ESTRELA EARENDEL (28B AL)"
+          },
+          "image_query": "earendel distant star hubble lensed arc"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-046-superconductors-zero-resistance",
+      "title": "Supercondutores: o material mágico onde a eletricidade flui sem nenhuma perda",
+      "headline": "ELETRICIDADE COM ZERO RESISTÊNCIA",
+      "description": "Resfriados abaixo de uma temperatura crítica, certos materiais conduzem corrente infinitamente sem esquentar e expulsam campos magnéticos.",
+      "narration": "Em todos os fios de cobre da sua casa e das redes elétricas do mundo, parte da energia elétrica é desperdiçada constantemente na forma de calor porque os elétrons colidem contra os átomos do metal. Mas existe um estado quântico impressionante descoberto em mil novecentos e onze onde esse desperdício cai literalmente a zero: a supercondutividade! Quando certos materiais são resfriados abaixo de uma temperatura crítica, seus elétrons param de viajar sozinhos e formam pares ligados por vibrações da rede cristalina, chamados pares de Cooper. Juntos, eles se movem em perfeita sintonia quântica sem sofrer nenhuma resistência elétrica: uma corrente colocada em um anel supercondutor poderia girar por bilhões de anos sem perder força! Além disso, pelo Efeito Meissner, o supercondutor expulsa campos magnéticos de seu interior, fazendo ímãs literalmente flutuarem no ar com estabilidade perfeita — o princípio dos trens de levitação magnética de altíssima velocidade e das máquinas de ressonância magnética nos hospitais. O único obstáculo para revolucionar toda a rede elétrica do planeta é o frio: todos os supercondutores práticos conhecidos exigem resfriamento caro com hélio ou nitrogênio líquido. Encontrar um supercondutor que funcione à temperatura e pressão ambientes é hoje um dos maiores santos graais da física e da tecnologia mundial. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "supercondutores",
+        "fisica",
+        "tecnologia",
+        "levitacaomagnetica",
+        "energia",
+        "ciencia"
+      ],
+      "chapters": [
+        {
+          "headline": "1. RESISTÊNCIA IGUAL A ZERO",
+          "stats": {
+            "label": "DESCOBERTA",
+            "value": "1911 (KAMERLINGH ONNES)"
+          },
+          "image_query": "superconductor magnetic levitation liquid nitrogen fog"
+        },
+        {
+          "headline": "2. OS PARES DE COOPER",
+          "stats": {
+            "label": "MECANISMO",
+            "value": "ELÉTRONS EM SINTONIA"
+          },
+          "image_query": "crystal lattice quantum electron pairs superconductivity"
+        },
+        {
+          "headline": "3. LEVITANDO NO AR",
+          "stats": {
+            "label": "FENÔMENO",
+            "value": "EFEITO MEISSNER"
+          },
+          "image_query": "magnet floating above superconducting ceramic disk"
+        },
+        {
+          "headline": "4. TRENS MAGLEV E HOSPITAIS",
+          "stats": {
+            "label": "USO ATUAL",
+            "value": "MAGLEV, MRI E CERN"
+          },
+          "image_query": "magnetic resonance imaging mri scanner hospital"
+        },
+        {
+          "headline": "5. O GARGALO DO FRIO EXTREMO",
+          "stats": {
+            "label": "REFRIGERAÇÃO",
+            "value": "HÉLIO OU NITROGÊNIO LÍQUIDO"
+          },
+          "image_query": "cryogenic liquid nitrogen physics experiment laboratory"
+        },
+        {
+          "headline": "6. O SONHO DA TEMPERATURA AMBIENTE",
+          "stats": {
+            "label": "IMPACTO FUTURO",
+            "value": "REDES SEM PERDA"
+          },
+          "image_query": "futuristic clean power grid transmission lines night"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-047-perseverance-ingenuity-mars-flight",
+      "title": "Como a NASA conseguiu pilotar um helicóptero em Marte onde quase não existe ar?",
+      "headline": "VOANDO EM OUTRO PLANETA",
+      "description": "A atmosfera de Marte tem apenas 1% da densidade da Terra. Veja como o pequeno helicóptero Ingenuity fez 72 voos históricos no planeta vermelho.",
+      "narration": "Pilotar um helicóptero na Terra é fácil porque o ar denso empurra as hélices para cima. Agora imagine tentar decolar em Marte, onde a atmosfera tem apenas cerca de um por cento da densidade do ar ao nível do mar aqui na Terra! Voar na superfície marciana equivale a tentar sustentar um helicóptero a mais de trinta quilômetros de altitude na Terra — quase três vezes mais alto do que o teto dos aviões comerciais! Mesmo assim, em dezenove de abril de dois mil e vinte e um, o minúsculo helicóptero Ingenuity da NASA realizou o primeiro voo controlado e motorizado em outro planeta. Pesando apenas um vírgula oito quilos — menos que um notebook comum — ele carregava duas hélices de fibra de carbono girando em direções opostas a mais de duas mil e quinhentas rotações por minuto, quase dez vezes mais rápido que um helicóptero terrestre! Como o sinal de rádio leva vários minutos para viajar entre a Terra e Marte, nenhum piloto humano podia segurar um controle remoto ao vivo: o Ingenuity voava cem por cento sozinho usando câmeras apontadas para o solo e um processador de smartphone adaptado. Projetado originalmente para apenas cinco voos experimentais, ele superou todas as expectativas completando setenta e dois voos e abrindo caminho para futuros drones exploradores de desfiladeiros e cavernas marcianas. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+      "tags": [
+        "scapaticitecnologia",
+        "ingenuity",
+        "marte",
+        "nasa",
+        "perseverance",
+        "drone",
+        "engenharia"
+      ],
+      "chapters": [
+        {
+          "headline": "1. AR 100 VEZES MAIS FINO",
+          "stats": {
+            "label": "DENSIDADE EM MARTE",
+            "value": "~1% DA TERRA"
+          },
+          "image_query": "ingenuity mars helicopter flying over red sand nasa"
+        },
+        {
+          "headline": "2. 19 DE ABRIL DE 2021",
+          "stats": {
+            "label": "MARCO HISTÓRICO",
+            "value": "IRMÃOS WRIGHT DE MARTE"
+          },
+          "image_query": "ingenuity helicopter shadow on mars surface perseverance"
+        },
+        {
+          "headline": "3. HÉLICES A 2.500 RPM",
+          "stats": {
+            "label": "PESO TOTAL",
+            "value": "1,8 QUILOGRAMA"
+          },
+          "image_query": "ingenuity rotor blades carbon fiber test chamber nasa"
+        },
+        {
+          "headline": "4. PILOTO 100% AUTÔNOMO",
+          "stats": {
+            "label": "ATRASO DE RÁDIO",
+            "value": "ATÉ 20 MINUTOS"
+          },
+          "image_query": "mars perseverance rover looking at ingenuity helicopter"
+        },
+        {
+          "headline": "5. DE 5 PARA 72 VOOS",
+          "stats": {
+            "label": "DISTÂNCIA TOTAL",
+            "value": "+17 QUILÔMETROS"
+          },
+          "image_query": "mars jezero crater sand dunes aerial view"
+        },
+        {
+          "headline": "6. A PRÓXIMA GERAÇÃO DE DRONES",
+          "stats": {
+            "label": "FUTURO",
+            "value": "EXPLORAÇÃO DE PENHASCOS"
+          },
+          "image_query": "mars sample recovery helicopter concept nasa"
+        }
       ]
     }
   ],
@@ -234,14 +1872,64 @@
       "headline": "A MEGAESTRUTURA ESTELAR",
       "description": "Em 1960, Freeman Dyson propôs cercar uma estrela com coletores solares gigantes. Entenda a física da Escala de Kardashev Tipo II.",
       "narration": "Se a humanidade continuar multiplicando seu consumo de energia pelos próximos milênios, chegará um dia em que todos os combustíveis, painéis solares e reatores da Terra não serão suficientes. Em mil novecentos e sessenta, o físico Freeman Dyson propôs uma ideia vertiginosa: e se uma civilização avançada envolvesse sua própria estrela com um enxame gigantesco de satélites coletores para capturar toda a luz emitida por ela? Ao contrário do que aparece em filmes, uma esfera sólida inteiriça se partiria sob a própria gravidade e pressão de rotação. Por isso, o projeto real imaginado por Dyson é um enxame de milhões de espelhos, habitats e estações orbitando em diferentes inclinações ao redor do astro. Uma civilização capaz de construir isso alcançaria o Tipo Dois na escala de Kardashev, consumindo bilhões de vezes mais energia do que toda a humanidade hoje. Mesmo que nenhum humano visse as estrelas bloqueadas lá dentro, a termodinâmica não perdoa: toda essa energia usada teria que ser irradiada para fora na forma de calor infravermelho. É exatamente essa assinatura térmica incomum que astrônomos procuram hoje ao vasculhar milhões de estrelas com telescópios infravermelhos. Até agora, alguns candidatos intrigantes apareceram nos catálogos e seguem sob investigação, embora poeira ao redor de estrelas jovens ainda seja a explicação mais provável. Se algum dia encontrarmos uma estrela brilhando quase só no infravermelho sem nuvem natural ao redor, teremos encontrado os primeiros vizinhos cósmicos da galáxia. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "esferadedyson", "kardashev", "astronomia", "futuro", "ciencia", "universo"],
+      "tags": [
+        "scapaticitecnologia",
+        "esferadedyson",
+        "kardashev",
+        "astronomia",
+        "futuro",
+        "ciencia",
+        "universo"
+      ],
       "chapters": [
-        {"headline": "1. CAPTURANDO UMA ESTRELA INTEIRA", "stats": {"label": "PROPOSTA ORIGINAL", "value": "FREEMAN DYSON (1960)"}, "image_query": "megastructure swarm orbiting bright star in space"},
-        {"headline": "2. POR QUE NÃO PODE SER SÓLIDA", "stats": {"label": "SOLUÇÃO REAL", "value": "ENXAME DE SATÉLITES"}, "image_query": "orbital rings solar collector panels around sun"},
-        {"headline": "3. CIVILIZAÇÃO TIPO II", "stats": {"label": "ENERGIA SOLAR TOTAL", "value": "4 x 10^26 WATTS"}, "image_query": "futuristic space habitat solar array deep space"},
-        {"headline": "4. A PISTA DO CALOR INFRAMERMELHO", "stats": {"label": "ASSINATURA BUSCADA", "value": "EXCESSO DE INFRAVERMELHO"}, "image_query": "infrared space telescope glowing heat map star"},
-        {"headline": "5. CAÇANDO CANDIDATAS NA GALÁXIA", "stats": {"label": "ESTRELAS ANALISADAS", "value": "MILHÕES DE CATÁLOGOS"}, "image_query": "wide field infrared survey explorer milky way"},
-        {"headline": "6. SINAL DE VIDA AVANÇADA?", "stats": {"label": "STATUS ATUAL", "value": "INVESTIGAÇÃO ATIVA"}, "image_query": "deep space distant galaxy clusters stars"}
+        {
+          "headline": "1. CAPTURANDO UMA ESTRELA INTEIRA",
+          "stats": {
+            "label": "PROPOSTA ORIGINAL",
+            "value": "FREEMAN DYSON (1960)"
+          },
+          "image_query": "megastructure swarm orbiting bright star in space"
+        },
+        {
+          "headline": "2. POR QUE NÃO PODE SER SÓLIDA",
+          "stats": {
+            "label": "SOLUÇÃO REAL",
+            "value": "ENXAME DE SATÉLITES"
+          },
+          "image_query": "orbital rings solar collector panels around sun"
+        },
+        {
+          "headline": "3. CIVILIZAÇÃO TIPO II",
+          "stats": {
+            "label": "ENERGIA SOLAR TOTAL",
+            "value": "4 x 10^26 WATTS"
+          },
+          "image_query": "futuristic space habitat solar array deep space"
+        },
+        {
+          "headline": "4. A PISTA DO CALOR INFRAMERMELHO",
+          "stats": {
+            "label": "ASSINATURA BUSCADA",
+            "value": "EXCESSO DE INFRAVERMELHO"
+          },
+          "image_query": "infrared space telescope glowing heat map star"
+        },
+        {
+          "headline": "5. CAÇANDO CANDIDATAS NA GALÁXIA",
+          "stats": {
+            "label": "ESTRELAS ANALISADAS",
+            "value": "MILHÕES DE CATÁLOGOS"
+          },
+          "image_query": "wide field infrared survey explorer milky way"
+        },
+        {
+          "headline": "6. SINAL DE VIDA AVANÇADA?",
+          "stats": {
+            "label": "STATUS ATUAL",
+            "value": "INVESTIGAÇÃO ATIVA"
+          },
+          "image_query": "deep space distant galaxy clusters stars"
+        }
       ]
     },
     {
@@ -250,14 +1938,64 @@
       "headline": "O TRUQUE QUÂNTICO DO SOL",
       "description": "O núcleo do Sol não é quente o bastante para vencer a repulsão elétrica entre prótons pela física clássica. Veja como o tunelamento quântico resolve isso.",
       "narration": "Aqui vai um fato que parece impossível: pela física clássica de Newton e do eletromagnetismo, o Sol não deveria estar brilhando. No coração solar, a temperatura chega a quinze milhões de graus Celsius. Parece absurdo, mas ainda é frio demais para que dois prótons tenham energia suficiente para vencer a enorme força elétrica que os empurra para longe um do outro antes de se fundirem. Se o universo obedecesse apenas às regras do mundo visível, o Sol seria apenas uma bola gigante de gás quente e escuro. Quem salva a existência da luz solar e da vida na Terra é um fenômeno bizarro da mecânica quântica chamado tunelamento quântico. No mundo microscópico, um próton não é uma bolinha dura com posição exata: ele se comporta como uma onda de probabilidade espalhada pelo espaço. Quando dois prótons se aproximam e esbarram na barreira elétrica que deveria separá-los, uma pequena fração dessa onda consegue literalmente atravessar o muro proibido sem ter energia para pular por cima dele. A chance de isso acontecer em cada encontro é minúscula, mas existem tantos prótons colidindo dentro do Sol que trilhões de fusões ocorrem a cada segundo, transformando hidrogênio em hélio na medida exata. E há um bônus vital: se o tunelamento fosse fácil demais, o Sol queimaria todo o combustível em uma explosão rápida e a vida nunca teria tempo de evoluir na Terra. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "tunelamentoquantico", "sol", "fisicaquantica", "fusao", "ciencia", "astronomia"],
+      "tags": [
+        "scapaticitecnologia",
+        "tunelamentoquantico",
+        "sol",
+        "fisicaquantica",
+        "fusao",
+        "ciencia",
+        "astronomia"
+      ],
       "chapters": [
-        {"headline": "1. O SOL NÃO DEVERIA BRILHAR", "stats": {"label": "NÚCLEO SOLAR", "value": "15 MILHÕES °C"}, "image_query": "sun corona ultraviolet plasma loops sdo"},
-        {"headline": "2. A BARREIRA ELÉTRICA", "stats": {"label": "CARGAS IGUAIS", "value": "PRÓTONS SE REPELEM"}, "image_query": "atomic nuclei glowing energy barrier physics"},
-        {"headline": "3. ATRAVESSANDO A PAREDE INVISÍVEL", "stats": {"label": "FENÔMENO", "value": "TUNELAMENTO QUÂNTICO"}, "image_query": "quantum wave passing through barrier visualization"},
-        {"headline": "4. ONDAS DE PROBABILIDADE", "stats": {"label": "ESCALA", "value": "SUBATÔMICA"}, "image_query": "quantum interference wave pattern blue glowing"},
-        {"headline": "5. O FREIO PERFEITO DA NATUREZA", "stats": {"label": "VIDA ÚTIL DO SOL", "value": "~10 BILHÕES DE ANOS"}, "image_query": "sun full disk glowing golden space"},
-        {"headline": "6. QUÂNTICA NO DIA A DIA", "stats": {"label": "TAMBÉM USADO EM", "value": "MEMÓRIA FLASH E CHIPS"}, "image_query": "silicon microchip circuit microscopic glow"}
+        {
+          "headline": "1. O SOL NÃO DEVERIA BRILHAR",
+          "stats": {
+            "label": "NÚCLEO SOLAR",
+            "value": "15 MILHÕES °C"
+          },
+          "image_query": "sun corona ultraviolet plasma loops sdo"
+        },
+        {
+          "headline": "2. A BARREIRA ELÉTRICA",
+          "stats": {
+            "label": "CARGAS IGUAIS",
+            "value": "PRÓTONS SE REPELEM"
+          },
+          "image_query": "atomic nuclei glowing energy barrier physics"
+        },
+        {
+          "headline": "3. ATRAVESSANDO A PAREDE INVISÍVEL",
+          "stats": {
+            "label": "FENÔMENO",
+            "value": "TUNELAMENTO QUÂNTICO"
+          },
+          "image_query": "quantum wave passing through barrier visualization"
+        },
+        {
+          "headline": "4. ONDAS DE PROBABILIDADE",
+          "stats": {
+            "label": "ESCALA",
+            "value": "SUBATÔMICA"
+          },
+          "image_query": "quantum interference wave pattern blue glowing"
+        },
+        {
+          "headline": "5. O FREIO PERFEITO DA NATUREZA",
+          "stats": {
+            "label": "VIDA ÚTIL DO SOL",
+            "value": "~10 BILHÕES DE ANOS"
+          },
+          "image_query": "sun full disk glowing golden space"
+        },
+        {
+          "headline": "6. QUÂNTICA NO DIA A DIA",
+          "stats": {
+            "label": "TAMBÉM USADO EM",
+            "value": "MEMÓRIA FLASH E CHIPS"
+          },
+          "image_query": "silicon microchip circuit microscopic glow"
+        }
       ]
     },
     {
@@ -266,14 +2004,63 @@
       "headline": "A ENERGIA DO NADA",
       "description": "Mesmo retirando todo o ar e toda a luz, duas placas metálicas microscópicas se atraem no vácuo por causa das flutuações do campo quântico.",
       "narration": "Se você pegar uma caixa fechada, bombear até a última molécula de ar para fora, esfriar tudo quase ao zero absoluto e bloquear toda a luz, o que sobra lá dentro? Pela física clássica, sobraria o nada perfeito. Mas a mecânica quântica revela que o vácuo absoluto nunca fica em silêncio: campos quânticos fundamentais fervilham continuamente com flutuações de energia que surgem e desaparecem em frações minúsculas de segundo. Em mil novecentos e quarenta e oito, o físico holandês Hendrik Casimir previu um teste genial para provar que essa agitação do vazio é real. Ele imaginou duas placas metálicas perfeitamente lisas colocadas no vácuo a menos de um milésimo de milímetro uma da outra. Entre as placas, só cabem ondas quânticas com certos comprimentos específicos; já do lado de fora, todos os comprimentos de onda continuam existindo livremente. Como existem mais modos de vibração empurrando pelo lado de fora do que pelo lado de dentro, nasce uma pressão real que empurra as duas placas uma contra a outra! Décadas depois, experimentos de altíssima precisão com feixes de laser e microesferas metálicas mediram exatamente a força prevista por Casimir. Essa força quântica do vazio é tão real que precisa ser levada em conta no projeto de máquinas microscópicas e nanossensores atuais, para evitar que suas minúsculas engrenagens grudem umas nas outras no vácuo. O vazio, afinal, é um dos lugares mais ativos do universo. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "efeitocasimir", "vacuoquantico", "fisicaquantica", "ciencia", "curiosidades"],
+      "tags": [
+        "scapaticitecnologia",
+        "efeitocasimir",
+        "vacuoquantico",
+        "fisicaquantica",
+        "ciencia",
+        "curiosidades"
+      ],
       "chapters": [
-        {"headline": "1. O QUE EXISTE NO VÁCUO?", "stats": {"label": "PREVISÃO", "value": "HENDRIK CASIMIR (1948)"}, "image_query": "dark empty quantum vacuum glowing fluctuations"},
-        {"headline": "2. O ESPELHO A NANÔMETROS", "stats": {"label": "DISTÂNCIA ENTRE PLACAS", "value": "< 1 MICRÔMETRO"}, "image_query": "two parallel metallic mirrors vacuum chamber laser"},
-        {"headline": "3. ONDAS FORA E DENTRO", "stats": {"label": "PRESSÃO LÍQUIDA", "value": "EMPURRA PARA DENTRO"}, "image_query": "standing waves between two plates physics diagram"},
-        {"headline": "4. MEDIDO EM LABORATÓRIO", "stats": {"label": "PRECISÃO", "value": "FORÇA EM PICONEWTONS"}, "image_query": "precision optical physics laboratory mirrors laser"},
-        {"headline": "5. DESAFIO NA NANOTECNOLOGIA", "stats": {"label": "ONDE AFETA", "value": "MEMS E NANOSENSORES"}, "image_query": "microscopic mems silicon gear nanotechnology"},
-        {"headline": "6. O VAZIO É CHEIO DE FÍSICA", "stats": {"label": "CONEXÃO CÓSMICA", "value": "ENERGIA DO PONTO ZERO"}, "image_query": "deep space dark fabric quantum grid"}
+        {
+          "headline": "1. O QUE EXISTE NO VÁCUO?",
+          "stats": {
+            "label": "PREVISÃO",
+            "value": "HENDRIK CASIMIR (1948)"
+          },
+          "image_query": "dark empty quantum vacuum glowing fluctuations"
+        },
+        {
+          "headline": "2. O ESPELHO A NANÔMETROS",
+          "stats": {
+            "label": "DISTÂNCIA ENTRE PLACAS",
+            "value": "< 1 MICRÔMETRO"
+          },
+          "image_query": "two parallel metallic mirrors vacuum chamber laser"
+        },
+        {
+          "headline": "3. ONDAS FORA E DENTRO",
+          "stats": {
+            "label": "PRESSÃO LÍQUIDA",
+            "value": "EMPURRA PARA DENTRO"
+          },
+          "image_query": "standing waves between two plates physics diagram"
+        },
+        {
+          "headline": "4. MEDIDO EM LABORATÓRIO",
+          "stats": {
+            "label": "PRECISÃO",
+            "value": "FORÇA EM PICONEWTONS"
+          },
+          "image_query": "precision optical physics laboratory mirrors laser"
+        },
+        {
+          "headline": "5. DESAFIO NA NANOTECNOLOGIA",
+          "stats": {
+            "label": "ONDE AFETA",
+            "value": "MEMS E NANOSENSORES"
+          },
+          "image_query": "microscopic mems silicon gear nanotechnology"
+        },
+        {
+          "headline": "6. O VAZIO É CHEIO DE FÍSICA",
+          "stats": {
+            "label": "CONEXÃO CÓSMICA",
+            "value": "ENERGIA DO PONTO ZERO"
+          },
+          "image_query": "deep space dark fabric quantum grid"
+        }
       ]
     },
     {
@@ -282,14 +2069,64 @@
       "headline": "CAÇANDO MARES ALIENÍGENAS",
       "description": "Sob uma crosta espessa de gelo, a lua Europa guarda o dobro da água de todos os oceanos da Terra. Conheça a missão da NASA rumo a Júpiter.",
       "narration": "A cerca de seiscentos milhões de quilômetros do Sol existe uma lua coberta de gelo brilhante que pode guardar o maior oceano do Sistema Solar. Seu nome é Europa, uma das grandes luas de Júpiter. Apesar de ser um pouco menor que a nossa Lua, Europa esconde por baixo de uma casca gelada com dezenas de quilômetros de espessura um oceano líquido global salgado — com aproximadamente o dobro de toda a água líquida existente na Terra! O calor para impedir esse mar de congelar não vem do Sol distante, mas da própria gravidade colossal de Júpiter, que estica e comprime o interior da lua como uma massa de modelar a cada órbita. Para investigar se esse oceano tem os ingredientes necessários para abrigar vida, a NASA lançou a missão Europa Clipper, a maior espaçonave já construída para explorar um mundo planetário. Como Júpiter é cercado por cinturões de radiação intensos o bastante para fritar eletrônicos comuns em poucos dias, a Clipper não vai orbitar Europa diretamente: ela fará dezenas de sobrevoos rasantes em órbita ampla ao redor de Júpiter, mergulhando na zona de perigo e saindo rapidamente para transmitir dados. Equipada com radar penetrador de gelo, espectrômetros térmicos e sensores de poeira capazes de analisar moléculas expelidas em possíveis plumas de vapor, a sonda chegará ao sistema joviano em dois mil e trinta. Se houver química da vida escondida naqueles mares escuros, esta é nossa melhor chance de descobrir. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "europaclipper", "jupiter", "nasa", "oceanos", "astrobiologia", "espaco"],
+      "tags": [
+        "scapaticitecnologia",
+        "europaclipper",
+        "jupiter",
+        "nasa",
+        "oceanos",
+        "astrobiologia",
+        "espaco"
+      ],
       "chapters": [
-        {"headline": "1. O DOBRO DA ÁGUA DA TERRA", "stats": {"label": "LOCAL", "value": "LUA EUROPA (JÚPITER)"}, "image_query": "europa moon icy fractured surface jupiter galileo"},
-        {"headline": "2. POR QUE NÃO CONGELA?", "stats": {"label": "MOTOR TÉRMICO", "value": "AQUECIMENTO DE MARÉ"}, "image_query": "europa interior ocean cutaway icy crust rocky core"},
-        {"headline": "3. A MAIOR SONDA PLANETÁRIA", "stats": {"label": "MISSÃO NASA", "value": "EUROPA CLIPPER"}, "image_query": "europa clipper spacecraft huge solar arrays space nasa"},
-        {"headline": "4. DRIBLANDO A RADIAÇÃO MORTAL", "stats": {"label": "ESTRATÉGIA", "value": "49+ SOBREVOO RASANTES"}, "image_query": "jupiter intense radiation belt magnetosphere space"},
-        {"headline": "5. RADAR QUE ATRAVESSA O GELO", "stats": {"label": "CHEGADA PREVISTA", "value": "2030"}, "image_query": "water vapor plumes erupting from icy moon space"},
-        {"headline": "6. HÁ QUÍMICA DA VIDA LÁ?", "stats": {"label": "ALVO PRINCIPAL", "value": "HABITABILIDADE"}, "image_query": "deep ocean hydrothermal vent earth seafloor"}
+        {
+          "headline": "1. O DOBRO DA ÁGUA DA TERRA",
+          "stats": {
+            "label": "LOCAL",
+            "value": "LUA EUROPA (JÚPITER)"
+          },
+          "image_query": "europa moon icy fractured surface jupiter galileo"
+        },
+        {
+          "headline": "2. POR QUE NÃO CONGELA?",
+          "stats": {
+            "label": "MOTOR TÉRMICO",
+            "value": "AQUECIMENTO DE MARÉ"
+          },
+          "image_query": "europa interior ocean cutaway icy crust rocky core"
+        },
+        {
+          "headline": "3. A MAIOR SONDA PLANETÁRIA",
+          "stats": {
+            "label": "MISSÃO NASA",
+            "value": "EUROPA CLIPPER"
+          },
+          "image_query": "europa clipper spacecraft huge solar arrays space nasa"
+        },
+        {
+          "headline": "4. DRIBLANDO A RADIAÇÃO MORTAL",
+          "stats": {
+            "label": "ESTRATÉGIA",
+            "value": "49+ SOBREVOO RASANTES"
+          },
+          "image_query": "jupiter intense radiation belt magnetosphere space"
+        },
+        {
+          "headline": "5. RADAR QUE ATRAVESSA O GELO",
+          "stats": {
+            "label": "CHEGADA PREVISTA",
+            "value": "2030"
+          },
+          "image_query": "water vapor plumes erupting from icy moon space"
+        },
+        {
+          "headline": "6. HÁ QUÍMICA DA VIDA LÁ?",
+          "stats": {
+            "label": "ALVO PRINCIPAL",
+            "value": "HABITABILIDADE"
+          },
+          "image_query": "deep ocean hydrothermal vent earth seafloor"
+        }
       ]
     },
     {
@@ -298,14 +2135,64 @@
       "headline": "O CÉU INVISÍVEL AOS OLHOS",
       "description": "Nossos olhos enxergam menos de 1% do espectro eletromagnético. Veja o que o telescópio de raios X Chandra revela em buracos negros e supernovas.",
       "narration": "Quando você olha para uma foto tradicional do céu noturno, está vendo um universo surpreendentemente calmo. Mas isso é uma ilusão causada pelos nossos olhos, que só conseguem enxergar uma fatia minúscula da luz chamada espectro visível. Se trocássemos nossos olhos por detectores de raios X espaciais, o céu calmo desapareceria na hora, revelando um cosmos violento, fervente e cheio de explosões a milhões de graus! Como a atmosfera da Terra bloqueia quase todos os raios X vindos do espaço — o que protege a vida aqui embaixo — os astrônomos precisaram colocar observatórios inteiros acima da atmosfera, como o Telescópio Espacial Chandra da NASA, em órbita há mais de vinte e cinco anos. Os espelhos do Chandra são os mais lisos já fabricados e funcionam por reflexão rasante, porque raios X energéticos atravessariam um espelho comum como balas atravessando papel. Apontando esse olhar para o cosmos, o Chandra revelou nuvens gigantescas de gás superaquecido preenchendo aglomerados de galáxias, jatos de partículas disparados por buracos negros supermassivos e os esqueletos incandescentes de estrelas que explodiram há séculos. Combinar imagens de raios X com o infravermelho do James Webb e a luz visível do Hubble permite enxergar o universo em todas as suas camadas ao mesmo tempo. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "raiosx", "chandra", "nasa", "astronomia", "telescopios", "ciencia"],
+      "tags": [
+        "scapaticitecnologia",
+        "raiosx",
+        "chandra",
+        "nasa",
+        "astronomia",
+        "telescopios",
+        "ciencia"
+      ],
       "chapters": [
-        {"headline": "1. A ILUSÃO DA LUZ VISÍVEL", "stats": {"label": "FATIA VISÍVEL", "value": "< 1% DO ESPECTRO"}, "image_query": "electromagnetic spectrum astronomy multiwavelength galaxy"},
-        {"headline": "2. UM UNIVERSO A MILHÕES DE GRAUS", "stats": {"label": "GÁS EM RAIOS X", "value": "MILHÕES DE KELVINS"}, "image_query": "cassiopeia a supernova remnant chandra x-ray"},
-        {"headline": "3. ESPELHOS QUE NÃO PODEM SER FRONTAIS", "stats": {"label": "OBSERVATÓRIO", "value": "CHANDRA (DESDE 1999)"}, "image_query": "chandra x-ray observatory spacecraft space nasa"},
-        {"headline": "4. OS JATOS DE BURACOS NEGROS", "stats": {"label": "ACIMA DA ATMOSFERA", "value": "ÓRBITA ELÍPTICA ALTA"}, "image_query": "centaurus a galaxy x-ray jet chandra"},
-        {"headline": "5. A DANÇA DOS AGLOMERADOS", "stats": {"label": "COLISÃO CÓSMICA", "value": "MATÉRIA ESCURA + GÁS"}, "image_query": "bullet cluster colliding galaxies chandra hubble"},
-        {"headline": "6. ASTRONOMIA MULTIESPECTRAL", "stats": {"label": "UNIÃO DE DADOS", "value": "CHANDRA + WEBB + HUBBLE"}, "image_query": "pillars of creation multiwavelength webb chandra"}
+        {
+          "headline": "1. A ILUSÃO DA LUZ VISÍVEL",
+          "stats": {
+            "label": "FATIA VISÍVEL",
+            "value": "< 1% DO ESPECTRO"
+          },
+          "image_query": "electromagnetic spectrum astronomy multiwavelength galaxy"
+        },
+        {
+          "headline": "2. UM UNIVERSO A MILHÕES DE GRAUS",
+          "stats": {
+            "label": "GÁS EM RAIOS X",
+            "value": "MILHÕES DE KELVINS"
+          },
+          "image_query": "cassiopeia a supernova remnant chandra x-ray"
+        },
+        {
+          "headline": "3. ESPELHOS QUE NÃO PODEM SER FRONTAIS",
+          "stats": {
+            "label": "OBSERVATÓRIO",
+            "value": "CHANDRA (DESDE 1999)"
+          },
+          "image_query": "chandra x-ray observatory spacecraft space nasa"
+        },
+        {
+          "headline": "4. OS JATOS DE BURACOS NEGROS",
+          "stats": {
+            "label": "ACIMA DA ATMOSFERA",
+            "value": "ÓRBITA ELÍPTICA ALTA"
+          },
+          "image_query": "centaurus a galaxy x-ray jet chandra"
+        },
+        {
+          "headline": "5. A DANÇA DOS AGLOMERADOS",
+          "stats": {
+            "label": "COLISÃO CÓSMICA",
+            "value": "MATÉRIA ESCURA + GÁS"
+          },
+          "image_query": "bullet cluster colliding galaxies chandra hubble"
+        },
+        {
+          "headline": "6. ASTRONOMIA MULTIESPECTRAL",
+          "stats": {
+            "label": "UNIÃO DE DADOS",
+            "value": "CHANDRA + WEBB + HUBBLE"
+          },
+          "image_query": "pillars of creation multiwavelength webb chandra"
+        }
       ]
     },
     {
@@ -314,14 +2201,64 @@
       "headline": "A ARMADILHA EM ÓRBITA",
       "description": "Milhares de fragmentos viajam a 28 mil km/h acima de nossas cabeças. Entenda o efeito dominó da Síndrome de Kessler e como limpar a órbita.",
       "narration": "Acima das nossas cabeças, orbitando a Terra a cerca de vinte e oito mil quilômetros por hora, existem dezenas de milhares de pedaços de foguetes antigos, satélites mortos e fragmentos de colisões sendo rastreados por radares — além de milhões de estilhaços menores que uma moeda, rápidos o bastante para perfurar a blindagem de uma estação espacial. Em mil novecentos e setenta e oito, o cientista da NASA Donald Kessler alertou para um cenário assustador que ficou conhecido como Síndrome de Kessler. Se a densidade de objetos em órbita baixa crescer demais, uma colisão gera milhares de novos destroços, que provocam novas colisões em reação em cadeia. Com o tempo, uma nuvem contínua de estilhaços tornaria certas altitudes perigosas demais para lançar foguetes ou operar satélites de GPS, previsão do tempo e comunicações. Já vimos alertas concretos: em dois mil e nove, dois satélites inteiros colidiram em órbita criando milhares de fragmentos rastreáveis, e a Estação Espacial Internacional precisa acionar seus propulsores várias vezes por ano para desviar de pedaços conhecidos. A boa notícia é que regras rígidas hoje exigem que novos satélites saiam de órbita em poucos anos após o fim da missão, enquanto projetos experimentais testam redes, arpões e braços robóticos para capturar os maiores restos antigos antes que o efeito dominó comece. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "lixoespacial", "kessler", "satelites", "orbita", "engenharia", "espaco"],
+      "tags": [
+        "scapaticitecnologia",
+        "lixoespacial",
+        "kessler",
+        "satelites",
+        "orbita",
+        "engenharia",
+        "espaco"
+      ],
       "chapters": [
-        {"headline": "1. BALAS A 28 MIL KM/H", "stats": {"label": "VELOCIDADE ORBITAL", "value": "~28.000 KM/H"}, "image_query": "space debris cloud orbiting earth visualization nasa"},
-        {"headline": "2. O ALERTA DE 1978", "stats": {"label": "TEORIA", "value": "SÍNDROME DE KESSLER"}, "image_query": "satellite collision fragments cascading in orbit"},
-        {"headline": "3. FRAGMENTOS INVISÍVEIS", "stats": {"label": "ESTILHAÇOS > 1 MM", "value": "+100 MILHÕES"}, "image_query": "micrometeoroid impact crater on spacecraft panel"},
-        {"headline": "4. DESVIANDO A ESTAÇÃO ESPACIAL", "stats": {"label": "MANOBRAS DE EVASÃO", "value": "FREQUENTES"}, "image_query": "international space station orbiting earth blue horizon"},
-        {"headline": "5. FAXINA EM ÓRBITA", "stats": {"label": "TECNOLOGIAS", "value": "REDES, ÍMÃS E ROBÔS"}, "image_query": "spacecraft robotic arm capturing derelict satellite"},
-        {"headline": "6. MANTENDO O CÉU ABERTO", "stats": {"label": "REGRA ATUAL", "value": "REENTRADA EM ATÉ 5 ANOS"}, "image_query": "rocket launch night sky ascending to orbit"}
+        {
+          "headline": "1. BALAS A 28 MIL KM/H",
+          "stats": {
+            "label": "VELOCIDADE ORBITAL",
+            "value": "~28.000 KM/H"
+          },
+          "image_query": "space debris cloud orbiting earth visualization nasa"
+        },
+        {
+          "headline": "2. O ALERTA DE 1978",
+          "stats": {
+            "label": "TEORIA",
+            "value": "SÍNDROME DE KESSLER"
+          },
+          "image_query": "satellite collision fragments cascading in orbit"
+        },
+        {
+          "headline": "3. FRAGMENTOS INVISÍVEIS",
+          "stats": {
+            "label": "ESTILHAÇOS > 1 MM",
+            "value": "+100 MILHÕES"
+          },
+          "image_query": "micrometeoroid impact crater on spacecraft panel"
+        },
+        {
+          "headline": "4. DESVIANDO A ESTAÇÃO ESPACIAL",
+          "stats": {
+            "label": "MANOBRAS DE EVASÃO",
+            "value": "FREQUENTES"
+          },
+          "image_query": "international space station orbiting earth blue horizon"
+        },
+        {
+          "headline": "5. FAXINA EM ÓRBITA",
+          "stats": {
+            "label": "TECNOLOGIAS",
+            "value": "REDES, ÍMÃS E ROBÔS"
+          },
+          "image_query": "spacecraft robotic arm capturing derelict satellite"
+        },
+        {
+          "headline": "6. MANTENDO O CÉU ABERTO",
+          "stats": {
+            "label": "REGRA ATUAL",
+            "value": "REENTRADA EM ATÉ 5 ANOS"
+          },
+          "image_query": "rocket launch night sky ascending to orbit"
+        }
       ]
     },
     {
@@ -330,14 +2267,64 @@
       "headline": "EINSTEIN NO SEU BOLSO",
       "description": "Relógios atômicos nos satélites correm mais rápido que os da Terra por causa da gravidade e da velocidade. Veja como Einstein garante a precisão do GPS.",
       "narration": "Toda vez que você abre o mapa no celular para pedir um carro ou seguir uma rota, está usando diretamente as equações de Albert Einstein no seu bolso. O sistema GPS funciona com mais de vinte e quatro satélites em órbita enviando sinais de rádio com o horário exato marcado por relógios atômicos de altíssima precisão. Como os sinais viajam na velocidade da luz, um erro de apenas um bilionésimo de segundo equivale a trinta centímetros de erro na sua localização. E é aqui que entra a Relatividade! Primeiro, pela Relatividade Especial, os satélites viajam a cerca de catorze mil quilômetros por hora, o que faz seus relógios correrem cerca de sete microssegundos mais devagar por dia do que os nossos aqui no chão. Segundo, pela Relatividade Geral, eles estão a mais de vinte mil quilômetros de altitude, onde a gravidade da Terra é bem mais fraca — o que faz o tempo passar aproximadamente quarenta e cinco microssegundos mais rápido lá em cima! Somando os dois efeitos opostos, cada relógio de satélite ganha cerca de trinta e oito microssegundos por dia em relação à superfície. Se os engenheiros tivessem ignorado Einstein ao projetar o GPS, esse pequeno descompasso acumularia mais de dez quilômetros de erro de localização por dia, tornando o sistema completamente inútil em menos de vinte e quatro horas. Para evitar isso, os relógios dos satélites já são ajustados de fábrica antes mesmo do lançamento. Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
-      "tags": ["scapaticitecnologia", "gps", "einstein", "relatividade", "relogioatomico", "fisica", "tecnologia"],
+      "tags": [
+        "scapaticitecnologia",
+        "gps",
+        "einstein",
+        "relatividade",
+        "relogioatomico",
+        "fisica",
+        "tecnologia"
+      ],
       "chapters": [
-        {"headline": "1. FÍSICA EXTREMA NO SEU CELULAR", "stats": {"label": "PRECISÃO DO TEMPO", "value": "BILIONÉSIMO DE SEGUNDO"}, "image_query": "gps satellite constellation orbiting earth space"},
-        {"headline": "2. VELOCIDADE ATRASA O RELÓGIO", "stats": {"label": "RELATIVIDADE ESPECIAL", "value": "-7 MICROSSEGUNDOS/DIA"}, "image_query": "gps satellite solar panels earth orbit"},
-        {"headline": "3. MENOS GRAVIDADE ACELERA O TEMPO", "stats": {"label": "RELATIVIDADE GERAL", "value": "+45 MICROSSEGUNDOS/DIA"}, "image_query": "spacetime curvature gravity well around earth"},
-        {"headline": "4. A CONTA FINAL DE +38 MICROSSEGUNDOS", "stats": {"label": "ERRO SEM EINSTEIN", "value": "+10 KM POR DIA"}, "image_query": "cesium atomic clock physics laboratory"},
-        {"headline": "5. CALIBRADOS ANTES DE DECOLAR", "stats": {"label": "ALTITUDE DOS SATÉLITES", "value": "~20.200 KM"}, "image_query": "gps block satellite cleanroom assembly"},
-        {"headline": "6. TEORIA VIROU INFRAESTRUTURA", "stats": {"label": "SINAIS DIÁRIOS", "value": "BILHÕES DE USUÁRIOS"}, "image_query": "earth night city lights global network"}
+        {
+          "headline": "1. FÍSICA EXTREMA NO SEU CELULAR",
+          "stats": {
+            "label": "PRECISÃO DO TEMPO",
+            "value": "BILIONÉSIMO DE SEGUNDO"
+          },
+          "image_query": "gps satellite constellation orbiting earth space"
+        },
+        {
+          "headline": "2. VELOCIDADE ATRASA O RELÓGIO",
+          "stats": {
+            "label": "RELATIVIDADE ESPECIAL",
+            "value": "-7 MICROSSEGUNDOS/DIA"
+          },
+          "image_query": "gps satellite solar panels earth orbit"
+        },
+        {
+          "headline": "3. MENOS GRAVIDADE ACELERA O TEMPO",
+          "stats": {
+            "label": "RELATIVIDADE GERAL",
+            "value": "+45 MICROSSEGUNDOS/DIA"
+          },
+          "image_query": "spacetime curvature gravity well around earth"
+        },
+        {
+          "headline": "4. A CONTA FINAL DE +38 MICROSSEGUNDOS",
+          "stats": {
+            "label": "ERRO SEM EINSTEIN",
+            "value": "+10 KM POR DIA"
+          },
+          "image_query": "cesium atomic clock physics laboratory"
+        },
+        {
+          "headline": "5. CALIBRADOS ANTES DE DECOLAR",
+          "stats": {
+            "label": "ALTITUDE DOS SATÉLITES",
+            "value": "~20.200 KM"
+          },
+          "image_query": "gps block satellite cleanroom assembly"
+        },
+        {
+          "headline": "6. TEORIA VIROU INFRAESTRUTURA",
+          "stats": {
+            "label": "SINAIS DIÁRIOS",
+            "value": "BILHÕES DE USUÁRIOS"
+          },
+          "image_query": "earth night city lights global network"
+        }
       ]
     }
   ]
