@@ -1,0 +1,186 @@
+{
+  "id": "video-041-quantum-internet-entanglement-network",
+  "slug": "quantum-internet-entanglement-network",
+  "title": "Internet Quântica: Como o Entrelaçamento Vai Criar Redes Invioláveis na Velocidade da Luz",
+  "topic": "Internet Quântica, Distribuição de Chaves Quânticas e Teletransporte de Estados",
+  "channel": "Scapatici Tecnologia",
+  "target_duration_seconds": 320,
+  "fps": 30,
+  "vinheta_duration_frames": 90,
+  "bg_music_volume": 0.12,
+  "trend_context": {
+    "source": "Phys.org Space",
+    "title": "Ultrathin 'rainbow' sails could power spacecraft and shade the Earth",
+    "summary": "For years, whimsically minded space enthusiasts have been dreaming of sailing across the vastness of the void on beams of sunlight. Photons, the massless particles that make up those beams of sunlight, still carry momentum and can therefore impart a gentle push when they bounce o",
+    "link": "https://phys.org/news/2026-11-ultrathin-rainbow-power-spacecraft-earth.html"
+  },
+  "thumbnail_text": {
+    "line1": "INTERNET",
+    "line2": "INVIOLÁVEL!",
+    "subtitle": "A FÍSICA DA REDE QUÂNTICA | SCAPATICI TECNOLOGIA"
+  },
+  "seo": {
+    "title_options": [
+      "Internet Quântica: Como o Entrelaçamento Vai Criar Redes Invioláveis na Velocidade da Luz",
+      "Por Que Ninguém Conseguirá Hackear a Futura Internet Quântica",
+      "Teletransporte Quântico de Dados: O Que Já Funciona Entre Cidades Reais"
+    ],
+    "description": "Laboratórios já conectam nós quânticos por fibras ópticas urbanas e satélites usando fótons entrelaçados — onde qualquer tentativa de espionagem altera o sinal e denuncia o invasor na hora.\n\n🔎 Pauta em destaque nas tendências (Phys.org Space): Ultrathin 'rainbow' sails could power spacecraft and shade the Earth\n\nNeste episódio do canal Scapatici Tecnologia, mergulhamos com rigor científico e dados reais dos observatórios espaciais neste enigma do cosmos.\n\n🔔 Inscreva-se no canal Scapatici Tecnologia para novos documentários todos os dias!\n\n#scapaticitecnologia #internetquantica #entrelacamento #seguranca #fisicaquantica #tecnologia",
+    "tags": [
+      "scapatici tecnologia",
+      "internet quantica",
+      "entrelacamento",
+      "seguranca",
+      "fisica quantica",
+      "tecnologia"
+    ]
+  },
+  "shorts_narration": "Toda a segurança da internet atual — dos bancos às mensagens privadas — depende de problemas matemáticos difíceis para computadores comuns, mas vulneráveis a futuros computadores quânticos poderosos. A resposta não está em criar senhas ainda maiores, mas em trocar a matemática pelas próprias leis da mecânica quântica: nasce a Internet Quântica. No mundo clássico, um espião pode copiar um sinal elétrico em um cabo sem que ninguém perceba. No mundo quântico, o teorema da não-clonagem proíbe fazer cópia perfeita de um estado quântico desconhecido. Se alguém interceptar um fóton para lê-lo no caminho, o próprio ato de observar altera o estado e denuncia imediatamente a invasão. Um mito famoso precisa ser desfeito: mesmo usando partículas entrelaçadas à distância, a internet quântica não transmite mensagens mais rápido que a luz. Para concluir o teletransporte de um estado quântico entre duas cidades, o receptor ainda precisa receber dois bits comuns por fibra óptica ou rádio normal — mantendo intacta a causalidade de Einstein. Se fótons individuais se perdem depois de cerca de cem quilômetros em cabos comuns de fibra óptica, não podemos simplesmente amplificar o sinal como fazemos hoje, porque amplificar equivale a copiar. Por isso físicos constroem repetidores quânticos: memórias atômicas que guardam o entrelaçamento por trechos curtos e o costuram de ponta a ponta. Enquanto os repetidores terrestres amadurecem, satélites em órbita baixa já distribuem pares de fótons entrelaçados por mais de mil quilômetros através do vácuo e da atmosfera superior, onde a absorção é mínima — ligando estações ópticas em continentes diferentes. A investigação completa com todos os detalhes e implicações cósmicas está no vídeo principal do YouTube: acesse o link fixado nos comentários e na descrição, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+  "scenes": [
+    {
+      "id": "scene_1_hook",
+      "type": "hook",
+      "visual_theme": "quantum-internet-entanglement-network_hook",
+      "headline": "QUANDO A FÍSICA PROTEGE SEUS DADOS",
+      "narration": "Toda a segurança da internet atual — dos bancos às mensagens privadas — depende de problemas matemáticos difíceis para computadores comuns, mas vulneráveis a futuros computadores quânticos poderosos. A resposta não está em criar senhas ainda maiores, mas em trocar a matemática pelas próprias leis da mecânica quântica: nasce a Internet Quântica.",
+      "highlight_words": [
+        "INTERNET QUÂNTICA",
+        "QUBITS",
+        "INVIOLÁVEL"
+      ],
+      "stats": {
+        "label": "Princípio Base",
+        "value": "Teorema da Não-Clonagem"
+      },
+      "backgroundImage": "assets/video-041-quantum-internet-entanglement-network/scene_1.jpg",
+      "panDirection": "zoom-in"
+    },
+    {
+      "id": "scene_2_no_cloning",
+      "type": "investigation",
+      "visual_theme": "quantum-internet-entanglement-network_no_cloning",
+      "headline": "IMPOSSÍVEL COPIAR SEM DEIXAR RASTRO",
+      "narration": "No mundo clássico, um espião pode copiar um sinal elétrico em um cabo sem que ninguém perceba. No mundo quântico, o teorema da não-clonagem proíbe fazer cópia perfeita de um estado quântico desconhecido. Se alguém interceptar um fóton para lê-lo no caminho, o próprio ato de observar altera o estado e denuncia imediatamente a invasão.",
+      "highlight_words": [
+        "FÓTONS",
+        "MEDIÇÃO",
+        "ESPIONAGEM"
+      ],
+      "stats": {
+        "label": "Segurança",
+        "value": "Detecção Instantânea de Intruso"
+      },
+      "backgroundImage": "assets/video-041-quantum-internet-entanglement-network/scene_2.jpg",
+      "panDirection": "pan-right"
+    },
+    {
+      "id": "scene_3_not_faster",
+      "type": "revelation",
+      "visual_theme": "quantum-internet-entanglement-network_not_faster",
+      "headline": "ELA NÃO É MAIS RÁPIDA QUE A LUZ",
+      "narration": "Um mito famoso precisa ser desfeito: mesmo usando partículas entrelaçadas à distância, a internet quântica não transmite mensagens mais rápido que a luz. Para concluir o teletransporte de um estado quântico entre duas cidades, o receptor ainda precisa receber dois bits comuns por fibra óptica ou rádio normal — mantendo intacta a causalidade de Einstein.",
+      "highlight_words": [
+        "ENTRELAÇAMENTO",
+        "TELETRANSPORTE",
+        "RELATIVIDADE"
+      ],
+      "stats": {
+        "label": "Velocidade Máxima",
+        "value": "Limite da Luz (Einstein)"
+      },
+      "backgroundImage": "assets/video-041-quantum-internet-entanglement-network/scene_3.jpg",
+      "panDirection": "pan-left"
+    },
+    {
+      "id": "scene_4_repeaters",
+      "type": "investigation",
+      "visual_theme": "quantum-internet-entanglement-network_repeaters",
+      "headline": "O DESAFIO DOS REPETIDORES QUÂNTICOS",
+      "narration": "Se fótons individuais se perdem depois de cerca de cem quilômetros em cabos comuns de fibra óptica, não podemos simplesmente amplificar o sinal como fazemos hoje, porque amplificar equivale a copiar. Por isso físicos constroem repetidores quânticos: memórias atômicas que guardam o entrelaçamento por trechos curtos e o costuram de ponta a ponta.",
+      "highlight_words": [
+        "ATENUAÇÃO",
+        "MEMÓRIA QUÂNTICA",
+        "FIBRA ÓPTICA"
+      ],
+      "stats": {
+        "label": "Obstáculo",
+        "value": "Perda de Fótons na Fibra"
+      },
+      "backgroundImage": "assets/video-041-quantum-internet-entanglement-network/scene_4.jpg",
+      "panDirection": "hyper-zoom"
+    },
+    {
+      "id": "scene_5_satellites",
+      "type": "investigation",
+      "visual_theme": "quantum-internet-entanglement-network_satellites",
+      "headline": "CHAVES QUÂNTICAS VINDAS DO ESPAÇO",
+      "narration": "Enquanto os repetidores terrestres amadurecem, satélites em órbita baixa já distribuem pares de fótons entrelaçados por mais de mil quilômetros através do vácuo e da atmosfera superior, onde a absorção é mínima — ligando estações ópticas em continentes diferentes.",
+      "highlight_words": [
+        "SATÉLITES",
+        "ÓRBITA",
+        "ESCALA GLOBAL"
+      ],
+      "stats": {
+        "label": "Alcance Já Testado",
+        "value": "Mais de 1.000 km via Satélite"
+      },
+      "backgroundImage": "assets/video-041-quantum-internet-entanglement-network/scene_5.jpg",
+      "panDirection": "dramatic-pulse"
+    },
+    {
+      "id": "scene_6_cluster",
+      "type": "climax",
+      "visual_theme": "quantum-internet-entanglement-network_cluster",
+      "headline": "LIGANDO COMPUTADORES QUÂNTICOS EM REDE",
+      "narration": "Além da criptografia absoluta, conectar pequenos processadores quânticos em rede permitirá somar seus qubits em um único sistema distribuído e até ligar telescópios ópticos distantes para formar espelhos virtuais com resolução jamais alcançada.",
+      "highlight_words": [
+        "SUPERCOMPUTAÇÃO",
+        "NUVEM QUÂNTICA",
+        "SENSORES"
+      ],
+      "stats": {
+        "label": "Aplicação Extra",
+        "value": "Telescópios Conectados"
+      },
+      "backgroundImage": "assets/video-041-quantum-internet-entanglement-network/scene_6.jpg",
+      "panDirection": "floating-drift"
+    },
+    {
+      "id": "scene_7_future",
+      "type": "investigation",
+      "visual_theme": "quantum-internet-entanglement-network_future",
+      "headline": "CONSTRUINDO A NOVA CAMADA DA REDE",
+      "narration": "A internet quântica não vai substituir vídeos ou aplicativos do dia a dia, mas formará uma camada paralela de altíssima segurança e poder científico — transformando a estranheza quântica em infraestrutura invisível da sociedade.",
+      "highlight_words": [
+        "REDES",
+        "FUTURO",
+        "FÍSICA"
+      ],
+      "stats": {
+        "label": "Previsão",
+        "value": "Coexistirá com a Web Atual"
+      },
+      "backgroundImage": "assets/video-041-quantum-internet-entanglement-network/scene_7.jpg",
+      "panDirection": "tilt-down"
+    },
+    {
+      "id": "scene_8_scapatici_cta",
+      "type": "cta",
+      "visual_theme": "scapatici_space_observatory_community",
+      "headline": "ADEUS AOS HACKERS?",
+      "narration": "Você confia que a criptografia quântica substituirá as senhas e chaves digitais atuais nas próximas décadas? Deixe a sua teoria aqui nos comentários, compartilhe este vídeo com quem é fascinado pelos mistérios do universo, inscreva-se no canal Scapatici Tecnologia para desvendar as maiores fronteiras da ciência e da tecnologia, e até o próximo vídeo!",
+      "highlight_words": [
+        "SCAPATICI TECNOLOGIA",
+        "DEIXE SEU COMENTÁRIO",
+        "INSCREVA-SE",
+        "PRÓXIMO VÍDEO"
+      ],
+      "stats": {
+        "label": "Comunidade Oficial",
+        "value": "Scapatici Tecnologia"
+      },
+      "backgroundImage": "assets/video-041-quantum-internet-entanglement-network/scene_8.jpg",
+      "panDirection": "zoom-out"
+    }
+  ]
+}

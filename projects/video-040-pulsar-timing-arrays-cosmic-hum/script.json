@@ -1,0 +1,187 @@
+{
+  "id": "video-040-pulsar-timing-arrays-cosmic-hum",
+  "slug": "pulsar-timing-arrays-cosmic-hum",
+  "title": "O Zumbido Cósmico: Como Relógios Estelares Ouviram Buracos Negros Gigantes Colidindo",
+  "topic": "Rede de Pulsares, Fundo de Ondas Gravitacionais e Fusão de Buracos Negros Supermassivos",
+  "channel": "Scapatici Tecnologia",
+  "target_duration_seconds": 320,
+  "fps": 30,
+  "vinheta_duration_frames": 90,
+  "bg_music_volume": 0.12,
+  "trend_context": {
+    "source": "Phys.org Space",
+    "title": "Webb discovers farthest 'little red dot' from universe's first 500 million years",
+    "summary": "Following the discovery of faint supermassive black holes called little red dots (LRDs) in the early universe in 2022, an international team of researchers has found the farthest little red dot to date, reports a new study in The Astrophysical Journal Letters.",
+    "link": "https://phys.org/news/2026-11-webb-farthest-red-dot-universe.html"
+  },
+  "thumbnail_text": {
+    "line1": "O ZUMBIDO",
+    "line2": "DO UNIVERSO!",
+    "subtitle": "ONDAS DE BURACOS NEGROS GIGANTES | SCAPATICI TECNOLOGIA"
+  },
+  "seo": {
+    "title_options": [
+      "O Zumbido Cósmico: Como Relógios Estelares Ouviram Buracos Negros Gigantes Colidindo",
+      "A Sinfonia de Fundo do Universo Detectada Usando Estrelas Mortas",
+      "Pulsares como Antena Galáctica: A Descoberta das Ondas Gravitacionais Lentas"
+    ],
+    "description": "Astrônomos usaram dezenas de pulsares giratórios espalhados pela Via Láctea como uma antena do tamanho da galáxia e detectaram um fundo contínuo de ondas gravitacionais.\n\n🔎 Pauta em destaque nas tendências (Phys.org Space): Webb discovers farthest 'little red dot' from universe's first 500 million years\n\nNeste episódio do canal Scapatici Tecnologia, mergulhamos com rigor científico e dados reais dos observatórios espaciais neste enigma do cosmos.\n\n🔔 Inscreva-se no canal Scapatici Tecnologia para novos documentários todos os dias!\n\n#scapaticitecnologia #pulsares #ondasgravitacionais #buracosnegros #astronomia #astrofisica #ciencia",
+    "tags": [
+      "scapatici tecnologia",
+      "pulsares",
+      "ondas gravitacionais",
+      "buracos negros",
+      "astronomia",
+      "astrofisica",
+      "ciencia"
+    ]
+  },
+  "shorts_narration": "Os detectores a laser na Terra conseguem ouvir buracos negros leves colidindo em poucos segundos. Mas existe um som cósmico muito mais grave e monumental, com ondas que demoram anos ou décadas para completar uma única oscilação. Para captar vibrações tão gigantescas no espaço-tempo, nenhum laboratório terrestre bastaria — os cientistas precisaram transformar a própria Via Láctea em um instrumento. A peça-chave desse experimento são os pulsares de milissegundos: núcleos ultradensos de estrelas mortas que giram centenas de vezes por segundo, disparando feixes de ondas de rádio como faróis perfeitos. Seus pulsos chegam aos radiotelescópios da Terra com regularidade comparável à dos melhores relógios atômicos construídos pelo ser humano. Quando uma onda gravitacional gigantesca atravessa a nossa galáxia, ela estica e comprime ligeiramente a distância entre a Terra e cada pulsar, fazendo seus pulsos chegarem alguns bilionésimos de segundo adiantados ou atrasados. Após mais de quinze anos monitorando dezenas de pulsares, consórcios internacionais encontraram exatamente a correlação matemática prevista pela Relatividade Geral. De onde vem esse zumbido contínuo? Toda vez que duas galáxias grandes colidem pelo universo, os buracos negros supermassivos de seus centros — cada um com milhões ou bilhões de vezes a massa do Sol — afundam em direção ao núcleo comum e passam milhões de anos orbitando um ao outro, sacudindo todo o cosmos com ondas gravitacionais de baixa frequência. Embora pares de buracos negros supermassivos sejam os principais suspeitos, parte dessa vibração pode esconder sinais ainda mais antigos: transições de fase violentas nos primeiros instantes após o Big Bang ou defeitos topológicos do próprio espaço primordial. Os dados ainda estão sendo refinados para separar cada voz dessa orquestra. A investigação completa com todos os detalhes e implicações cósmicas está no vídeo principal do YouTube: acesse o link fixado nos comentários e na descrição, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+  "scenes": [
+    {
+      "id": "scene_1_hook",
+      "type": "hook",
+      "visual_theme": "pulsar-timing-arrays-cosmic-hum_hook",
+      "headline": "UMA ANTENA DO TAMANHO DA GALÁXIA",
+      "narration": "Os detectores a laser na Terra conseguem ouvir buracos negros leves colidindo em poucos segundos. Mas existe um som cósmico muito mais grave e monumental, com ondas que demoram anos ou décadas para completar uma única oscilação. Para captar vibrações tão gigantescas no espaço-tempo, nenhum laboratório terrestre bastaria — os cientistas precisaram transformar a própria Via Láctea em um instrumento.",
+      "highlight_words": [
+        "PULSARES",
+        "VIA LÁCTEA",
+        "ONDAS LENTAS"
+      ],
+      "stats": {
+        "label": "Comprimento da Onda",
+        "value": "Anos-Luz de Distância"
+      },
+      "panDirection": "zoom-in",
+      "backgroundVideo": "assets/video-040-pulsar-timing-arrays-cosmic-hum/scene_1.mp4"
+    },
+    {
+      "id": "scene_2_pulsars",
+      "type": "investigation",
+      "visual_theme": "pulsar-timing-arrays-cosmic-hum_pulsars",
+      "headline": "OS RELÓGIOS MAIS PRECISOS DO COSMOS",
+      "narration": "A peça-chave desse experimento são os pulsares de milissegundos: núcleos ultradensos de estrelas mortas que giram centenas de vezes por segundo, disparando feixes de ondas de rádio como faróis perfeitos. Seus pulsos chegam aos radiotelescópios da Terra com regularidade comparável à dos melhores relógios atômicos construídos pelo ser humano.",
+      "highlight_words": [
+        "ESTRELAS DE NÊUTRONS",
+        "MILISSEGUNDOS",
+        "FAROL CÓSMICO"
+      ],
+      "stats": {
+        "label": "Giro",
+        "value": "Centenas de Voltas por Segundo"
+      },
+      "backgroundImage": "assets/video-040-pulsar-timing-arrays-cosmic-hum/scene_2.jpg",
+      "panDirection": "pan-right"
+    },
+    {
+      "id": "scene_3_correlation",
+      "type": "revelation",
+      "visual_theme": "pulsar-timing-arrays-cosmic-hum_correlation",
+      "headline": "ATRASOS DE NANOSSEGUNDOS NO CÉU",
+      "narration": "Quando uma onda gravitacional gigantesca atravessa a nossa galáxia, ela estica e comprime ligeiramente a distância entre a Terra e cada pulsar, fazendo seus pulsos chegarem alguns bilionésimos de segundo adiantados ou atrasados. Após mais de quinze anos monitorando dezenas de pulsares, consórcios internacionais encontraram exatamente a correlação matemática prevista pela Relatividade Geral.",
+      "highlight_words": [
+        "NANOGRAV",
+        "HELLINGS-DOWNS",
+        "ESPAÇO-TEMPO"
+      ],
+      "stats": {
+        "label": "Assinatura",
+        "value": "Correlação Angular no Céu"
+      },
+      "backgroundImage": "assets/video-040-pulsar-timing-arrays-cosmic-hum/scene_3.jpg",
+      "panDirection": "pan-left"
+    },
+    {
+      "id": "scene_4_sources",
+      "type": "investigation",
+      "visual_theme": "pulsar-timing-arrays-cosmic-hum_sources",
+      "headline": "PARES DE MONSTROS SUPERMASSIVOS",
+      "narration": "De onde vem esse zumbido contínuo? Toda vez que duas galáxias grandes colidem pelo universo, os buracos negros supermassivos de seus centros — cada um com milhões ou bilhões de vezes a massa do Sol — afundam em direção ao núcleo comum e passam milhões de anos orbitando um ao outro, sacudindo todo o cosmos com ondas gravitacionais de baixa frequência.",
+      "highlight_words": [
+        "FUSÃO GALÁCTICA",
+        "BILHÕES DE SÓIS",
+        "ORQUESTRA"
+      ],
+      "stats": {
+        "label": "Fonte Provável",
+        "value": "Binárias Supermassivas"
+      },
+      "backgroundImage": "assets/video-040-pulsar-timing-arrays-cosmic-hum/scene_4.jpg",
+      "panDirection": "hyper-zoom"
+    },
+    {
+      "id": "scene_5_early_universe",
+      "type": "investigation",
+      "visual_theme": "pulsar-timing-arrays-cosmic-hum_early_universe",
+      "headline": "OU SERIA UM ECO DO BIG BANG?",
+      "narration": "Embora pares de buracos negros supermassivos sejam os principais suspeitos, parte dessa vibração pode esconder sinais ainda mais antigos: transições de fase violentas nos primeiros instantes após o Big Bang ou defeitos topológicos do próprio espaço primordial. Os dados ainda estão sendo refinados para separar cada voz dessa orquestra.",
+      "highlight_words": [
+        "INFLAÇÃO",
+        "CORDAS CÓSMICAS",
+        "COSMOLOGIA"
+      ],
+      "stats": {
+        "label": "Hipótese Alternativa",
+        "value": "Transições Primordiais"
+      },
+      "backgroundImage": "assets/video-040-pulsar-timing-arrays-cosmic-hum/scene_5.jpg",
+      "panDirection": "dramatic-pulse"
+    },
+    {
+      "id": "scene_6_ska",
+      "type": "climax",
+      "visual_theme": "pulsar-timing-arrays-cosmic-hum_ska",
+      "headline": "RUMO AOS PRIMEIROS SOLISTAS",
+      "narration": "Até agora ouvimos o burburinho coletivo de milhões de fontes misturadas, como o ruído de uma plateia cheia antes do concerto. Com redes mais sensíveis e mais anos de coleta, os astrônomos esperam localizar o primeiro par individual de buracos negros supermassivos cantando acima do fundo.",
+      "highlight_words": [
+        "RADIOASTRONOMIA",
+        "SKA",
+        "MAPA GRAVITACIONAL"
+      ],
+      "stats": {
+        "label": "Próximo Passo",
+        "value": "Isolar Fontes Individuais"
+      },
+      "backgroundImage": "assets/video-040-pulsar-timing-arrays-cosmic-hum/scene_6.jpg",
+      "panDirection": "floating-drift"
+    },
+    {
+      "id": "scene_7_future",
+      "type": "investigation",
+      "visual_theme": "pulsar-timing-arrays-cosmic-hum_future",
+      "headline": "UM NOVO SENTIDO PARA O UNIVERSO",
+      "narration": "Junto ao LIGO na Terra e à futura missão espacial LISA, as redes de pulsares completam o espectro gravitacional do cosmos — provando que o espaço vazio está vibrando sem parar ao nosso redor.",
+      "highlight_words": [
+        "ASTRONOMIA",
+        "GRAVIDADE",
+        "FUTURO"
+      ],
+      "stats": {
+        "label": "Legado",
+        "value": "Espectro Gravitacional Completo"
+      },
+      "backgroundImage": "assets/video-040-pulsar-timing-arrays-cosmic-hum/scene_7.jpg",
+      "panDirection": "tilt-down"
+    },
+    {
+      "id": "scene_8_scapatici_cta",
+      "type": "cta",
+      "visual_theme": "scapatici_space_observatory_community",
+      "headline": "OUVINDO TODAS AS GALÁXIAS?",
+      "narration": "Você sabia que estrelas mortas funcionam como relógios atômicos espalhados pela Via Láctea? Deixe a sua teoria aqui nos comentários, compartilhe este vídeo com quem é fascinado pelos mistérios do universo, inscreva-se no canal Scapatici Tecnologia para desvendar as maiores fronteiras da ciência e da tecnologia, e até o próximo vídeo!",
+      "highlight_words": [
+        "SCAPATICI TECNOLOGIA",
+        "DEIXE SEU COMENTÁRIO",
+        "INSCREVA-SE",
+        "PRÓXIMO VÍDEO"
+      ],
+      "stats": {
+        "label": "Comunidade Oficial",
+        "value": "Scapatici Tecnologia"
+      },
+      "backgroundImage": "assets/video-040-pulsar-timing-arrays-cosmic-hum/scene_8.jpg",
+      "panDirection": "zoom-out"
+    }
+  ]
+}

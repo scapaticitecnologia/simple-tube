@@ -1,0 +1,185 @@
+{
+  "id": "video-042-earth-inner-core-rotation-mystery",
+  "slug": "earth-inner-core-rotation-mystery",
+  "title": "O Núcleo da Terra Mudou de Ritmo? O Que a Ciência Realmente Descobriu Sob Nossos Pés",
+  "topic": "Núcleo Interno da Terra, Sismologia, Campo Magnético e Rotação Profunda",
+  "channel": "Scapatici Tecnologia",
+  "target_duration_seconds": 320,
+  "fps": 30,
+  "vinheta_duration_frames": 90,
+  "bg_music_volume": 0.12,
+  "trend_context": {
+    "source": "Curadoria Científica Scapatici",
+    "title": "O Núcleo da Terra Mudou de Ritmo? O Que a Ciência Realmente Descobriu Sob Nossos Pés"
+  },
+  "thumbnail_text": {
+    "line1": "O NÚCLEO",
+    "line2": "MUDOU DE RITMO!",
+    "subtitle": "A VERDADE CIENTÍFICA SEM EXAGEROS | SCAPATICI TECNOLOGIA"
+  },
+  "seo": {
+    "title_options": [
+      "O Núcleo da Terra Mudou de Ritmo? O Que a Ciência Realmente Descobriu Sob Nossos Pés",
+      "O Que Está Acontecendo Com o Núcleo Sólido da Terra a 5.000 km de Profundidade?",
+      "Núcleo da Terra Desacelerando: Mito Sensacionalista vs Geofísica Real"
+    ],
+    "description": "Estudos sísmicos recentes indicam que o núcleo sólido de ferro no centro da Terra oscila em relação ao manto em ciclos de décadas — sem qualquer catástrofe, mas revelando como o escudo magnético funciona.\n\nNeste episódio do canal Scapatici Tecnologia, mergulhamos com rigor científico e dados reais dos observatórios espaciais neste enigma do cosmos.\n\n🔔 Inscreva-se no canal Scapatici Tecnologia para novos documentários todos os dias!\n\n#scapaticitecnologia #nucleodaterra #geofisica #campomagnetico #sismologia #ciencia #terra",
+    "tags": [
+      "scapatici tecnologia",
+      "nucleo da terra",
+      "geofisica",
+      "campo magnetico",
+      "sismologia",
+      "ciencia",
+      "terra"
+    ]
+  },
+  "shorts_narration": "Nunca perfuramos mais do que doze quilômetros da crosta terrestre — uma fração mínima da casca do planeta. Mesmo assim, sabemos que a mais de cinco mil quilômetros de profundidade existe uma esfera sólida de ferro e níquel quase do tamanho da Lua, cercada por um oceano de metal líquido fervente: o núcleo interno da Terra. Como os geofísicos enxergam tão fundo sem nunca ir lá? Eles usam grandes terremotos como fontes de um ultrassom planetário. Analisando como as ondas sísmicas mudam de velocidade e direção ao atravessar o centro da Terra em momentos diferentes, os pesquisadores mapeiam o comportamento do núcleo com precisão impressionante. Manchetes alarmistas costumam dizer que o núcleo da Terra parou de girar — o que seria falso. Ele continua girando na mesma direção que a superfície a mais de mil e seiscentos quilômetros por hora no equador. O que os estudos descobriram é que, em relação ao manto e à crosta, o núcleo ora gira uma fração de grau por ano mais rápido, ora fica levemente para trás em ciclos de décadas. Como o núcleo sólido flutua dentro do núcleo externo líquido, ele não está aparafusado ao resto do planeta. Dois gigantes disputam seu movimento: o campo eletromagnético gerado pelas correntes de ferro líquido o empurra, enquanto pequenas irregularidades na gravidade do manto rochoso tentam puxá-lo de volta para o alinhamento. Essa dança interna quase não é percebida por nós, mas os relógios atômicos conseguem detectá-la! Quando o núcleo muda levemente de ritmo, a conservação de momento angular transfere uma pequena diferença para a crosta, alterando a duração do dia terrestre em frações de milissegundo ao longo das décadas. A investigação completa com todos os detalhes e implicações cósmicas está no vídeo principal do YouTube: acesse o link fixado nos comentários e na descrição, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!",
+  "scenes": [
+    {
+      "id": "scene_1_hook",
+      "type": "hook",
+      "visual_theme": "earth-inner-core-rotation-mystery_hook",
+      "headline": "UMA ESFERA DE FERRO DO TAMANHO DA LUA",
+      "narration": "Nunca perfuramos mais do que doze quilômetros da crosta terrestre — uma fração mínima da casca do planeta. Mesmo assim, sabemos que a mais de cinco mil quilômetros de profundidade existe uma esfera sólida de ferro e níquel quase do tamanho da Lua, cercada por um oceano de metal líquido fervente: o núcleo interno da Terra.",
+      "highlight_words": [
+        "NÚCLEO INTERNO",
+        "5.100 KM",
+        "5.400 °C"
+      ],
+      "stats": {
+        "label": "Temperatura Central",
+        "value": "~5.400 °C (Como o Sol)"
+      },
+      "backgroundImage": "assets/video-042-earth-inner-core-rotation-mystery/scene_1.jpg",
+      "panDirection": "zoom-in"
+    },
+    {
+      "id": "scene_2_waves",
+      "type": "investigation",
+      "visual_theme": "earth-inner-core-rotation-mystery_waves",
+      "headline": "UM ULTRASSOM FEITO COM TERREMOTOS",
+      "narration": "Como os geofísicos enxergam tão fundo sem nunca ir lá? Eles usam grandes terremotos como fontes de um ultrassom planetário. Analisando como as ondas sísmicas mudam de velocidade e direção ao atravessar o centro da Terra em momentos diferentes, os pesquisadores mapeiam o comportamento do núcleo com precisão impressionante.",
+      "highlight_words": [
+        "ONDAS SÍSMICAS",
+        "SISMOLOGIA",
+        "FERRO SÓLIDO"
+      ],
+      "stats": {
+        "label": "Método",
+        "value": "Ondas P e S de Terremotos"
+      },
+      "backgroundImage": "assets/video-042-earth-inner-core-rotation-mystery/scene_2.jpg",
+      "panDirection": "pan-right"
+    },
+    {
+      "id": "scene_3_oscillation",
+      "type": "revelation",
+      "visual_theme": "earth-inner-core-rotation-mystery_oscillation",
+      "headline": "ELE NÃO PAROU: ELE OSCILA",
+      "narration": "Manchetes alarmistas costumam dizer que o núcleo da Terra parou de girar — o que seria falso. Ele continua girando na mesma direção que a superfície a mais de mil e seiscentos quilômetros por hora no equador. O que os estudos descobriram é que, em relação ao manto e à crosta, o núcleo ora gira uma fração de grau por ano mais rápido, ora fica levemente para trás em ciclos de décadas.",
+      "highlight_words": [
+        "ROTAÇÃO RELATIVA",
+        "CICLO DE 70 ANOS",
+        "DESACELERAÇÃO"
+      ],
+      "stats": {
+        "label": "Ciclo Observado",
+        "value": "~60 a 70 Anos"
+      },
+      "backgroundImage": "assets/video-042-earth-inner-core-rotation-mystery/scene_3.jpg",
+      "panDirection": "pan-left"
+    },
+    {
+      "id": "scene_4_tug_of_war",
+      "type": "investigation",
+      "visual_theme": "earth-inner-core-rotation-mystery_tug_of_war",
+      "headline": "O CABO DE GUERRA MAGNÉTICO E GRAVITACIONAL",
+      "narration": "Como o núcleo sólido flutua dentro do núcleo externo líquido, ele não está aparafusado ao resto do planeta. Dois gigantes disputam seu movimento: o campo eletromagnético gerado pelas correntes de ferro líquido o empurra, enquanto pequenas irregularidades na gravidade do manto rochoso tentam puxá-lo de volta para o alinhamento.",
+      "highlight_words": [
+        "GEODÍNAMO",
+        "MANTO",
+        "NÚCLEO EXTERNO"
+      ],
+      "stats": {
+        "label": "Forças em Jogo",
+        "value": "Eletromagnetismo vs Gravidade"
+      },
+      "backgroundImage": "assets/video-042-earth-inner-core-rotation-mystery/scene_4.jpg",
+      "panDirection": "hyper-zoom"
+    },
+    {
+      "id": "scene_5_day_length",
+      "type": "investigation",
+      "visual_theme": "earth-inner-core-rotation-mystery_day_length",
+      "headline": "FRAÇÕES DE MILISSEGUNDO NO NOSSO DIA",
+      "narration": "Essa dança interna quase não é percebida por nós, mas os relógios atômicos conseguem detectá-la! Quando o núcleo muda levemente de ritmo, a conservação de momento angular transfere uma pequena diferença para a crosta, alterando a duração do dia terrestre em frações de milissegundo ao longo das décadas.",
+      "highlight_words": [
+        "DURAÇÃO DO DIA",
+        "MILISSEGUNDOS",
+        "RELÓGIO ATÔMICO"
+      ],
+      "stats": {
+        "label": "Efeito Medido",
+        "value": "Fração de Milissegundo"
+      },
+      "backgroundImage": "assets/video-042-earth-inner-core-rotation-mystery/scene_5.jpg",
+      "panDirection": "dramatic-pulse"
+    },
+    {
+      "id": "scene_6_shield",
+      "type": "climax",
+      "visual_theme": "earth-inner-core-rotation-mystery_shield",
+      "headline": "O MOTOR DO NOSSO ESCUDO PROTETOR",
+      "narration": "Entender essa interação entre o núcleo sólido e o oceano metálico ao redor é essencial porque é exatamente ali que nasce o campo magnético da Terra — o escudo invisível que impede o vento solar de arrancar nossa atmosfera e permite que a vida prospere na superfície.",
+      "highlight_words": [
+        "CAMPO MAGNÉTICO",
+        "VENTO SOLAR",
+        "PROTEÇÃO"
+      ],
+      "stats": {
+        "label": "Função Vital",
+        "value": "Bloqueia Radiação Cósmica"
+      },
+      "backgroundImage": "assets/video-042-earth-inner-core-rotation-mystery/scene_6.jpg",
+      "panDirection": "floating-drift"
+    },
+    {
+      "id": "scene_7_future",
+      "type": "investigation",
+      "visual_theme": "earth-inner-core-rotation-mystery_future",
+      "headline": "UM PLANETA EM EQUILÍBRIO DINÂMICO",
+      "narration": "Longe de qualquer catástrofe cinematográfica, essa oscilação prova que o interior da Terra é uma máquina térmica e magnética viva, mantendo registros silenciosos em cada tremor que atravessa o coração do mundo.",
+      "highlight_words": [
+        "GEOFÍSICA",
+        "CIÊNCIA",
+        "DESCOBERTA"
+      ],
+      "stats": {
+        "label": "Conclusão",
+        "value": "Ciclo Natural Contínuo"
+      },
+      "backgroundImage": "assets/video-042-earth-inner-core-rotation-mystery/scene_7.jpg",
+      "panDirection": "tilt-down"
+    },
+    {
+      "id": "scene_8_scapatici_cta",
+      "type": "cta",
+      "visual_theme": "scapatici_space_observatory_community",
+      "headline": "UM PLANETA VIVO POR DENTRO",
+      "narration": "Você já tinha ouvido falar que a velocidade relativa do núcleo da Terra oscila em ciclos de décadas? Deixe a sua teoria aqui nos comentários, compartilhe este vídeo com quem é fascinado pelos mistérios do universo, inscreva-se no canal Scapatici Tecnologia para desvendar as maiores fronteiras da ciência e da tecnologia, e até o próximo vídeo!",
+      "highlight_words": [
+        "SCAPATICI TECNOLOGIA",
+        "DEIXE SEU COMENTÁRIO",
+        "INSCREVA-SE",
+        "PRÓXIMO VÍDEO"
+      ],
+      "stats": {
+        "label": "Comunidade Oficial",
+        "value": "Scapatici Tecnologia"
+      },
+      "backgroundImage": "assets/video-042-earth-inner-core-rotation-mystery/scene_8.jpg",
+      "panDirection": "zoom-out"
+    }
+  ]
+}

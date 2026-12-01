@@ -47,7 +47,19 @@
     "2026-11-25_20h",
     "2026-11-26_09h",
     "2026-11-26_16h",
-    "2026-11-26_20h"
+    "2026-11-26_20h",
+    "2026-11-27_09h",
+    "2026-11-27_16h",
+    "2026-11-27_20h",
+    "2026-11-28_09h",
+    "2026-11-28_16h",
+    "2026-11-28_20h",
+    "2026-11-29_09h",
+    "2026-11-29_16h",
+    "2026-11-29_20h",
+    "2026-11-30_09h",
+    "2026-11-30_16h",
+    "2026-11-30_20h"
   ],
   "published_topics": [
     "tiktok-001-olbers-paradox",
@@ -85,7 +97,6 @@
     "tiktok-022-ultra-high-energy-particle",
     "tiktok-016-neutrinos-ghost",
     "tiktok-023-crab-nebula-1054",
-    "tiktok-027-dysonsphere-megastructures",
     "tiktok-017-venus-hell",
     "tiktok-024-jupiter-guardian",
     "tiktok-018-mars-lost-water",
@@ -98,6 +109,18 @@
     "tiktok-trend-20h-lagrange-points-parking-spots-in-space",
     "tiktok-030-europa-clipper-ocean-mission",
     "tiktok-034-james-webb-l2-shield",
-    "tiktok-041-supermassive-sagittarius-a-star"
+    "tiktok-041-supermassive-sagittarius-a-star",
+    "tiktok-031-chandra-x-ray-invisible-cosmos",
+    "tiktok-035-cern-lhc-higgs-boson",
+    "tiktok-042-starlink-optical-lasers-orbit",
+    "tiktok-032-orbital-debris-kessler-syndrome",
+    "tiktok-036-enceladus-ice-geysers",
+    "tiktok-043-asteroid-belt-ceres-vesta",
+    "tiktok-033-atomic-clocks-gps-relativity",
+    "tiktok-037-parker-solar-probe-touch-sun",
+    "tiktok-044-exoplanet-trappist-1-system",
+    "tiktok-027-dysonsphere-megastructures",
+    "tiktok-038-icecube-antarctica-neutrinos",
+    "tiktok-045-gravitational-lensing-einstein-ring"
   ]
 }
