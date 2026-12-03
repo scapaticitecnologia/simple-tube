@@ -16,7 +16,8 @@ from datetime import datetime
 PIPELINE_DIR = os.path.dirname(os.path.abspath(__file__))
 KEY_FILE = os.path.join(PIPELINE_DIR, "publishing", "gemini_api_key.txt")
 API_BASE = "https://generativelanguage.googleapis.com/v1beta"
-FALLBACK_MODEL = "gemini-2.0-flash"
+FALLBACK_MODEL = "gemini-2.5-flash"
+FALLBACK_MODELS = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-3.5-flash", "gemini-flash-lite-latest"]
 CTA_FINAL = "Siga o perfil, inscreva-se no canal Scapatici Tecnologia e até o próximo vídeo!"
 
 _MODEL_CACHE = {}
@@ -52,7 +53,7 @@ def _http(url: str, data=None, timeout=90):
 
 
 def pick_model(key: str) -> str:
-    """Escolhe um modelo 'flash' com generateContent (prefere sem lite/preview/exp). Cache em memória."""
+    """Escolhe um modelo 'flash' de texto estável com generateContent. Cache em memória."""
     if "model" in _MODEL_CACHE:
         return _MODEL_CACHE["model"]
     chosen = FALLBACK_MODEL
@@ -62,14 +63,21 @@ def pick_model(key: str) -> str:
         for m in data.get("models", []):
             name = str(m.get("name", "")).replace("models/", "")
             if "flash" in name and "generateContent" in m.get("supportedGenerationMethods", []):
+                if any(x in name for x in ("tts", "image", "omni")):
+                    continue
                 flash.append(name)
-        clean = [n for n in flash if not any(x in n for x in ("lite", "preview", "exp"))]
-        if clean:
+        preferred = [n for n in FALLBACK_MODELS if n in flash]
+        clean = [n for n in flash if not any(x in n for x in ("lite", "preview", "exp", "latest"))]
+        if preferred:
+            chosen = preferred[0]
+        elif clean:
             chosen = clean[0]
         elif flash:
             chosen = flash[0]
+        _MODEL_CACHE["candidates"] = list(dict.fromkeys([chosen] + preferred + clean + flash))[:4]
     except Exception as e:
         _log(f"não foi possível listar modelos ({type(e).__name__}); usando {FALLBACK_MODEL}")
+        _MODEL_CACHE["candidates"] = list(FALLBACK_MODELS)
     _MODEL_CACHE["model"] = chosen
     return chosen
 
@@ -82,36 +90,40 @@ def _parse_json_text(text: str):
 
 
 def _call_gemini(prompt: str, key: str, model: str, temperature: float = 0.9) -> dict:
-    """POST generateContent com JSON forçado; 3 tentativas com backoff em 429/500/503."""
-    url = f"{API_BASE}/models/{model}:generateContent?key={key}"
+    """POST generateContent com JSON forçado; tenta fallback de modelo em 429/500/503."""
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": temperature},
     }).encode("utf-8")
+    models_to_try = list(dict.fromkeys([model] + _MODEL_CACHE.get("candidates", FALLBACK_MODELS)))
     last = None
-    for attempt in range(3):
-        try:
-            data = _http(url, body)
-            text = data["candidates"][0]["content"]["parts"][0]["text"]
-            return _parse_json_text(text)
-        except urllib.error.HTTPError as e:
-            last = f"HTTP {e.code}"
-            if e.code in (429, 500, 503) and attempt < 2:
-                time.sleep(2 * (2 ** attempt))
-                continue
-            break
-        except (KeyError, IndexError, ValueError) as e:
-            last = f"resposta inválida ({type(e).__name__})"
-            if attempt < 2:
-                time.sleep(1)
-                continue
-            break
-        except Exception as e:
-            last = type(e).__name__
-            if attempt < 2:
-                time.sleep(2 * (2 ** attempt))
-                continue
-            break
+    for cur_model in models_to_try:
+        url = f"{API_BASE}/models/{cur_model}:generateContent?key={key}"
+        for attempt in range(2):
+            try:
+                data = _http(url, body)
+                text = data["candidates"][0]["content"]["parts"][0]["text"]
+                return _parse_json_text(text)
+            except urllib.error.HTTPError as e:
+                last = f"{cur_model}: HTTP {e.code}"
+                if e.code in (429, 500, 503):
+                    if attempt == 0:
+                        time.sleep(2)
+                        continue
+                    break  # tenta próximo modelo de fallback
+                break
+            except (KeyError, IndexError, ValueError) as e:
+                last = f"{cur_model}: resposta inválida ({type(e).__name__})"
+                if attempt == 0:
+                    time.sleep(1)
+                    continue
+                break
+            except Exception as e:
+                last = f"{cur_model}: {type(e).__name__}"
+                if attempt == 0:
+                    time.sleep(2)
+                    continue
+                break
     raise RuntimeError(f"Gemini falhou: {last}")  # nunca inclui a chave
 
 
