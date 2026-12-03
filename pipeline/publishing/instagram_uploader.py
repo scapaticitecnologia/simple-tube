@@ -143,6 +143,7 @@ def upload_reel(project_id, username=None, password=None, verification_code=None
     project_dir = os.path.join("projects", project_id)
     script_path = os.path.join(project_dir, "script.json")
     video_path = os.path.join(project_dir, "output_shorts.mp4")
+    vertical_thumb_path = os.path.join(project_dir, "thumbnail_vertical.jpg")
     thumbnail_path = os.path.join(project_dir, "thumbnail.jpg")
 
     if not os.path.exists(video_path):
@@ -172,11 +173,10 @@ def upload_reel(project_id, username=None, password=None, verification_code=None
     caption = (
         f"⚛️ {title}\n\n"
         f"{topic_desc[:260]}\n\n"
-        "💬 Qual é a sua teoria sobre esse mistério? Deixe nos comentários!\n"
-        "🔔 Siga @scapatici.tecnologia para 3 episódios diários de ciência profunda.\n"
+        "💬 O que você acha disso? Comente sua teoria abaixo!\n"
+        "🔔 Siga @scapatici.tecnologia — novos episódios de ciência e cosmos todo dia às 16h e 20h.\n"
         "👇 Link do documentário completo no YouTube fixado no primeiro comentário!\n\n"
-        ".\n.\n"
-        f"{hashtags_str} #scapaticitecnologia #ciencia #astronomia #fisica #universo #curiosidades #reels"
+        f"{hashtags_str} #scapaticitecnologia #ciencia #astronomia #fisica #universo #curiosidades"
     )
 
     client = get_authenticated_client(username=username, password=password, verification_code=verification_code)
@@ -191,7 +191,30 @@ def upload_reel(project_id, username=None, password=None, verification_code=None
     print("=" * 60 + "\n", flush=True)
 
     import time
-    thumb = thumbnail_path if os.path.exists(thumbnail_path) else None
+    # Usa sempre capa nativa 9:16 (evita distorção da grade no Instagram)
+    if not os.path.exists(vertical_thumb_path):
+        base_img = None
+        for cand in [
+            os.path.join(project_dir, "assets", "scene_1.jpg"),
+            os.path.join(project_dir, "assets", "scene_2.jpg"),
+            thumbnail_path,
+        ]:
+            if os.path.exists(cand):
+                base_img = cand
+                break
+        if base_img:
+            try:
+                sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+                from daily_autopilot import render_vertical_cover
+                meta_obj = {}
+                if os.path.exists(script_path):
+                    with open(script_path, "r", encoding="utf-8") as sf:
+                        meta_obj = json.load(sf)
+                render_vertical_cover(base_img, vertical_thumb_path, meta_obj)
+                print(f"[INSTA] 🎨 Capa vertical 9:16 gerada automaticamente: {vertical_thumb_path}", flush=True)
+            except Exception as ce:
+                print(f"[INSTA] ⚠️ Não foi possível gerar capa 9:16: {ce}", flush=True)
+    thumb = vertical_thumb_path if os.path.exists(vertical_thumb_path) else (thumbnail_path if os.path.exists(thumbnail_path) else None)
     last_err = None
     for attempt in range(1, 3):
         try:

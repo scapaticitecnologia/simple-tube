@@ -722,17 +722,24 @@ def produce_and_publish_slot(slot_name: str, prepare_only: bool = False):
                 break
 
     if not target:
-        # Garantia anti-esgotamento: rotaciona o episódio curado mais antigo deste mesmo slot para nunca deixar o horário vazio
-        valid_pool = [c for c in static_candidates if is_professional_ptbr_content(c)[0]]
-        if valid_pool:
-            pub_list = state.get("published_topics", [])
-            oldest_cand = min(valid_pool, key=lambda c: pub_list.index(c["id"]) if c["id"] in pub_list else -1)
-            target = oldest_cand
-            state["published_topics"] = [pid for pid in pub_list if pid != target["id"]]
-            print(f"[TIKTOK SLOTS] 🔄 Rotação segura de longo prazo no slot {slot_name}: reutilizando '{target['id']}'.", flush=True)
-        else:
-            print(f"[TIKTOK SLOTS] ❌ Não foi possível obter um tema válido para o slot {slot_name} hoje.", flush=True)
-            return False
+        # Tenta gerar roteiro inédito via API Gemini (se chave configurada); nunca republica vídeo antigo
+        try:
+            from script_generator import generate_short_episodes, get_api_key
+            if get_api_key():
+                blocked_titles = [c.get("title", "") for c in candidates if c.get("title")]
+                print(f"[TIKTOK SLOTS] 🤖 Estoque inédito esgotado no slot {slot_name}. Gerando novos roteiros via Gemini...", flush=True)
+                generated = generate_short_episodes(3, global_blocked, blocked_titles[-40:])
+                if generated:
+                    tt_queue.setdefault(slot_name, []).extend(generated)
+                    with open(os.path.join(PROJECT_DIR, "pipeline", "generated_tiktok_queue.json"), "w", encoding="utf-8") as qf:
+                        json.dump(tt_queue, qf, indent=2, ensure_ascii=False)
+                    target = generated[0]
+        except Exception as ge:
+            print(f"[TIKTOK SLOTS] ⚠️ Falha ao gerar roteiro via Gemini: {ge}", flush=True)
+
+    if not target:
+        print(f"[TIKTOK SLOTS] ⏭️ Sem tema inédito para o slot {slot_name}. Pulando horário para evitar repetição (configure GEMINI_API_KEY ou reabasteça o banco curado).", flush=True)
+        return True
 
     proj_id = f"tiktok-{slot_name}-{datetime.now().strftime('%Y%m%d')}"
     proj_dir = os.path.join(PROJECT_DIR, "projects", proj_id)

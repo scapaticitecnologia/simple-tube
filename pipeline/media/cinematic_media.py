@@ -220,13 +220,19 @@ def fetch_wikimedia_image(
     return False
 
 
+_BANNED_PHOTO_TERMS = re.compile(
+    r"conference|press|podium|speech|stage|award|ceremony|portrait|meeting|panel|interview|briefing|crowd|audience|poster|flyer|brochure|plaque|handshake|ribbon",
+    re.I,
+)
+
+
 def _fetch_wikimedia_single(q: str, full_query: str, out_path: str, used_urls: set, width: int, height: int) -> bool:
     params = urllib.parse.urlencode({
         "action": "query",
         "generator": "search",
         "gsrsearch": q,
         "gsrnamespace": 6,
-        "gsrlimit": 8,
+        "gsrlimit": 10,
         "prop": "imageinfo",
         "iiprop": "url|mime|size",
         "format": "json",
@@ -238,13 +244,15 @@ def _fetch_wikimedia_single(q: str, full_query: str, out_path: str, used_urls: s
             data = json.loads(resp.read().decode("utf-8"))
         pages = list((data.get("query") or {}).get("pages", {}).values())
         for page in pages:
-            if _relevance(full_query, page.get("title", "")) < 1:
+            page_title = page.get("title", "")
+            if _relevance(full_query, page_title) < 1 or _BANNED_PHOTO_TERMS.search(page_title):
                 continue
             info = (page.get("imageinfo") or [{}])[0]
             img_url = info.get("url")
             mime = info.get("mime", "")
             w = info.get("width", 0)
-            if not img_url or img_url in used_urls or mime not in ("image/jpeg", "image/png") or w < 900:
+            h = info.get("height", 0)
+            if not img_url or img_url in used_urls or mime not in ("image/jpeg", "image/png") or w < 1000 or h < 560:
                 continue
             try:
                 dl_req = urllib.request.Request(img_url, headers={"User-Agent": USER_AGENT})
@@ -351,7 +359,7 @@ def _fetch_strict_nasa_image(
                     continue
                 meta = (item.get("data") or [{}])[0]
                 meta_text = f"{meta.get('title', '')} {meta.get('description', '')[:400]} {' '.join(meta.get('keywords', []) or [])}"
-                if _relevance(query, meta_text) < 2:
+                if _relevance(query, meta_text) < 2 or _BANNED_PHOTO_TERMS.search(meta_text):
                     continue
                 try:
                     m_req = urllib.request.Request(href, headers={"User-Agent": USER_AGENT})
@@ -364,7 +372,7 @@ def _fetch_strict_nasa_image(
                     dl_req = urllib.request.Request(chosen, headers={"User-Agent": USER_AGENT})
                     with urllib.request.urlopen(dl_req, timeout=25) as r:
                         img = Image.open(io.BytesIO(r.read())).convert("RGB")
-                    if img.size[0] < 900:
+                    if img.size[0] < 1000 or img.size[1] < 560:
                         continue
                     img = _center_crop_resize(img, width, height)
                     os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)

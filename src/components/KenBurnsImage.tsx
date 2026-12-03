@@ -22,6 +22,9 @@ export const KenBurnsImage: React.FC<Props> = ({
 
   // Detecção de formato vertical (Shorts / Reels: 9:16)
   const isVertical = width < height;
+  // No formato vertical a imagem larga é enquadrada em 'cover' numa janela quase quadrada,
+  // então o pan lateral precisa de amplitude maior para revelar o restante da cena.
+  const panBoost = isVertical ? 5 : 1;
 
   // Identificar mídia principal (se videoSrc foi passado ou se imageSrc for extensão de vídeo)
   const rawSrc = videoSrc || imageSrc;
@@ -77,7 +80,7 @@ export const KenBurnsImage: React.FC<Props> = ({
       scale = interpolate(frame, [0, durationInFrames], [1.14, 1.22], {
         extrapolateRight: 'clamp',
       });
-      translateX = interpolate(frame, [0, durationInFrames], [50, -50], {
+      translateX = interpolate(frame, [0, durationInFrames], [50 * panBoost, -50 * panBoost], {
         extrapolateRight: 'clamp',
       });
       break;
@@ -86,7 +89,7 @@ export const KenBurnsImage: React.FC<Props> = ({
       scale = interpolate(frame, [0, durationInFrames], [1.14, 1.22], {
         extrapolateRight: 'clamp',
       });
-      translateX = interpolate(frame, [0, durationInFrames], [-50, 50], {
+      translateX = interpolate(frame, [0, durationInFrames], [-50 * panBoost, 50 * panBoost], {
         extrapolateRight: 'clamp',
       });
       break;
@@ -132,6 +135,11 @@ export const KenBurnsImage: React.FC<Props> = ({
       break;
   }
 
+  // Deriva lateral suave no vertical para nenhuma cena ficar estática
+  if (isVertical && panDirection !== 'pan-left' && panDirection !== 'pan-right') {
+    translateX += Math.sin(frame / 80) * 60;
+  }
+
   // Micro-tremor de tensão para momentos de clímax e perigo
   if (isClimax) {
     const jitterX = Math.sin(frame * 2.2) * 2.0;
@@ -161,7 +169,7 @@ export const KenBurnsImage: React.FC<Props> = ({
       : {
           width: '100%',
           height: '100%',
-          objectFit: isVertical ? 'contain' : 'cover',
+          objectFit: 'cover',
           transform: `scale(${scale}) translate(${translateX}px, ${translateY}px) rotate(${rotate}deg)`,
           filter: isClimax
             ? 'brightness(0.72) contrast(1.25) saturate(1.15)'
@@ -217,8 +225,8 @@ export const KenBurnsImage: React.FC<Props> = ({
           <div
             style={{
               position: 'absolute',
-              top: '200px',
-              bottom: '500px',
+              top: '310px',
+              bottom: '650px',
               left: '30px',
               right: '30px',
               display: 'flex',
@@ -231,8 +239,7 @@ export const KenBurnsImage: React.FC<Props> = ({
               style={{
                 position: 'relative',
                 width: '100%',
-                maxHeight: '100%',
-                aspectRatio: '16 / 9',
+                height: '100%',
                 borderRadius: '24px',
                 overflow: 'hidden',
                 border: '1.5px solid rgba(0, 242, 254, 0.45)',

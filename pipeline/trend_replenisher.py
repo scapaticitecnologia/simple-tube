@@ -949,10 +949,24 @@ def replenish_weekly_queue(completed_ids: set, existing_catalogue_ids: set, days
         used_slugs.add(bp["slug"])
         next_num += 1
 
-    # SEM fallback de RSS cru: só entram roteiros curados e profissionais em português.
-    # Se o banco curado esgotar, o health check alerta para reposição editorial.
+    # Se o banco curado acabar, gera blueprints inéditos em PT-BR via API Gemini (quando chave configurada)
     if len(added) < needed:
-        print(f"[TRENDS] ⚠️ Banco curado insuficiente: faltam {needed - len(added)} episódio(s) 09h. Reposição editorial necessária.", flush=True)
+        missing = needed - len(added)
+        try:
+            from script_generator import generate_long_blueprints, get_api_key
+            if get_api_key():
+                print(f"[TRENDS] 🤖 Gerando {missing} episódio(s) longo(s) inédito(s) em PT-BR via Gemini...", flush=True)
+                gen_bps = generate_long_blueprints(missing, used_slugs)
+                for bp in gen_bps:
+                    ep = _assemble_episode(bp, next_num, matched_trend=None)
+                    queue.append(ep)
+                    added.append(ep)
+                    used_slugs.add(bp["slug"])
+                    next_num += 1
+            else:
+                print(f"[TRENDS] ⚠️ Banco curado insuficiente ({missing} faltando) e GEMINI_API_KEY não configurada.", flush=True)
+        except Exception as ge:
+            print(f"[TRENDS] ⚠️ Erro ao acionar script_generator: {ge}", flush=True)
 
     save_generated_queue(queue)
     print(f"[TRENDS] 📅 Nova grade semanal gerada com {len(added)} episódios novos em: {GENERATED_QUEUE_FILE}", flush=True)

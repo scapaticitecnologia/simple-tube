@@ -143,81 +143,149 @@ def _load_font(size):
     return ImageFont.load_default()
 
 def render_thumbnail_overlay(img_path, target_project):
-    """Estiliza a thumbnail com contraste cinematográfico e título 3D neon de alto impacto."""
+    """Estiliza a miniatura 16:9 do YouTube com design limpo de alto impacto (máximo 2 linhas grandes, sem poluição)."""
     img = Image.open(img_path).convert("RGBA")
     w, h = img.size
 
-    # Aumenta saturação e contraste da imagem base
     rgb = img.convert("RGB")
-    rgb = ImageEnhance.Contrast(rgb).enhance(1.25)
-    rgb = ImageEnhance.Color(rgb).enhance(1.35)
+    rgb = ImageEnhance.Contrast(rgb).enhance(1.22)
+    rgb = ImageEnhance.Color(rgb).enhance(1.25)
     img = rgb.convert("RGBA")
 
-    # Vinheta escura + gradiente dramático para leitura perfeita do título
+    # Gradiente cinematográfico concentrado na metade inferior/lateral sem cobrir o assunto central
     overlay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     odraw = ImageDraw.Draw(overlay)
     for y in range(h):
-        top_factor = max(0.0, (0.45 - (y / h)) / 0.45) * 0.72
-        bot_factor = max(0.0, ((y / h) - 0.35) / 0.65) * 0.85
-        alpha = int(min(255, max(top_factor, bot_factor) * 255))
-        odraw.line([(0, y), (w, y)], fill=(4, 6, 18, alpha))
+        top_a = max(0.0, (0.22 - (y / h)) / 0.22) * 0.45
+        bot_a = max(0.0, ((y / h) - 0.48) / 0.52) * 0.88
+        alpha = int(min(255, max(top_a, bot_a) * 255))
+        odraw.line([(0, y), (w, y)], fill=(4, 7, 16, alpha))
     img = Image.alpha_composite(img, overlay)
 
     thumb_meta = target_project.get("thumbnail_text")
     if not thumb_meta:
         hook_headline = target_project.get("scenes", [{}])[0].get("headline", target_project.get("title", "").upper())
-        words = hook_headline.split()
+        words = [w_tok for w_tok in hook_headline.split() if not w_tok.endswith(".")][:6]
         mid = max(1, len(words) // 2)
         thumb_meta = {
             "line1": " ".join(words[:mid]),
-            "line2": " ".join(words[mid:]) + "?",
-            "subtitle": "O MISTÉRIO DO COSMOS | SCAPATICI TECNOLOGIA"
+            "line2": " ".join(words[mid:]),
         }
 
-    line1 = thumb_meta.get("line1", "").upper()
-    line2 = thumb_meta.get("line2", "").upper()
-    subtitle = thumb_meta.get("subtitle", "SCAPATICI TECNOLOGIA").upper()
-
-    font_main = _load_font(132)
-    font_sub = _load_font(48)
+    line1 = thumb_meta.get("line1", "").strip().upper()
+    line2 = thumb_meta.get("line2", "").strip().upper()
 
     text_layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    glow_layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     tdraw = ImageDraw.Draw(text_layer)
-    gdraw = ImageDraw.Draw(glow_layer)
 
-    def draw_centered_3d(y_pos, text, font, fill_color, glow_color, stroke_width=8):
+    def draw_clean_headline(y_pos, text, base_size, fill_color):
         if not text:
             return
-        bbox = tdraw.textbbox((0, 0), text, font=font)
+        cur_size = base_size
+        cur_font = _load_font(cur_size)
+        bbox = tdraw.textbbox((0, 0), text, font=cur_font)
         tw = bbox[2] - bbox[0]
-        # Reduz a fonte automaticamente se ultrapassar a largura segura
-        cur_font = font
-        cur_size = getattr(font, "size", 120)
-        while tw > w - 140 and cur_size > 56:
+        while tw > w - 160 and cur_size > 64:
             cur_size -= 8
             cur_font = _load_font(cur_size)
             bbox = tdraw.textbbox((0, 0), text, font=cur_font)
             tw = bbox[2] - bbox[0]
         x_pos = (w - tw) // 2
-        # Glow externo
-        for dx in (-6, 0, 6):
-            for dy in (-6, 0, 6):
-                gdraw.text((x_pos + dx, y_pos + dy), text, font=cur_font, fill=glow_color)
-        # Sombra 3D profunda
-        for depth in range(12, 0, -2):
-            tdraw.text((x_pos + depth, y_pos + depth), text, font=cur_font, fill=(0, 0, 0, 230))
-        # Texto principal com contorno escuro
-        tdraw.text((x_pos, y_pos), text, font=cur_font, fill=fill_color, stroke_width=stroke_width, stroke_fill=(5, 10, 25, 255))
+        tdraw.text((x_pos + 6, y_pos + 8), text, font=cur_font, fill=(0, 0, 0, 215))
+        tdraw.text((x_pos, y_pos), text, font=cur_font, fill=fill_color, stroke_width=8, stroke_fill=(6, 10, 22, 255))
 
-    draw_centered_3d(130, line1, font_main, (0, 242, 254, 255), (0, 180, 255, 160))
-    draw_centered_3d(290, line2, font_main, (255, 210, 0, 255), (255, 140, 0, 160))
-    draw_centered_3d(475, subtitle, font_sub, (255, 255, 255, 255), (0, 242, 254, 110), stroke_width=4)
+    draw_clean_headline(int(h * 0.57), line1, 148, (255, 255, 255, 255))
+    draw_clean_headline(int(h * 0.74), line2, 152, (255, 210, 0, 255))
 
-    glow_blurred = glow_layer.filter(ImageFilter.GaussianBlur(radius=18))
-    out = Image.alpha_composite(img, glow_blurred)
-    out = Image.alpha_composite(out, text_layer)
+    out = Image.alpha_composite(img, text_layer)
     out.convert("RGB").save(img_path, format="JPEG", quality=95)
+
+
+def render_vertical_cover(base_img_path, out_path, target_project):
+    """
+    Gera capa nativa 9:16 (1080x1920) para Instagram Reels com toda a tipografia
+    dentro da zona segura central 3:4 da grade (evita corte e distorção no feed).
+    """
+    w, h = 1080, 1920
+    src = Image.open(base_img_path).convert("RGB")
+    # Crop central 9:16 sem distorcer proporção
+    sw, sh = src.size
+    target_ratio = w / h
+    if (sw / sh) > target_ratio:
+        nw = int(sh * target_ratio)
+        left = (sw - nw) // 2
+        src = src.crop((left, 0, left + nw, sh))
+    else:
+        nh = int(sw / target_ratio)
+        top = (sh - nh) // 2
+        src = src.crop((0, top, sw, top + nh))
+    src = src.resize((w, h), Image.Resampling.LANCZOS)
+    src = ImageEnhance.Contrast(src).enhance(1.18)
+    src = ImageEnhance.Color(src).enhance(1.22)
+    img = src.convert("RGBA")
+
+    # Vinheta editorial suave preservando o assunto central visível na grade
+    overlay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    odraw = ImageDraw.Draw(overlay)
+    for y in range(h):
+        top_a = max(0.0, (0.30 - (y / h)) / 0.30) * 0.72
+        bot_a = max(0.0, ((y / h) - 0.56) / 0.44) * 0.90
+        alpha = int(min(255, max(top_a, bot_a) * 255))
+        odraw.line([(0, y), (w, y)], fill=(5, 8, 18, alpha))
+    img = Image.alpha_composite(img, overlay)
+
+    thumb_meta = target_project.get("thumbnail_text") or {}
+    line1 = (thumb_meta.get("line1") or "").strip().upper()
+    line2 = (thumb_meta.get("line2") or "").strip().upper()
+    if not line1:
+        raw_t = (target_project.get("title") or "CIÊNCIA & COSMOS").split(":")[0].strip().upper()
+        words = raw_t.split()[:6]
+        mid = max(1, len(words) // 2)
+        line1 = " ".join(words[:mid])
+        line2 = " ".join(words[mid:])
+
+    text_layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    tdraw = ImageDraw.Draw(text_layer)
+
+    # Selo discreto no topo da zona segura 3:4 (y ~ 310)
+    badge_font = _load_font(28)
+    badge_txt = "SCAPATICI TECNOLOGIA"
+    bb = tdraw.textbbox((0, 0), badge_txt, font=badge_font)
+    bw, bh = bb[2] - bb[0], bb[3] - bb[1]
+    bx = (w - bw) // 2
+    by = 320
+    tdraw.rounded_rectangle(
+        [bx - 24, by - 10, bx + bw + 24, by + bh + 16],
+        radius=22,
+        fill=(6, 12, 26, 210),
+        outline=(0, 242, 254, 210),
+        width=2,
+    )
+    tdraw.text((bx, by), badge_txt, font=badge_font, fill=(0, 242, 254, 255))
+
+    # Título forte dentro da zona segura inferior da grade 3:4 (y ~ 1180..1460)
+    def draw_v_line(y_pos, text, base_size, fill_color):
+        if not text:
+            return
+        cur_size = base_size
+        cur_font = _load_font(cur_size)
+        bbox = tdraw.textbbox((0, 0), text, font=cur_font)
+        tw = bbox[2] - bbox[0]
+        while tw > w - 130 and cur_size > 54:
+            cur_size -= 6
+            cur_font = _load_font(cur_size)
+            bbox = tdraw.textbbox((0, 0), text, font=cur_font)
+            tw = bbox[2] - bbox[0]
+        x_pos = (w - tw) // 2
+        tdraw.text((x_pos + 5, y_pos + 6), text, font=cur_font, fill=(0, 0, 0, 225))
+        tdraw.text((x_pos, y_pos), text, font=cur_font, fill=fill_color, stroke_width=7, stroke_fill=(5, 9, 20, 255))
+
+    draw_v_line(1190, line1, 108, (255, 255, 255, 255))
+    draw_v_line(1320, line2, 112, (255, 210, 0, 255))
+
+    out = Image.alpha_composite(img, text_layer)
+    os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
+    out.convert("RGB").save(out_path, format="JPEG", quality=94)
 
 # Catálogo editorial sequencial de temas em alta para os próximos dias
 CATALOGUE = [
@@ -1802,6 +1870,13 @@ def prepare_project_assets_and_render(target_project: dict, state: dict):
             ok_thumb = _fetch_strict_nasa_image(thumb_q, thumb_dest, used_urls, width=1920, height=1080)
         if not ok_thumb:
             generate_cosmic_artwork(thumb_dest, seed_key=f"{project_id}_thumbnail_{thumb_q}")
+        # Gera também a capa vertical 9:16 nativa para Instagram Reels antes de aplicar o texto 16:9
+        vert_dest = os.path.join(project_dir, "thumbnail_vertical.jpg")
+        try:
+            render_vertical_cover(thumb_dest, vert_dest, target_project)
+            log("   - Capa vertical 9:16 (Instagram Reels) gerada na zona segura 3:4.")
+        except Exception as ve:
+            log(f"   - ⚠️ Aviso ao gerar capa vertical 9:16: {ve}")
         render_thumbnail_overlay(thumb_dest, target_project)
         log("   - Thumbnail 16:9 cinematográfica gerada e estilizada.")
 

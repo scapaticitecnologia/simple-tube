@@ -303,7 +303,7 @@ export const ShortsVideo: React.FC<MainVideoProps> = ({
             <div
               style={{
                 position: 'absolute',
-                top: '1220px', // Posição calculada segura contra sobreposição de UI
+                top: '1310px', // Logo abaixo da janela de mídia e acima da UI das redes
                 left: '60px',
                 right: '110px', // Evita o botão curtir/comentar do Reels na direita
                 display: 'flex',
@@ -317,8 +317,8 @@ export const ShortsVideo: React.FC<MainVideoProps> = ({
                   display: 'flex',
                   flexWrap: 'wrap',
                   justifyContent: 'center',
-                  gap: '14px',
-                  padding: '16px 26px',
+                  gap: '12px 34px',
+                  padding: '16px 30px',
                   backgroundColor: 'rgba(5, 8, 16, 0.88)',
                   backdropFilter: 'blur(16px)',
                   borderRadius: '24px',
@@ -341,7 +341,8 @@ export const ShortsVideo: React.FC<MainVideoProps> = ({
                     <span
                       key={`${wordItem.word}_${idx}_${wordItem.start}`}
                       style={{
-                        fontSize: isActive ? '46px' : '40px',
+                        display: 'inline-block',
+                        fontSize: '42px',
                         fontWeight: 900,
                         color: isActive
                           ? '#00f2fe'
@@ -355,7 +356,7 @@ export const ShortsVideo: React.FC<MainVideoProps> = ({
                           : isHighlighted
                           ? '0 0 25px #ffd200'
                           : '0 2px 10px rgba(0,0,0,0.9)',
-                        transform: isActive ? 'scale(1.15)' : 'scale(1)',
+                        transform: isActive ? 'scale(1.08)' : 'scale(1)',
                         transition: 'transform 0.08s ease, color 0.08s ease',
                       }}
                     >

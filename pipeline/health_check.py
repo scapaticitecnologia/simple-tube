@@ -112,14 +112,21 @@ def run_health_check(pre_render: bool = False) -> bool:
         except Exception:
             pass
     need_tt_refill = False
-    for sl in ("09h", "16h", "20h"):
+    for sl in ("16h", "20h"):
         pool = tsm.TIKTOK_EXCLUSIVE_SLOTS.get(sl, []) + curated_tt.get(sl, []) + tt_dyn.get(sl, [])
         rem = [c for c in pool if c["id"] not in tt_pub]
         if len(rem) < 3:
             need_tt_refill = True
-        print(f"  [Fila TikTok+Shorts {sl}] ✅ {len(rem)} tema(s) inédito(s) disponível(is)", flush=True)
+        print(f"  [Fila TikTok+Shorts {sl}] {'✅' if rem else '⚠️'} {len(rem)} tema(s) inédito(s) disponível(is)", flush=True)
     if need_tt_refill:
         tr.replenish_tiktok_slots_queue(tt_pub, tsm.TIKTOK_EXCLUSIVE_SLOTS, days=7)
+
+    try:
+        from script_generator import get_api_key
+        has_gemini = bool(get_api_key())
+        print(f"  [Gemini Roteiros] {'✅ Chave configurada (geração automática ativa)' if has_gemini else '⚠️ Sem chave (configure GEMINI_API_KEY ou pipeline/publishing/gemini_api_key.txt)'}", flush=True)
+    except Exception:
+        pass
 
     report = {
         "checked_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
@@ -143,8 +150,7 @@ def run_health_check(pre_render: bool = False) -> bool:
 
     if pre_render:
         env = {**os.environ, "PYTHONIOENCODING": "utf-8", "AUTOPILOT_UNATTENDED": "1"}
-        print("\n⚡ Executando pré-renderização preventiva para os horários de pico...", flush=True)
-        subprocess.run("python pipeline/publishing/tiktok_slots_manager.py --slot 09h --prepare-only", shell=True, cwd=PROJECT_DIR, env=env)
+        print("\n⚡ Executando pré-renderização preventiva para os horários de pico (16h e 20h)...", flush=True)
         subprocess.run("python pipeline/daily_autopilot.py --prepare-only", shell=True, cwd=PROJECT_DIR, env=env)
         subprocess.run("python pipeline/publishing/tiktok_slots_manager.py --slot 16h --prepare-only", shell=True, cwd=PROJECT_DIR, env=env)
         subprocess.run("python pipeline/publishing/tiktok_slots_manager.py --slot 20h --prepare-only", shell=True, cwd=PROJECT_DIR, env=env)
