@@ -57,15 +57,6 @@ export const ShortsVideo: React.FC<MainVideoProps> = ({
   // Barra de progresso contínua para retenção psicológica (topo da safe zone)
   const progressRatio = Math.min(frame / Math.max(durationInFrames, 1), 1);
 
-  // Dinamismo Visual Cinematográfico Multicena:
-  // Alternância visual a cada ~4.5 segundos (ritmo de retenção ouro do TikTok/Reels)
-  const sceneCutIntervalFrames = Math.round(4.5 * fps);
-  const activeSceneIndex =
-    scenes.length > 1
-      ? Math.floor(frame / sceneCutIntervalFrames) % scenes.length
-      : 0;
-  const currentDisplayScene: Scene = scenes[activeSceneIndex] || introScene;
-
   // Capítulo narrativo progressivo ao longo da duração do vídeo (Ato 1 -> Ato N)
   const chapterIndex =
     scenes.length > 1
@@ -75,7 +66,20 @@ export const ShortsVideo: React.FC<MainVideoProps> = ({
         )
       : 0;
   const currentChapterScene: Scene = scenes[chapterIndex] || introScene;
+
+  // Sincronismo Narrativo Estrito: a mídia exibida corresponde SEMPRE ao capítulo narrado no momento
+  // (fim da troca aleatória de cenas fora do tema a cada 4.5s)
+  const activeSceneIndex = chapterIndex;
+  const currentDisplayScene: Scene = currentChapterScene;
   const isExclusiveTikTok = Boolean(script.id && script.id.startsWith('tiktok-'));
+
+  // Flash sutil apenas na transição real entre capítulos narrativos
+  const chapterDurationFrames = Math.max(Math.floor(introDurationInFrames / Math.max(scenes.length, 1)), 1);
+  const frameInCurrentCut = frame % chapterDurationFrames;
+  const cutFlashOpacity =
+    frame > 10
+      ? interpolate(frameInCurrentCut, [0, 3, 10], [0.28, 0.38, 0], { extrapolateRight: 'clamp' })
+      : 0;
 
   // Animação de entrada do cabeçalho superior (permanece ativo guiando os capítulos)
   const headerOpacity = interpolate(
@@ -84,20 +88,12 @@ export const ShortsVideo: React.FC<MainVideoProps> = ({
     [0, 1, 1, 0],
     { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
   );
+  // Transição entre capítulos já calculada acima com sincronismo narrativo
   const headerTranslateY = interpolate(
     frame,
     [0, 15],
     [-20, 0],
     { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
-  );
-
-  // Transição de flash cósmico sutil a cada troca de cena
-  const frameInCurrentCut = frame % sceneCutIntervalFrames;
-  const cutFlashOpacity = interpolate(
-    frameInCurrentCut,
-    [0, 3, 10],
-    [0.35, 0.45, 0],
-    { extrapolateRight: 'clamp' }
   );
 
   return (

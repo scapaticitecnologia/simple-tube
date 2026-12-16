@@ -271,6 +271,53 @@ def _fetch_wikimedia_single(q: str, full_query: str, out_path: str, used_urls: s
     return False
 
 
+def fetch_openverse_image(
+    query: str,
+    out_path: str,
+    used_urls: set,
+    width: int = 1920,
+    height: int = 1080,
+) -> bool:
+    """Busca fotografia/ilustração científica em alta resolução no Openverse (Creative Commons, sem API key)."""
+    for q in _sub_queries(query)[:3]:
+        params = urllib.parse.urlencode({
+            "q": q,
+            "page_size": 10,
+            "mature": "false",
+        })
+        url = f"https://api.openverse.org/v1/images/?{params}"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            for item in data.get("results", []):
+                title = item.get("title") or ""
+                img_url = item.get("url")
+                w = item.get("width") or 0
+                h = item.get("height") or 0
+                if not img_url or img_url in used_urls or w < 1000 or h < 560:
+                    continue
+                if _relevance(query, title) < 1 or _BANNED_PHOTO_TERMS.search(title):
+                    continue
+                try:
+                    dl_req = urllib.request.Request(img_url, headers={"User-Agent": USER_AGENT})
+                    with urllib.request.urlopen(dl_req, timeout=20) as r:
+                        img = Image.open(io.BytesIO(r.read())).convert("RGB")
+                    if img.size[0] < 1000 or img.size[1] < 560:
+                        continue
+                    img = _center_crop_resize(img, width, height)
+                    os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
+                    img.save(out_path, format="JPEG", quality=94)
+                    if is_valid_image(out_path):
+                        used_urls.add(img_url)
+                        return True
+                except Exception:
+                    continue
+        except Exception:
+            continue
+    return False
+
+
 def _center_crop_resize(img: Image.Image, target_width: int, target_height: int) -> Image.Image:
     orig_w, orig_h = img.size
     target_ratio = target_width / target_height
@@ -325,15 +372,14 @@ def acquire_scene_media(
     if wants_video and fetch_nasa_video_clip(query, vid_dest, used_urls):
         return ("video", f"assets/{project_id}/{vid_name}", "nasa-mp4")
 
-    ai_prompt = build_cinematic_prompt(scene, project_title, scene_idx=scene_idx, is_vertical=is_vertical)
-    if generate_ai_image(ai_prompt, img_dest, width=ai_w, height=ai_h, seed=seed_int):
-        return ("image", f"assets/{project_id}/{img_name}", "ai-pollinations")
-
     if _fetch_strict_nasa_image(query, img_dest, used_urls, width=1920, height=1080):
         return ("image", f"assets/{project_id}/{img_name}", "nasa-image")
 
     if fetch_wikimedia_image(query, img_dest, used_urls, width=1920, height=1080):
         return ("image", f"assets/{project_id}/{img_name}", "wikimedia")
+
+    if fetch_openverse_image(query, img_dest, used_urls, width=1920, height=1080):
+        return ("image", f"assets/{project_id}/{img_name}", "openverse")
 
     generate_cosmic_artwork(img_dest, seed_key=f"{project_id}_{img_name}_{query}")
     return ("image", f"assets/{project_id}/{img_name}", "procedural-fallback")
