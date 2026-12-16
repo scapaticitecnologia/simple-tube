@@ -123,8 +123,16 @@ def build_carousel(slides_data: dict, out_dir: str) -> list:
         y = _draw_wrapped(d, item["headline"].upper(), _font(64), 80, 250, 22, (*white, 255), line_gap=18)
         y = _draw_wrapped(d, item["body"], _font(40, bold=False), 80, y + 36, 36, (*muted, 255), line_gap=18)
         if item.get("stat"):
-            d.rounded_rectangle([80, min(y + 45, 980), 1000, min(y + 155, 1090)], radius=24, fill=(8, 18, 36, 230), outline=(*accent, 200), width=3)
-            d.text((115, min(y + 75, 1010)), item["stat"].upper(), font=_font(36), fill=(*accent, 255))
+            stat_txt = item["stat"].upper()
+            st_size = 34
+            st_font = _font(st_size)
+            while d.textbbox((0, 0), stat_txt, font=st_font)[2] > 840 and st_size > 22:
+                st_size -= 2
+                st_font = _font(st_size)
+            box_top = min(y + 45, 980)
+            d.rounded_rectangle([80, box_top, 1000, box_top + 110], radius=24, fill=(8, 18, 36, 230), outline=(*accent, 200), width=3)
+            bb = d.textbbox((0, 0), stat_txt, font=st_font)
+            d.text((115, box_top + (110 - (bb[3] - bb[1])) // 2 - 4), stat_txt, font=st_font, fill=(*accent, 255))
         d.text((80, 1230), "@scapatici.tecnologia", font=_font(30, bold=False), fill=(*muted, 220))
         d.text((860, 1230), f"{idx} / {total}  →", font=_font(30), fill=(*accent, 255))
         pi = os.path.join(out_dir, f"slide_{idx}.jpg")
