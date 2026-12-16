@@ -49,6 +49,9 @@ def check_youtube_token() -> dict:
 
 
 def check_instagram_session() -> dict:
+    paused_flag = os.path.join(PUB_DIR, "instagram_paused.flag")
+    if os.path.exists(paused_flag):
+        return {"ok": True, "paused": True, "detail": "Pausado com segurança (aguardando apelação da Meta)"}
     creds_path = os.path.join(PUB_DIR, "instagram_credentials.json")
     sess_path = os.path.join(PUB_DIR, "instagram_session.json")
     if not os.path.exists(creds_path) and not os.path.exists(sess_path):

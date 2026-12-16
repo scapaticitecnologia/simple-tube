@@ -1967,9 +1967,13 @@ def run_daily_production(prepare_only: bool = False, force: bool = False):
             log(f"❌ Falha isolada no YouTube 16:9: {e}")
             platform_results["youtube_16x9"] = False
 
-    # 6.2 Instagram Reels
+    # 6.2 Instagram Reels (respeita pausa segura durante apelação da Meta)
+    insta_paused_flag = os.path.join(PROJECT_DIR, "pipeline", "publishing", "instagram_paused.flag")
     insta_info = os.path.join(project_dir, "instagram_info.json")
-    if os.path.exists(insta_info):
+    if os.path.exists(insta_paused_flag):
+        log("⏸️ Instagram Reels pausado (instagram_paused.flag ativo — aguardando validação da Meta). Pulando.")
+        platform_results["instagram"] = True
+    elif os.path.exists(insta_info):
         log("📸 Instagram Reels já publicado anteriormente. Pulando.")
         platform_results["instagram"] = True
     else:

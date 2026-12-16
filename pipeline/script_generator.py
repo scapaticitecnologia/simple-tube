@@ -173,9 +173,33 @@ def _validate(item: dict):
         return _minimal_validate(item)
 
 
-def _blocked_hit(slug: str, blocked_slugs) -> bool:
-    return any(slug == b or (b and (b in slug or slug in b) and min(len(b), len(slug)) >= 12)
-               for b in (blocked_slugs or ()))
+_ENTITY_IGNORE = {
+    "como", "para", "sobre", "entre", "onde", "quando", "porque", "misterio", "enigma",
+    "universo", "espaco", "cosmos", "ciencia", "terra", "mundo", "historia", "maior",
+    "menor", "mais", "novo", "nova", "grande", "poder", "forca", "estranho", "impossivel",
+    "descoberta", "teoria", "fisica", "astronomia", "tecnologia", "planeta", "estrela",
+}
+
+
+def _entity_tokens(text: str) -> set:
+    parts = re.split(r"[-_\s]+", slugify(text, 120))
+    return {p for p in parts if len(p) >= 5 and p not in _ENTITY_IGNORE}
+
+
+def _blocked_hit(slug: str, blocked_slugs, blocked_titles=None) -> bool:
+    for b in (blocked_slugs or ()):
+        if slug == b or (b and (b in slug or slug in b) and min(len(b), len(slug)) >= 12):
+            return True
+    slug_ents = _entity_tokens(slug)
+    if slug_ents and blocked_titles:
+        for t in blocked_titles[-30:]:
+            t_ents = _entity_tokens(t)
+            if len(slug_ents & t_ents) >= 2:
+                return True
+            # Bloqueia entidade científica única muito específica (ex.: magnetar, trappist, oklo, apophis)
+            if any(len(tok) >= 7 and tok in t_ents for tok in slug_ents):
+                return True
+    return False
 
 
 def _str_list(v, n=None):
@@ -183,21 +207,25 @@ def _str_list(v, n=None):
 
 
 # ---------------------------------------------------------------- curtos (TikTok/Shorts)
-SHORT_PROMPT = """Você é roteirista sênior de divulgação científica do canal Scapatici Tecnologia.
-Crie UM episódio curto ORIGINAL em português do Brasil. Responda SOMENTE um objeto JSON com as chaves:
+SHORT_PROMPT = """Você é roteirista sênior de retenção viral do canal Scapatici Tecnologia (Ciência, Cosmos e Engenharia Extrema).
+Crie UM episódio curto ORIGINAL em português do Brasil no formato TikTok Creator Rewards / YouTube Shorts (>1 minuto).
+Responda SOMENTE um objeto JSON com as chaves:
 title, headline, description, narration, tags (6 a 8 strings minúsculas sem acento, a primeira "scapaticitecnologia"),
 chapters (EXATAMENTE 6 itens: {{"headline": "N. TEXTO EM CAIXA ALTA", "stats": {{"label": "...", "value": "..."}}, "image_query": "..."}}).
 
-REGRAS:
-- narration: entre 235 e 285 palavras, em um único parágrafo, tom de documentário.
-- Gancho forte nas 2 primeiras frases (curiosidade ou dado surpreendente). NUNCA comece com "Novas notícias científicas".
+REGRAS DE RETENÇÃO E QUALIDADE:
+- Escolha um dos 3 pilares: "E Se..." (cenário extremo), "Dossiê do Impossível" (anomalia real) ou "Engenharia Extrema" (tecnologia de fronteira).
+- title: título curto de alto CTR para público amplo (evite jargão acadêmico na primeira palavra).
+- narration: entre 235 e 280 palavras, em um único parágrafo, ritmo cinematográfico.
+- GANCHO NOS 3 PRIMEIROS SEGUNDOS: abra direto com um contraste chocante, número concreto ou ameaça/curiosidade visual. NUNCA comece com "Novas notícias científicas" nem introdução escolar.
+- Antes da frase final obrigatória, inclua UMA pergunta direta ou provocação binária para gerar comentários.
+- A narração termina EXATAMENTE com: "{cta}"
 - Números por extenso na narração (ex.: "dois mil e vinte", "quinhentos anos-luz").
 - Sem termos em inglês (exceto nomes próprios e siglas).
-- Fatos verificáveis e conservadores; NÃO invente números, datas ou estudos. Use "cerca de" quando houver incerteza.
-- A narração termina EXATAMENTE com: "{cta}"
-- image_query: em INGLÊS, descritivo, específico e fotografável (ex.: "red supergiant star glowing in orion constellation night sky").
-- headline: caixa alta, até 40 caracteres. description: 1 a 2 frases.
-- Tema inédito. NÃO repita nem se aproxime destes temas já usados:
+- Fatos verificáveis e conservadores; NÃO invente números, datas ou estudos.
+- image_query: em INGLÊS, descritivo, fotografável e SINCRONIZADO com o que é explicado naquele capítulo específico (cada um dos 6 capítulos deve mostrar um visual diferente).
+- headline: caixa alta, até 38 caracteres. description: 1 a 2 frases.
+- Tema 100% inédito. NÃO repita nem use o mesmo objeto/tema destes já publicados:
 {blocked}
 {extra}"""
 
@@ -269,7 +297,7 @@ def generate_short_episodes(n: int, blocked_slugs: set, blocked_titles: list) ->
                 _log(f"rodada {rodada}: estrutura inválida")
                 continue
             slug = item["id"].split("-", 3)[-1]
-            if _blocked_hit(slug, blocked_slugs):
+            if _blocked_hit(slug, blocked_slugs, titles):
                 _log(f"rodada {rodada}: tema bloqueado ({slug})")
                 continue
             ok, why = _validate(item)
@@ -285,21 +313,25 @@ def generate_short_episodes(n: int, blocked_slugs: set, blocked_titles: list) ->
     return results
 
 
-# ---------------------------------------------------------------- longos (YouTube)
-LONG_PROMPT = """Você é roteirista sênior de documentários de divulgação científica do canal Scapatici Tecnologia.
-Crie UM blueprint de vídeo longo ORIGINAL em português do Brasil. Responda SOMENTE um objeto JSON com as chaves:
+# ---------------------------------------------------------------- longos (YouTube 7-8 min)
+LONG_PROMPT = """Você é diretor de documentários e estrategista de YouTube do canal Scapatici Tecnologia (Ciência, Cosmos e Engenharia Extrema).
+Crie UM blueprint de vídeo longo ORIGINAL de 7 a 8 minutos em português do Brasil (otimizado para alto CTR e Watch Time rumo à monetização YPP).
+Responda SOMENTE um objeto JSON com as chaves:
 slug (ascii-kebab inédito), keywords (5 a 8 strings em inglês), title, alt_titles (EXATAMENTE 2), topic, summary, tags (6 a 8; a primeira "scapatici tecnologia"),
-thumbnail_text {{line1, line2, subtitle}} (caixa alta, linhas curtas), thumb_query (inglês), cta_headline (caixa alta), cta_question,
+thumbnail_text {{line1, line2, subtitle}} (caixa alta; line1 e line2 com NO MÁXIMO 2 a 3 palavras impactantes cada!), thumb_query (inglês, 1 assunto central épico), cta_headline (caixa alta), cta_question (pergunta de debate para comentários),
 shorts_narration (1 a 2 frases de gancho terminando EXATAMENTE com: "{cta}"),
-queries (EXATAMENTE 7 buscas de imagem em INGLÊS, específicas e fotografáveis),
+queries (EXATAMENTE 7 buscas de imagem em INGLÊS, específicas, fotografáveis e 100% sincronizadas com cada um dos 7 atos),
 acts (EXATAMENTE 7 itens: key, type, headline (caixa alta), highlights (EXATAMENTE 3, caixa alta), stat_label, stat_value, narration).
 
-REGRAS:
+REGRAS DE RETENÇÃO E STORYTELLING:
+- Escolha um dos 3 pilares de alto CTR: "E Se..." (cenário extremo), "Dossiê do Impossível" (anomalia cósmica/física) ou "Engenharia Extrema" (tecnologia de fronteira).
+- title: título magnético de curiosidade imediata (NUNCA comece com jargão acadêmico obscuro).
 - type de cada ato: um de hook, investigation, revelation, climax. O primeiro é hook e o último climax.
-- narration de cada ato: 55 a 90 palavras; soma de todos os atos de pelo menos 480 palavras.
+- narration de cada ato: entre 135 e 195 palavras (soma total entre 980 e 1.350 palavras para render 7 a 8 minutos de documentário profundo!).
+- Cada ato deve terminar com um gancho de transição que puxe o espectador para o ato seguinte (open loop).
 - Números por extenso na narração. Sem termos em inglês (exceto nomes próprios e siglas).
-- Fatos verificáveis e conservadores; NÃO invente números, estudos ou citações. Gancho forte no primeiro ato.
-- Tom de documentário. Tema inédito: NÃO use estes slugs já usados:
+- Fatos verificáveis e conservadores; NÃO invente números, estudos ou citações.
+- Tema 100% inédito. NÃO use estes slugs já usados:
 {blocked}
 {extra}"""
 
@@ -331,10 +363,10 @@ def _build_long_item(raw: dict):
             if not (a.get("key") and a.get("headline") and a.get("stat_label") and a.get("stat_value")):
                 return None
             w = len(_words(a.get("narration", "")))
-            if w < 50 or w > 95:
+            if w < 105 or w > 235:
                 return None
             total += w
-        if total < 480:
+        if total < 840:
             return None
     except (KeyError, AttributeError, TypeError):
         return None
