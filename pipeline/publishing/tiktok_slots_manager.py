@@ -726,9 +726,27 @@ def produce_and_publish_slot(slot_name: str, prepare_only: bool = False):
         try:
             from script_generator import generate_short_episodes, get_api_key
             if get_api_key():
-                blocked_titles = [c.get("title", "") for c in candidates if c.get("title")]
+                # Reúne TODOS os títulos já publicados/curados para impedir repetição semântica no Gemini
+                blocked_titles = list(state.get("published_titles", []))
+                for sl_items in list(TIKTOK_EXCLUSIVE_SLOTS.values()) + list(tt_queue.values()):
+                    for c in sl_items:
+                        if c.get("title"):
+                            blocked_titles.append(c["title"])
+                if os.path.exists(curated_file):
+                    try:
+                        for sl_items in json.load(open(curated_file, encoding="utf-8")).values():
+                            for c in sl_items:
+                                if c.get("title"):
+                                    blocked_titles.append(c["title"])
+                    except Exception:
+                        pass
+                for q_item in load_generated_queue():
+                    if q_item.get("title"):
+                        blocked_titles.append(q_item["title"])
+                # Remove duplicados preservando ordem recente
+                blocked_titles = list(dict.fromkeys(blocked_titles))
                 print(f"[TIKTOK SLOTS] 🤖 Estoque inédito esgotado no slot {slot_name}. Gerando novos roteiros via Gemini...", flush=True)
-                generated = generate_short_episodes(3, global_blocked, blocked_titles[-40:])
+                generated = generate_short_episodes(3, global_blocked, blocked_titles[-120:])
                 if generated:
                     tt_queue.setdefault(slot_name, []).extend(generated)
                     with open(os.path.join(PROJECT_DIR, "pipeline", "generated_tiktok_queue.json"), "w", encoding="utf-8") as qf:
@@ -744,15 +762,32 @@ def produce_and_publish_slot(slot_name: str, prepare_only: bool = False):
     proj_id = f"tiktok-{slot_name}-{datetime.now().strftime('%Y%m%d')}"
     proj_dir = os.path.join(PROJECT_DIR, "projects", proj_id)
     assets_dir = os.path.join(proj_dir, "assets")
+
+    # TRAVA DE INTEGRIDADE: se a pasta do dia já existir de um pré-render anterior com OUTRO tema,
+    # limpa tudo para NUNCA misturar vídeo antigo com título/descrição nova!
+    existing_script_path = os.path.join(proj_dir, "script.json")
+    if os.path.exists(existing_script_path):
+        try:
+            with open(existing_script_path, "r", encoding="utf-8") as ef:
+                ex_data = json.load(ef)
+            ex_topic = ex_data.get("topic_id") or ""
+            ex_title = ex_data.get("title") or ""
+            if ex_topic != target["id"] and ex_title != target["title"]:
+                import shutil
+                print(f"[TIKTOK SLOTS] 🧹 Pasta {proj_id} continha outro tema ('{ex_title[:45]}'). Limpando cache antigo para evitar desalinhamento...", flush=True)
+                shutil.rmtree(proj_dir, ignore_errors=True)
+        except Exception:
+            pass
+
     os.makedirs(assets_dir, exist_ok=True)
 
     print(f"[TIKTOK SLOTS] 🎬 Produzindo Mini-Documentário TikTok: {target['title']}", flush=True)
 
-    # 1. Direção de Fotografia Dinâmica 9:16: Vídeos MP4 NASA + Imagens IA narrativas + Wikimedia + fallback procedural
-    from media.cinematic_media import acquire_scene_media
+    # 1. Direção de Fotografia Dinâmica 9:16 com histórico global anti-repetição de fotos
+    from media.cinematic_media import acquire_scene_media, load_global_used_urls, save_global_used_urls
 
     chapters = target.get("chapters", [])
-    used_urls = set()
+    used_urls = load_global_used_urls()
     pan_directions = ["hyper-zoom", "pan-right", "tilt-down", "zoom-out", "pan-left", "dramatic-pulse"]
     scenes = []
 
@@ -791,9 +826,13 @@ def produce_and_publish_slot(slot_name: str, prepare_only: bool = False):
         print(f"[TIKTOK SLOTS] 🎬 Capítulo {idx + 1}/{len(chapters)} [{source_label}]: {os.path.basename(rel_path)}", flush=True)
         scenes.append(scene_obj)
 
+    # Salva histórico global de imagens usadas para nunca repetir fotos entre vídeos
+    save_global_used_urls(used_urls)
+
     # 2. Gerar script.json adaptado para Remotion Shorts de longa duração (1m45s - 2m05s)
     script_data = {
         "id": proj_id,
+        "topic_id": target["id"],
         "title": target["title"],
         "topic": target["headline"],
         "channel": "Scapatici Tecnologia",
@@ -865,6 +904,7 @@ def produce_and_publish_slot(slot_name: str, prepare_only: bool = False):
     if success:
         state["completed_slots"].append(slot_key)
         state.setdefault("published_topics", []).append(target["id"])
+        state.setdefault("published_titles", []).append(target["title"])
         save_state(state)
         print("=" * 60, flush=True)
         print(f"🎉 SLOT {slot_name.upper()} (TIKTOK + YOUTUBE SHORTS) CONCLUÍDO COM SUCESSO! ({today_str})", flush=True)

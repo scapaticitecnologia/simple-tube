@@ -107,8 +107,39 @@ def generate_ai_image(
     return False
 
 
-_STOP_QUERY_WORDS = {"nasa", "webb", "hubble", "8k", "4k", "with", "the", "and", "of", "in", "on", "from",
-                     "artist", "concept", "image", "close", "up", "full", "high", "resolution", "visualization"}
+_STOP_QUERY_WORDS = {
+    "nasa", "webb", "hubble", "8k", "4k", "with", "the", "and", "of", "in", "on", "from", "into",
+    "for", "that", "this", "over", "under", "towards", "showing", "artist", "concept", "image",
+    "close", "closeup", "macro", "extreme", "detailed", "view", "full", "high", "resolution",
+    "visualization", "illustration", "render", "realistic", "futuristic", "photorealistic",
+    "background", "backdrop", "dark", "void", "softly", "faint", "glowing", "bright", "intense",
+    "golden", "orange", "blue", "yellow", "red", "fiery", "massive", "rapidly", "cosmic", "deep",
+    "outer", "gradient", "pattern", "abstract", "cinematic", "dramatic",
+}
+
+GLOBAL_USED_MEDIA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "global_used_media.json")
+
+
+def load_global_used_urls() -> set:
+    """Carrega histórico persistente de URLs de mídia já usadas em qualquer vídeo para evitar fotos repetidas."""
+    urls = set()
+    if os.path.exists(GLOBAL_USED_MEDIA_FILE):
+        try:
+            with open(GLOBAL_USED_MEDIA_FILE, "r", encoding="utf-8") as f:
+                urls.update(json.load(f))
+        except Exception:
+            pass
+    return urls
+
+
+def save_global_used_urls(urls: set, max_keep: int = 1200):
+    """Persiste URLs já usadas para impedir repetição de imagens entre episódios."""
+    try:
+        os.makedirs(os.path.dirname(GLOBAL_USED_MEDIA_FILE), exist_ok=True)
+        with open(GLOBAL_USED_MEDIA_FILE, "w", encoding="utf-8") as f:
+            json.dump(list(urls)[-max_keep:], f, indent=2)
+    except Exception:
+        pass
 
 
 def _query_keywords(query: str) -> list:
@@ -122,13 +153,20 @@ def _relevance(query: str, text: str) -> int:
 
 def _sub_queries(query: str) -> list:
     kws = _query_keywords(query)
-    subs = [query]
+    subs = []
+    # Prioriza consultas curtas (2 a 4 termos concretos) que realmente retornam fotos exatas em APIs científicas
     if len(kws) >= 4:
         subs.append(" ".join(kws[:4]))
     if len(kws) >= 3:
         subs.append(" ".join(kws[:3]))
     if len(kws) >= 2:
         subs.append(" ".join(kws[:2]))
+    if len(kws) >= 4:
+        subs.append(" ".join(kws[-3:]))
+    if len(query.split()) <= 5:
+        subs.insert(0, query)
+    if not subs and query.strip():
+        subs.append(query.strip())
     seen, out = set(), []
     for s in subs:
         if s not in seen:

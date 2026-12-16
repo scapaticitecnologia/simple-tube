@@ -186,18 +186,24 @@ def _entity_tokens(text: str) -> set:
     return {p for p in parts if len(p) >= 5 and p not in _ENTITY_IGNORE}
 
 
-def _blocked_hit(slug: str, blocked_slugs, blocked_titles=None) -> bool:
+def _blocked_hit(slug: str, blocked_slugs, blocked_titles=None, extra_text: str = "") -> bool:
     for b in (blocked_slugs or ()):
         if slug == b or (b and (b in slug or slug in b) and min(len(b), len(slug)) >= 12):
             return True
-    slug_ents = _entity_tokens(slug)
-    if slug_ents and blocked_titles:
-        for t in blocked_titles[-30:]:
+    candidate_ents = _entity_tokens(f"{slug} {extra_text}")
+    if not candidate_ents:
+        return False
+    # Checa contra todos os slugs bloqueados (entidades específicas >= 6 letras, ex.: parker, magnetar, boomerange, oklo)
+    for b in (blocked_slugs or ()):
+        b_ents = _entity_tokens(str(b))
+        overlap = candidate_ents & b_ents
+        if len(overlap) >= 2 or any(len(tok) >= 6 for tok in overlap):
+            return True
+    if blocked_titles:
+        for t in blocked_titles[-120:]:
             t_ents = _entity_tokens(t)
-            if len(slug_ents & t_ents) >= 2:
-                return True
-            # Bloqueia entidade científica única muito específica (ex.: magnetar, trappist, oklo, apophis)
-            if any(len(tok) >= 7 and tok in t_ents for tok in slug_ents):
+            overlap = candidate_ents & t_ents
+            if len(overlap) >= 2 or any(len(tok) >= 6 for tok in overlap):
                 return True
     return False
 
@@ -223,7 +229,7 @@ REGRAS DE RETENÇÃO E QUALIDADE:
 - Números por extenso na narração (ex.: "dois mil e vinte", "quinhentos anos-luz").
 - Sem termos em inglês (exceto nomes próprios e siglas).
 - Fatos verificáveis e conservadores; NÃO invente números, datas ou estudos.
-- image_query: em INGLÊS, descritivo, fotografável e SINCRONIZADO com o que é explicado naquele capítulo específico (cada um dos 6 capítulos deve mostrar um visual diferente).
+- image_query: EXATAMENTE 2 a 4 palavras-chave CONCRETAS em INGLÊS para busca real de fotografia científica na NASA/Wikimedia (ex.: "Boomerang Nebula Hubble", "ALMA radio telescope", "CERN LHC tunnel", "solar eclipse corona"). PROIBIDO frases longas ou adjetivos de IA como "realistic render", "closeup", "futuristic", "illustration", "glowing", "dark void". Cada um dos 6 capítulos deve buscar um objeto real diferente que exemplifique exatamente o que está sendo narrado naquela parte.
 - headline: caixa alta, até 38 caracteres. description: 1 a 2 frases.
 - Tema 100% inédito. NÃO repita nem use o mesmo objeto/tema destes já publicados:
 {blocked}
@@ -297,7 +303,8 @@ def generate_short_episodes(n: int, blocked_slugs: set, blocked_titles: list) ->
                 _log(f"rodada {rodada}: estrutura inválida")
                 continue
             slug = item["id"].split("-", 3)[-1]
-            if _blocked_hit(slug, blocked_slugs, titles):
+            extra_sig = f"{item['title']} {' '.join(item.get('tags', []))} {item['narration'][:220]}"
+            if _blocked_hit(slug, blocked_slugs, titles, extra_text=extra_sig):
                 _log(f"rodada {rodada}: tema bloqueado ({slug})")
                 continue
             ok, why = _validate(item)
@@ -320,7 +327,7 @@ Responda SOMENTE um objeto JSON com as chaves:
 slug (ascii-kebab inédito), keywords (5 a 8 strings em inglês), title, alt_titles (EXATAMENTE 2), topic, summary, tags (6 a 8; a primeira "scapatici tecnologia"),
 thumbnail_text {{line1, line2, subtitle}} (caixa alta; line1 e line2 com NO MÁXIMO 2 a 3 palavras impactantes cada!), thumb_query (inglês, 1 assunto central épico), cta_headline (caixa alta), cta_question (pergunta de debate para comentários),
 shorts_narration (1 a 2 frases de gancho terminando EXATAMENTE com: "{cta}"),
-queries (EXATAMENTE 7 buscas de imagem em INGLÊS, específicas, fotografáveis e 100% sincronizadas com cada um dos 7 atos),
+queries (EXATAMENTE 7 buscas curtas de 2 a 4 palavras-chave CONCRETAS em INGLÊS para fotos reais NASA/Wikimedia, sem palavras de IA como "render/illustration/futuristic", 100% sincronizadas com cada um dos 7 atos),
 acts (EXATAMENTE 7 itens: key, type, headline (caixa alta), highlights (EXATAMENTE 3, caixa alta), stat_label, stat_value, narration).
 
 REGRAS DE RETENÇÃO E STORYTELLING:
