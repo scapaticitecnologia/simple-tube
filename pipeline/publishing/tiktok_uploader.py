@@ -409,8 +409,8 @@ def main():
     if args.sessionid:
         if set_session_cookie(args.sessionid):
             ok = upload_video(args.project)
-    if not ok:
-        sys.exit(1)
+            if not ok:
+                sys.exit(1)
         return
 
     if args.setup:
