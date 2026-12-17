@@ -178,6 +178,13 @@ _ENTITY_IGNORE = {
     "universo", "espaco", "cosmos", "ciencia", "terra", "mundo", "historia", "maior",
     "menor", "mais", "novo", "nova", "grande", "poder", "forca", "estranho", "impossivel",
     "descoberta", "teoria", "fisica", "astronomia", "tecnologia", "planeta", "estrela",
+    "planetas", "estrelas", "oceano", "oceanos", "sistema", "energia", "gravidade",
+    "buraco", "buracos", "negro", "negros", "foguete", "nucleo", "galaxia", "galaxias",
+    "particula", "particulas", "materia", "radiacao", "atmosfera", "superficie",
+    "velocidade", "temperatura", "telescopio", "cientistas", "humanidade", "natureza",
+    "segredo", "incrivel", "poderoso", "perigoso", "extremo", "extrema", "objeto",
+    "objetos", "espacial", "cosmico", "cosmica", "futuro", "tempo", "sonda", "sondas",
+    "missao", "nave", "naves", "fenomeno", "efeito", "estudo", "realidade", "verdade",
 }
 
 
@@ -193,17 +200,16 @@ def _blocked_hit(slug: str, blocked_slugs, blocked_titles=None, extra_text: str 
     candidate_ents = _entity_tokens(f"{slug} {extra_text}")
     if not candidate_ents:
         return False
-    # Checa contra todos os slugs bloqueados (entidades específicas >= 6 letras, ex.: parker, magnetar, boomerange, oklo)
     for b in (blocked_slugs or ()):
         b_ents = _entity_tokens(str(b))
         overlap = candidate_ents & b_ents
-        if len(overlap) >= 2 or any(len(tok) >= 6 for tok in overlap):
+        if len(overlap) >= 2:
             return True
     if blocked_titles:
         for t in blocked_titles[-120:]:
             t_ents = _entity_tokens(t)
             overlap = candidate_ents & t_ents
-            if len(overlap) >= 2 or any(len(tok) >= 6 for tok in overlap):
+            if len(overlap) >= 2:
                 return True
     return False
 
@@ -259,7 +265,8 @@ def _build_short_item(raw: dict):
         else:
             narr = narr.rstrip(" .!?") + ". " + CTA_FINAL
     nw = len(_words(narr))
-    if nw < 195 or nw > 340:
+    if nw < 180 or nw > 380:
+        _log(f"descartado: contagem de palavras fora do intervalo ({nw})")
         return None
     slug = slugify(title)
     if not slug:
