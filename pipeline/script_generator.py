@@ -252,10 +252,14 @@ def _build_short_item(raw: dict):
         if not (isinstance(st, dict) and st.get("label") and st.get("value")
                 and ch.get("headline") and ch.get("image_query")):
             return None
+    # Garante fechamento oficial Scapatici Tecnologia sem descartar bons roteiros por 1 caractere de pontuação
     if not narr.endswith(CTA_FINAL):
-        return None
+        if "scapatici tecnologia" in narr[-110:].lower():
+            narr = re.sub(r"[^.!?]*scapatici tecnologia[^.!?]*[.!?]?$", CTA_FINAL, narr, flags=re.I).strip()
+        else:
+            narr = narr.rstrip(" .!?") + ". " + CTA_FINAL
     nw = len(_words(narr))
-    if nw < 220 or nw > 300:
+    if nw < 195 or nw > 340:
         return None
     slug = slugify(title)
     if not slug:
